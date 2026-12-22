@@ -32,7 +32,10 @@
 // positions that look plausible and are wrong.
 
 export const WALKER_NAME = "imbas-file-graphics-walker";
-export const WALKER_VERSION = "1.0.0";
+// 1.0.1 (2026-12-22): a paint operator on an empty path walks with null geometry instead
+// of throwing. Records for every file 1.0.0 could walk are unchanged; a page 1.0.0
+// recorded as unread now walks, so the version moves with the record.
+export const WALKER_VERSION = "1.0.1";
 
 // ---------------------------------------------------------------------------
 // Matrix and rectangle arithmetic.
@@ -249,7 +252,7 @@ export function walkPageOperators({ operatorList, ops, page }) {
 
   const { fnArray, argsArray } = operatorList;
 
-  const currentClips = () => st.clip_stack.map((c) => ({ ...c, box_device: [...c.box_device] }));
+  const currentClips = () => st.clip_stack.map((c) => ({ ...c, box_device: c.box_device ? [...c.box_device] : null }));
   const currentMarkedContent = () =>
     markedContent.map((m) => ({ tag: m.tag, ocg_ids: [...m.ocg_ids], op_index: m.op_index }));
 
@@ -471,15 +474,23 @@ export function walkPageOperators({ operatorList, ops, page }) {
       case "constructPath": {
         const [paintOpId, coords, minMax] = a;
         const paintOpName = OPNAME[paintOpId] ?? String(paintOpId);
+        // A paint operator on an EMPTY path arrives as [op, [null], null]: pdf.js 6.2.108
+        // emits no geometry and no bounds for it. ReportLab writes `n` before every path
+        // it draws, so every page with a line, a box or a grid carries one. Reading null
+        // bounds as a box threw, and readPdf recorded the whole page as unread. The path
+        // stays in the record with null geometry, because that is what the operator
+        // carries, and every detector that reads box_device already requires a finite
+        // rect, so an empty path can neither cover text nor back it.
+        const empty = minMax === null || minMax === undefined;
         // minMax is pre-CTM user space. Mapping it through the CTM is what makes it a
         // device region; treating it as already-device is the other off-by-a-matrix.
-        const userBox = Array.from(minMax);
-        const deviceBox = transformRect(st.ctm, userBox);
+        const userBox = empty ? null : Array.from(minMax);
+        const deviceBox = empty ? null : transformRect(st.ctm, userBox);
         const record = {
           op_index: i,
           paint_op: paintOpName,
-          min_max_user: r4a(userBox),
-          box_device: r4a(deviceBox),
+          min_max_user: empty ? null : r4a(userBox),
+          box_device: empty ? null : r4a(deviceBox),
           coords: Array.from(coords || []).map((s) => (ArrayBuffer.isView(s) || Array.isArray(s) ? Array.from(s).map(r4) : s)),
           ctm: r4a(st.ctm),
           fill_color_rgb: st.fill_color_rgb ? [...st.fill_color_rgb] : null,
@@ -495,7 +506,9 @@ export function walkPageOperators({ operatorList, ops, page }) {
           form_depth: st.form_depth,
         };
         if (pendingClip) {
-          st.clip_stack = [...st.clip_stack, { source: pendingClip, op_index: i, box_device: r4a(deviceBox) }];
+          // A clip built from an empty path is still a clip, and it has no box. null is
+          // the absence of a region here, not an unbounded one.
+          st.clip_stack = [...st.clip_stack, { source: pendingClip, op_index: i, box_device: empty ? null : r4a(deviceBox) }];
           pendingClip = null;
         }
         paths.push(record);
