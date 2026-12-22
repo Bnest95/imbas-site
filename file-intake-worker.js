@@ -52,6 +52,13 @@ const STANDARD_FONT_DATA_URL = new URL("./vendor/pdfjs/standard_fonts/", import.
 // file. Cleared on reset, which is also what drops the bytes.
 let renderState = null;
 
+// The page numbers each choice of a file, and every message here answers one. `latest` is
+// the newest inspection asked for. An older one that is still parsing when a newer one
+// arrives posts nothing more and never takes the render handle, so a drawing always comes
+// from the file the page last asked about. Every message posted back carries the number
+// of the request it answers, and the page drops any that is not its current one.
+let latest = null;
+
 function post(message, transfer) {
   self.postMessage(message, transfer || []);
 }
@@ -67,20 +74,23 @@ async function closeRenderState() {
   }
 }
 
-async function inspect({ fileName, buffer }) {
+async function inspect({ id, fileName, buffer }) {
+  latest = id;
   const bytes = new Uint8Array(buffer);
   await closeRenderState();
+  if (id !== latest) return;
 
   let record;
   try {
-    post({ type: "stage", stage: "reading" });
+    post({ type: "stage", id, stage: "reading" });
     record = await readPdf({ pdfjsLib, data: bytes, standardFontDataUrl: STANDARD_FONT_DATA_URL });
   } catch (err) {
-    post({ type: "result", view: failedView(fileName, String(err?.message || err)) });
+    if (id === latest) post({ type: "result", id, view: failedView(fileName, String(err?.message || err)) });
     return;
   }
+  if (id !== latest) return;
 
-  post({ type: "stage", stage: "measuring" });
+  post({ type: "stage", id, stage: "measuring" });
   const detection = detectFileFindings({ record });
   const view = buildView({ fileName, byteSize: bytes.length, detection, record });
 
@@ -94,19 +104,25 @@ async function inspect({ fileName, buffer }) {
       isEvalSupported: false,
       disableFontFace: true,
     });
-    renderState = { task, doc: await task.promise };
+    const doc = await task.promise;
+    if (id !== latest) {
+      await task.destroy();
+      return;
+    }
+    renderState = { id, task, doc };
   }
 
-  post({ type: "result", view });
+  post({ type: "result", id, view });
 }
 
-async function renderPage({ pageIndex, targetWidth }) {
-  if (!renderState) {
-    post({ type: "page_failed", page_index: pageIndex, reason: "no open document" });
+async function renderPage({ id, pageIndex, targetWidth }) {
+  const state = renderState;
+  if (!state || state.id !== id) {
+    post({ type: "page_failed", id, page_index: pageIndex, reason: "no open document" });
     return;
   }
   try {
-    const page = await renderState.doc.getPage(pageIndex + 1);
+    const page = await state.doc.getPage(pageIndex + 1);
     const unit = page.getViewport({ scale: 1 });
     const scale = targetWidth / unit.width;
     const viewport = page.getViewport({ scale });
@@ -124,6 +140,7 @@ async function renderPage({ pageIndex, targetWidth }) {
     post(
       {
         type: "page",
+        id,
         page_index: pageIndex,
         bitmap,
         width: canvas.width,
@@ -135,7 +152,7 @@ async function renderPage({ pageIndex, targetWidth }) {
       [bitmap],
     );
   } catch (err) {
-    post({ type: "page_failed", page_index: pageIndex, reason: String(err?.message || err) });
+    post({ type: "page_failed", id, page_index: pageIndex, reason: String(err?.message || err) });
   }
 }
 
@@ -146,6 +163,6 @@ self.onmessage = async (event) => {
     else if (message.type === "render") await renderPage(message);
     else if (message.type === "reset") await closeRenderState();
   } catch (err) {
-    post({ type: "crashed", reason: String(err?.message || err) });
+    post({ type: "crashed", id: message.id, reason: String(err?.message || err) });
   }
 };
