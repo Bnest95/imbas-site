@@ -7624,14 +7624,23 @@ function ReaderWorkbench() {
 
               <div className="wb-reader-v2__action-row" aria-busy={busy}>
                 <ReaderStatusLine state={statusState} />
-                <details className="wb-reader-v2__privacy">
-                  <summary className="wb-reader-v2__privacy-line">
-                    Your text is sent to an AI model (Anthropic) to run the check and <a href="/retention.html">stored by Imbas</a>. It isn't published. Don't paste anything sensitive.
-                  </summary>
-                  <p className="wb-reader-v2__privacy-full">
-                    Inputs are used for this inspection and are not automatically published to the reviewed archive. Do not paste sensitive personal, confidential, privileged, regulated, or proprietary information. Reader outputs inspect answer behavior and are not professional advice; verify factual claims before relying on them. See <a href="/retention.html">what deletion means</a> and the <a href="/privacy.html">privacy policy</a>.
+                {/* The retention link sits outside the toggle. Inside the summary it was
+                    an interactive element inside another (axe nested-interactive), and a
+                    screen reader heard one control whose name had a hole where the link
+                    was. The words and their order are unchanged: the sentence that
+                    carries the link stays visible, and the toggle opens on the last
+                    sentence, which the full text expands. */}
+                <div className="wb-reader-v2__privacy-notice">
+                  <p className="wb-reader-v2__post-privacy wb-reader-v2__privacy-lead">
+                    Your text is sent to an AI model (Anthropic) to run the check and <a href="/retention.html">stored by Imbas</a>. It isn't published.
                   </p>
-                </details>
+                  <details className="wb-reader-v2__privacy">
+                    <summary className="wb-reader-v2__privacy-line">Don't paste anything sensitive.</summary>
+                    <p className="wb-reader-v2__privacy-full">
+                      Inputs are used for this inspection and are not automatically published to the reviewed archive. Do not paste sensitive personal, confidential, privileged, regulated, or proprietary information. Reader outputs inspect answer behavior and are not professional advice; verify factual claims before relying on them. See <a href="/retention.html">what deletion means</a> and the <a href="/privacy.html">privacy policy</a>.
+                    </p>
+                  </details>
+                </div>
                 {/* One row, two states, because the fields above have two states. While
                     they are live it carries the button that runs the inspection. Once a
                     result exists they go read-only, and it carries the way back that
