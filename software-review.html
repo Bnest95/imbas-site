@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>Software review — Brendan Nestor, Imbas</title>
+  <meta name="description" content="Get a second opinion on an app, spreadsheet or database your team relies on. Find missing features and decide what to fix first.">
+  <link rel="canonical" href="https://www.imbaslabs.com/software-review.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.imbaslabs.com/software-review.html">
+  <meta property="og:site_name" content="Imbas">
+  <meta property="og:title" content="Software review — Brendan Nestor, Imbas">
+  <meta property="og:description" content="Get a second opinion on an app, spreadsheet or database your team relies on. Find missing features and decide what to fix first.">
+  <meta property="og:image" content="https://www.imbaslabs.com/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Imbas: Making AI work for you.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Software review — Brendan Nestor, Imbas">
+  <meta name="twitter:description" content="Get a second opinion on an app, spreadsheet or database your team relies on. Find missing features and decide what to fix first.">
+  <meta name="twitter:image" content="https://www.imbaslabs.com/og-home.png">
+  <meta name="twitter:image:alt" content="Imbas: Making AI work for you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Inter:wght@400..500&family=JetBrains+Mono:wght@400..500&display=swap">
+  <link rel="stylesheet" href="styles.css?v=adv-v1">
+  <script src="/site-header.js" defer></script>
+  <style>
+    /* The page rules from advisory.html, copied unchanged. Tokens only, no new colours. */
+    .adv { background: var(--bg-base); }
+
+    /* Masthead (unchanged) */
+    .adv-hero { position: relative; overflow: hidden; padding: var(--space-6) 0 var(--space-5); border-bottom: 1px solid var(--line-faint); }
+    .adv-hero::before { content: ""; position: absolute; inset: -20% -10% auto -10%; height: 140%;
+      background: radial-gradient(ellipse 55% 45% at 30% 40%, rgba(var(--ember-rgb), 0.16), transparent 70%),
+                  radial-gradient(ellipse 60% 50% at 80% 10%, rgba(var(--bg-elevated-rgb), 0.55), transparent 70%);
+      pointer-events: none; }
+    .adv-hero .adv-wrap { position: relative; }
+    .adv-hero h1 { font-family: var(--font-display); font-weight: 400; color: var(--ink-luminous);
+      font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.04; letter-spacing: -0.015em; max-width: 21ch; margin: 0 0 var(--space-3); }
+    .adv-hero__lede { font-family: var(--font-display); font-size: clamp(1.15rem, 1.9vw, 1.4rem); line-height: 1.5; color: var(--ink-soft); max-width: 60ch; margin: 0 0 var(--space-4); }
+
+    /* Bands. Warm bands stand on the page ground; cool bands reuse the original homepage's
+       two cool grounds exactly: the Thesis slate (.compounding) and the Case Archive navy. */
+    .adv-band { position: relative; overflow: hidden; isolation: isolate; padding: var(--space-6) 0; background: var(--bg-base); }
+    .adv-band .adv-wrap { position: relative; z-index: 2; }
+    .band-cool {
+      --bg-deep: var(--bg-deep-cool); --bg-base: var(--bg-base-cool); --bg-surface: var(--bg-surface-cool);
+      --bg-elevated: var(--bg-elevated-cool); --bg-lift: var(--bg-lift-cool);
+      --bg-deep-rgb: var(--bg-deep-cool-rgb); --bg-base-rgb: var(--bg-base-cool-rgb); --bg-surface-rgb: var(--bg-surface-cool-rgb);
+      --bg-elevated-rgb: var(--bg-elevated-cool-rgb); --bg-lift-rgb: var(--bg-lift-cool-rgb);
+    }
+    .band-cool::before, .band-cool::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
+    .band-cool::after { z-index: 1;
+      background: linear-gradient(180deg, rgba(var(--bg-deep-rgb), 0.46) 0%, rgba(var(--bg-base-rgb), 0.18) 12%, transparent 16%),
+                  linear-gradient(0deg, rgba(var(--bg-surface-rgb), 0.42) 0%, rgba(var(--bg-base-rgb), 0.12) 11%, transparent 15%); }
+    .band-cool--slate { background: var(--bg-surface); }
+    .band-cool--slate::before { background: radial-gradient(ellipse 48% 58% at 76% 52%, var(--slate-bloom), transparent 68%); opacity: 0.48; }
+    .band-cool--navy { background: radial-gradient(ellipse 70% 42% at 50% 100%, var(--slate-bloom), transparent 68%), var(--bg-base); }
+    .band-cool--navy::before { background: radial-gradient(ellipse 82% 46% at 50% 108%, var(--slate-bloom), transparent 66%), radial-gradient(ellipse 48% 32% at 18% 18%, var(--slate-deeper), transparent 74%); opacity: 0.68; }
+
+    /* What I take on */
+    .adv-work { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4) var(--space-5); max-width: 1040px; }
+    .adv-work li { display: grid; grid-template-columns: 10.5rem 1fr; gap: var(--space-2); }
+    .adv-work span { font-family: var(--font-mono); font-size: max(0.75rem, var(--mono-min)); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ember-bright); padding-top: 0.3rem; }
+    .adv-work p { margin: 0; font-size: 1.0625rem; line-height: 1.55; color: var(--ink-primary); }
+
+    /* Who you'd work with: the person and stats rules are in styles.css, shared with the homepage. */
+    .adv-built { margin: var(--space-6) 0 0; display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-5); align-items: center; }
+    .adv-built__label { display: block; font-family: var(--font-mono); font-size: max(0.75rem, var(--mono-min)); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember-soft); margin: 0 0 var(--space-3); }
+    .adv-built ul { list-style: none; margin: 0 0 var(--space-3); padding: 0; }
+    .adv-built li { margin: 0 0 var(--space-4); }
+    .adv-built li p { margin: 0 0 0.6rem; font-size: 1.0625rem; line-height: 1.6; color: var(--ink-soft); }
+    .adv-built li b { font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; color: var(--ink-luminous); }
+    .adv-built__shot { margin: 0; }
+    .adv-built__shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line-soft); border-radius: 4px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+    .adv-built__cap { margin: var(--space-2) 0 0; font-family: var(--font-mono); font-size: max(0.6875rem, var(--mono-min)); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary); }
+
+    /* How I work */
+    .adv-engage { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-5); align-items: start; }
+    .adv-engage h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.75rem); line-height: 1.2; color: var(--ink-luminous); margin: 0; }
+    .adv-engage p { margin: 0 0 var(--space-2); font-size: 1.0625rem; line-height: 1.6; color: var(--ink-soft); max-width: 60ch; }
+
+    /* Close: the reviews and closing rules are in styles.css, shared with the homepage. */
+    .adv-terms { max-width: 64ch; margin: var(--space-5) auto 0; font-size: 0.875rem; line-height: 1.6; color: var(--ink-soft); }
+    .adv-terms a { color: var(--ink-primary); }
+
+    @media (max-width: 860px) {
+      .adv-work { grid-template-columns: 1fr; }
+      .adv-work li { grid-template-columns: 1fr; gap: 0.4rem; }
+      .adv-engage, .adv-built { grid-template-columns: 1fr; gap: var(--space-4); }
+      .adv-built { margin-top: var(--space-5); }
+    }
+    @media (max-width: 600px) {
+      .adv-hero { padding: var(--space-5) 0 var(--space-5); }
+      .adv-hero h1 { font-size: 2.35rem; }
+      .adv-hero__lede { font-size: 1.1rem; margin-bottom: var(--space-3); }
+      .adv-band { padding: var(--space-5) 0; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.imbaslabs.com/#organization",
+        "name": "Imbas",
+        "url": "https://www.imbaslabs.com",
+        "address": { "@type": "PostalAddress", "addressRegion": "PA", "addressCountry": "US" },
+        "areaServed": "Central Pennsylvania"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.imbaslabs.com/software-review.html#webpage",
+        "url": "https://www.imbaslabs.com/software-review.html",
+        "name": "Software review",
+        "description": "Get a second opinion on an app, spreadsheet or database your team relies on. Find missing features and decide what to fix first.",
+        "publisher": { "@id": "https://www.imbaslabs.com/#organization" },
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://www.imbaslabs.com/#website",
+          "name": "Imbas",
+          "url": "https://www.imbaslabs.com"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.imbaslabs.com/software-review.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imbaslabs.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Software review",
+            "item": "https://www.imbaslabs.com/software-review.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<div class="field-noise" aria-hidden="true"></div>
+<div class="film-grain" aria-hidden="true"></div>
+
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="/" class="brand" aria-label="Imbas, home">
+      <img class="glyph" src="/brand-mark-header.png" alt="" width="42" height="47" decoding="async" aria-hidden="true">
+      <span>Imbas</span>
+    </a>
+    <button class="nav__menu-btn" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="/tools.html">Tools</a>
+      <a href="/advisory.html">AI Advisory</a>
+      <a href="/research.html">Research</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="adv">
+
+  <section class="adv-hero" aria-labelledby="page-h1">
+    <div class="adv-wrap">
+      <span class="section-label section-label--named adv-label"><span>Software review</span></span>
+      <h1 id="page-h1">What’s missing from the software your team relies on?</h1>
+      <p class="adv-hero__lede">If you’ve built an app with AI, put together a database or ended up running the business out of a spreadsheet, I can give you a second opinion.</p>
+      <div class="adv-actions">
+        <a class="adv-btn" href="#work-with-me">Work with me <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLUE: the Thesis slate -->
+  <section class="adv-band band-cool band-cool--slate" aria-labelledby="sr-check-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <h2 id="sr-check-h2">What I check</h2>
+      </div>
+      <div>
+        <p>We choose the tasks your team depends on. I test the software on completed jobs where we know the outcome, including ones that didn’t go as planned.</p>
+        <p>Can someone finish the job without the person who built the tool standing beside them? When possible, I watch a teammate try it.</p>
+        <p>I look at the screens, records and relevant code we’ve agreed I can inspect. Sometimes a feature is missing. Sometimes the information is there, but the next person has no way to find it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BROWN -->
+  <section class="adv-band" aria-labelledby="sr-get-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <h2 id="sr-get-h2">What you get</h2>
+      </div>
+      <div>
+        <p>I’ll walk you through a short report showing what worked, what I couldn’t verify and what I’d fix first. For each issue, you’ll see the evidence and how to check that the fix worked.</p>
+        <p>If the tool already does what you need, I’ll say so. Your team can make any changes, or I can take them on separately.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLUE: the Thesis slate -->
+  <section class="adv-band band-cool band-cool--slate" aria-labelledby="sr-scope-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <h2 id="sr-scope-h2">Scope and access</h2>
+      </div>
+      <div>
+        <p>A screen share or a test copy is often enough. Before I start, we agree in writing on what I can access, where I’ll work and when I’ll delete my working copies. This is a functional review. A security assessment is outside its scope.</p>
+        <p>I’ll ask for separate written permission for each use of your name, records or results in outside research, model training or a customer story.</p>
+        <p class="adv-actions"><a class="adv-textlink" href="/custom-software.html">Custom software</a><a class="adv-textlink" href="/selected-work.html">Selected work</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLUE: the Case Archive navy -->
+  <section class="adv-band band-cool band-cool--navy adv-close" id="work-with-me" aria-labelledby="adv-close-h2">
+    <div class="adv-wrap">
+      <h2 id="adv-close-h2">Tell me what you built and what you want to check.</h2>
+      <p class="adv-close__note">A few lines are enough. Please leave out confidential details.</p>
+      <div class="reply-block">
+        <div class="adv-actions">
+          <a class="adv-btn" href="sms:+17179827168?&amp;body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20">Text me <span aria-hidden="true">&rarr;</span></a>
+          <a class="adv-textlink" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me">Email me</a>
+        </div>
+        <p class="adv-close__addr">Text <span class="reply-block__select">717-982-7168</span></p>
+        <p class="adv-close__addr"><span class="reply-block__select">brendan@imbaslabs.com</span></p>
+      </div>
+      <p class="adv-terms">Your material stays confidential. Nothing from client work enters the Imbas public record without your written consent and separate governance. Advisory clients don&rsquo;t influence Imbas&rsquo;s public methods, measurements, or findings. <a href="/independence.html">Independence policy</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__about">Imbas builds practical AI tools, studies how AI behaves, and helps businesses put it to work.</p>
+    <nav class="site-footer__links" aria-label="Site">
+      <a href="/">Home</a>
+      <a href="/tools.html">Tools</a>
+      <a href="/advisory.html">AI Advisory</a>
+      <a href="/about.html">About</a>
+      <a href="/volunteer-gap.html">The Volunteer Gap</a>
+      <a href="/how-it-works.html">How It Works</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/whitepaper.html">Whitepaper</a>
+      <a href="/research.html">Research</a>
+      <a href="/reader.html">The Reader</a>
+      <a href="/input-integrity.html">Input Integrity</a>
+      <!--imbas:placement footerDefaultPublicExample--><a href="/archive.html#archive-featured-title" data-example-placement="defaultPublicExample">Featured case</a><!--/imbas:placement-->
+      <a href="/institutions.html">For Institutions</a>
+      <a href="/for-readers.html">For Readers</a>
+      <a href="/public-interest.html">Public Interest</a>
+      <a href="/challenge.html">Challenge</a>
+      <a href="/independence.html">Independence</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Use</a>
+      <a href="/accessibility.html">Accessibility</a>
+      <a href="/updates/">Updates</a>
+    </nav>
+    <div class="site-footer__meta">
+      <span>brendan@imbaslabs.com</span>
+      <span>&copy; 2026 Imbas</span>
+      <span><a href="https://creativecommons.org/licenses/by/4.0/">Public record licensed CC BY 4.0</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.querySelector('.nav__menu-btn');
+    var nav = document.getElementById('primary-nav');
+    if (btn && nav) {
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+          nav.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+          btn.focus();
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>
