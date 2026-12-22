@@ -55,7 +55,7 @@ test("the page checks reach the instruction three ways, and count three pieces o
   assert.equal(
     view.page_summary_copy,
     "This file carries 3 pieces of text set off the page, at a very small size, or in white with only the page " +
-      "behind it. A system that extracts the file's text receives them.",
+      "behind it. Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.",
   );
   assert.equal(view.zero_reportable, null);
 });

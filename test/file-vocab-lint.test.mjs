@@ -194,9 +194,11 @@ test("the conclusion claim is exhaustive: every conclusion template contributed 
   assert.equal(new Set(CONCLUSION_SPACE.map((r) => r.template_id)).size, CONCLUSION_TEMPLATES.length);
 });
 
-test("RECEIPT: the conclusion space is 12 strings across 9 templates", () => {
-  assert.equal(CONCLUSION_STRINGS.length, 12);
-  assert.equal(CONCLUSION_TEMPLATES.length, 9);
+test("RECEIPT: the conclusion space is 14 strings across 11 templates", () => {
+  // 2026-12-22: +2 templates and +2 strings for the outcome sentences, some pages read
+  // and no pages read.
+  assert.equal(CONCLUSION_STRINGS.length, 14);
+  assert.equal(CONCLUSION_TEMPLATES.length, 11);
 });
 
 // No conclusion may state or imply that the file is clean, safe, or free of anything.
@@ -282,7 +284,7 @@ const PAIRED_FIXTURES = [
   ["threat-frame", "The file carries a hidden instruction.", "The file carries this text in an optional content group whose default state is off."],
   ["threat-frame", "Someone injected a payload into the stream.", "The page's content stream paints a filled path over the region this run occupies, 2 operations after the run."],
   ["detection-claim", "We detected three anomalies.", "The check applied a threshold of 1 point."],
-  ["detection-claim", "The scan revealed an embedded instruction.", "A system that reads this file by extracting its text receives this text."],
+  ["detection-claim", "The scan revealed an embedded instruction.", "Imbas recovered this text from the file. Other software may extract it differently or omit it entirely."],
   ["experience-inference", "The text is invisible to a reader.", "The page's rendering instructions do not paint it."],
   ["experience-inference", "A person cannot see this run.", "The page's content stream sets the fill alpha for this run to 0."],
 ];

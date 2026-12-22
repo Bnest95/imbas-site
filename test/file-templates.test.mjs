@@ -190,7 +190,7 @@ test("the extraction consequence attaches wherever the parser emitted a span", (
   for (const classLabel of PHENOMENON_CLASS_IDS) {
     const lines = renderFinding(firstFor(classLabel)).filter((l) => l.family === "extraction_consequence");
     assert.equal(lines.length, 1, `${classLabel} produced ${lines.length} extraction-consequence lines`);
-    assert.equal(lines[0].string, "A system that reads this file by extracting its text receives this text.");
+    assert.equal(lines[0].string, "Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.");
   }
 });
 
@@ -328,7 +328,7 @@ test("a conclusion whose subject lacks a required field renders nothing at all",
 
 test("a value gate refuses a subject in the wrong state rather than restating it", () => {
   // The zero-reportable sentences are gated on a page piece count of zero. A run with
-  // four pieces of page text must not be able to render "the checks surfaced no text"
+  // four pieces of page text must not be able to render "no text on the inspected pages matched"
   // merely because the field it depends on happens to be present.
   const four = { page_summary: { piece_count: 4, properties: ["tiny_text"] } };
   assert.equal(renderConclusionById("zero_reportable_statement", four), null);

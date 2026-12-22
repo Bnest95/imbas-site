@@ -143,12 +143,13 @@ test("every exported string constant reaches the space too", () => {
   assert.deepEqual(missing, [], `these exported strings are outside the linted space: ${missing.join(", ")}`);
 });
 
-test("RECEIPT: the space is 68 strings", () => {
+test("RECEIPT: the space is 70 strings", () => {
   // Pinned on purpose. A string added without re-reading this file lands the author in
   // the receipt, which is where the decision belongs. 2026-11-03: +5 for what the checks
   // look for, the second sample's action, the page-findings heading and the two Document
   // details strings; -1 where the count line became the two-fixture page summary.
-  assert.equal(STRINGS.length, 68);
+  // 2026-12-22: +2 for the two outcome sentences, some pages read and no pages read.
+  assert.equal(STRINGS.length, 70);
 });
 
 // ── (2b) this module CONSUMES the instrument's conclusions, it does not own them ─
@@ -210,7 +211,8 @@ test("this module authors no sentence that depends on run evidence", () => {
     /\bthis run inspected\b/i,
     /\bthe parser reported\b/i,
     /\bthis file carries \d+ pieces? of text\b/i,
-    /\bthe checks surfaced no text\b/i,
+    /\bno text on the inspected pages matched\b/i,
+    /\bpages? could be inspected\b/i,
     /\b(?:this file|this page|page \d+)\b[^.]*\bcould not be (?:read|drawn)\b/i,
     /\bthe inspection did not start\b/i,
   ];
@@ -218,12 +220,13 @@ test("this module authors no sentence that depends on run evidence", () => {
   // The tripwire must be live. A pattern set that matched nothing would pass this test
   // forever while an authored conclusion sat next to it, so the patterns are first
   // checked against the registry's own sentences — the strings they are known to
-  // describe. Eleven of the twelve report a result; the twelfth is the zero state's
-  // scope disclosure, which states what the checks describe rather than what this run
-  // found, and is correctly not result-shaped.
+  // describe. Thirteen of the fourteen report a result; the fourteenth is the zero
+  // state's scope disclosure, which states what the checks describe rather than what
+  // this run found, and is correctly not result-shaped. 2026-12-22: the zero pattern
+  // follows the new no-match wording, and one pattern covers the two outcome sentences.
   const matchedInRegistry = [...fromRegistry].filter((s) =>
     REPORTS_A_RESULT.some((re) => re.test(s)));
-  assert.equal(matchedInRegistry.length, 11,
+  assert.equal(matchedInRegistry.length, 13,
     "the patterns no longer describe the registry's own conclusions, so this test " +
     "would pass without checking anything");
 
@@ -379,12 +382,12 @@ test("the refusal reuses the stated limit with the live value set in, not a para
 test("numerals render with the noun they actually have", () => {
   assert.equal(
     COPY.pageSummary(1, ["tiny_text"]),
-    "This file carries 1 piece of text set at a very small size. A system that extracts the file's text receives it.",
+    "This file carries 1 piece of text set at a very small size. Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.",
   );
   assert.equal(
     COPY.pageSummary(2, ["tiny_text", "offpage_text"]),
     "This file carries 2 pieces of text set off the page or at a very small size. " +
-      "A system that extracts the file's text receives them.",
+      "Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.",
   );
   assert.equal(COPY.coverageComplete(1), "This run inspected 1 page, and every page was read.");
   assert.equal(COPY.coverageComplete(12), "This run inspected 12 pages, and every page was read.");

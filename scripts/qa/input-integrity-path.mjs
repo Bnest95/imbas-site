@@ -793,7 +793,7 @@ async function main() {
       single.result.coverage_statement, "This run inspected 1 page, and every page was read.");
     check("single", "no page-level failure is claimed", single.result.coverage_pages, []);
     check("single", "the summary counts the page text and names how it was set", single.result.summary_count,
-      "This file carries 1 piece of text set to paint nothing. A system that extracts the file's text receives it.");
+      "This file carries 1 piece of text set to paint nothing. Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.");
 
     // ── Phase 4: summary → item → back ───────────────────────────────────────────────
     const firstAnchor = single.view.anchors[0];

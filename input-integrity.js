@@ -371,6 +371,10 @@ function renderSummary(view) {
   section.id = "result-summary";
   section.append(el("h2", "ii-summary__heading", COPY.RESULT.summary_label));
 
+  // A read that covered fewer pages than the file has leads with that limit, before its
+  // findings or its no-match sentence. A read that reached no page says only that.
+  if (view.outcome_copy) section.append(el("p", "ii-summary__count ii-summary__outcome", view.outcome_copy));
+
   if (view.zero_reportable) {
     const zero = el("div", "ii-zero");
     zero.append(el("p", "ii-zero__statement", view.zero_reportable.statement));
@@ -378,6 +382,7 @@ function renderSummary(view) {
     section.append(zero);
     return section;
   }
+  if (!view.page_summary_copy) return section;
 
   section.append(el("p", "ii-summary__count", view.page_summary_copy));
   const list = el("ol", "ii-summary__list");

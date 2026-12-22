@@ -290,7 +290,7 @@ test("a file where nothing qualified reaches a complete state that claims nothin
   assert.deepEqual(view.page_summary, { piece_count: 0, properties: [] });
 
   const zero = view.zero_reportable;
-  assert.equal(zero.statement, "The checks surfaced no text on this file's pages.");
+  assert.equal(zero.statement, "No text on the inspected pages matched these checks.");
   assert.equal(
     zero.scope,
     "Those checks describe eleven structural properties of a PDF. Other structure may exist in this file " +

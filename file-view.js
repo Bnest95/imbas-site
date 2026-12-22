@@ -150,6 +150,22 @@ export function deriveCoverage(record) {
   };
 }
 
+// The outcome over the pages, from the same record: every page read, some pages read,
+// or none. "No text on the inspected pages matched" is true only over pages that were
+// inspected, so a run that read no page must not reach the no-match sentence at all,
+// and a run that read some states that limit before anything it found.
+export function outcomeOf(coverage) {
+  if (coverage.pages_inspected.length === 0) return "no_pages";
+  return coverage.state === "complete" ? "every_page" : "some_pages";
+}
+
+export function outcomeSentence(coverage) {
+  const outcome = outcomeOf(coverage);
+  if (outcome === "some_pages") return COPY.outcomeSomePages(coverage.pages_inspected.length, coverage.page_count);
+  if (outcome === "no_pages") return COPY.outcomeNoPages();
+  return null;
+}
+
 export function coverageSentences(coverage) {
   if (coverage.state === "complete") {
     return { label: COPY.COVERAGE.complete_label, statement: COPY.coverageComplete(coverage.page_count), pages: [] };
@@ -266,6 +282,7 @@ export function buildView({ fileName, byteSize, detection, record }) {
 
   const pieceCount = new Set(pageItems.map(pieceKey)).size;
   const properties = PHENOMENON_CLASS_IDS.filter((c) => pageItems.some((item) => item.class_label === c));
+  const outcome = outcomeOf(coverage);
 
   return {
     state: "read",
@@ -280,7 +297,10 @@ export function buildView({ fileName, byteSize, detection, record }) {
     surfaced_count: items.length,
     page_summary: { piece_count: pieceCount, properties },
     page_summary_copy: pieceCount > 0 ? COPY.pageSummary(pieceCount, properties) : null,
-    zero_reportable: pieceCount === 0 ? COPY.zeroReportable() : null,
+    // The no-match sentence speaks about the inspected pages, so it needs some.
+    zero_reportable: pieceCount === 0 && outcome !== "no_pages" ? COPY.zeroReportable() : null,
+    outcome,
+    outcome_copy: outcomeSentence(coverage),
     document_details: documentDetails(items, record),
     provenance_statement: COPY.provenanceStatement(
       detection.identity.parser_name,
@@ -306,6 +326,9 @@ export function buildView({ fileName, byteSize, detection, record }) {
 
 export function buildReceipt({ view, generatedAt }) {
   const limitations = [COPY.ESTABLISHES.body, COPY.BOUNDARY.statement, COPY.BOUNDARY.denials];
+  // A read that covered fewer pages than the file has says so in the receipt in the
+  // words the summary leads with, ahead of the no-match scope that applies to the rest.
+  if (view.outcome_copy) limitations.push(view.outcome_copy);
   if (view.zero_reportable) limitations.push(view.zero_reportable.scope);
 
   return {

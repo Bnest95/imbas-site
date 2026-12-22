@@ -16,8 +16,8 @@
 // ══ HOW THIS DRIVES THE PAGE ═══════════════════════════════════════════════════
 //
 // input-integrity.js runs as written, against the smallest stand-ins for the browser it
-// touches: a node tree, a fetch whose reply the test releases, a File whose bytes the test
-// releases, and a Worker whose replies the test sends. The stand-in worker runs the real
+// touches (test/input-integrity-page.mjs): a node tree, a fetch whose reply the test
+// releases, a File whose bytes the test releases, and a Worker whose replies the test sends. The stand-in worker runs the real
 // parse, detection and view pipeline over the bytes the page posted to it, so a result
 // carries the file's real name, summary and digest, and a wrong one cannot pass by
 // resembling the right one. Each case imports a fresh copy of the module, so no state
@@ -34,17 +34,24 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
-import { fileURLToPath, pathToFileURL } from "node:url";
-import * as pdfjsLib from "pdfjs-dist/legacy/build/pdf.mjs";
+import { fileURLToPath } from "node:url";
 
-import { readPdf } from "../file-intake-pdfjs.js";
-import { detectFileFindings } from "../file-detectors.js";
-import { buildView } from "../file-view.js";
+import {
+  answerInspect,
+  answerRender,
+  bootPage,
+  chooseLocal,
+  downloadReceipt,
+  fileFor,
+  inspects,
+  pressSample,
+  renders,
+  settle,
+  shown,
+} from "./input-integrity-page.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(HERE, "..");
-const STANDARD_FONT_DIR = path.join(ROOT, "node_modules", "pdfjs-dist", "standard_fonts") + path.sep;
-const MODULE_URL = pathToFileURL(path.join(ROOT, "input-integrity.js")).href;
 
 const SAMPLE_BYTES = fs.readFileSync(path.join(ROOT, "vendor", "sample", "constructed-supplier-proposal.pdf"));
 const SAMPLE_NAME = "constructed-supplier-proposal.pdf";
@@ -52,217 +59,19 @@ const LOCAL_BYTES = fs.readFileSync(path.join(HERE, "fixtures", "file-intake", "
 const LOCAL_NAME = "my-local-file.pdf";
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
-// ── the smallest browser this module needs ─────────────────────────────────────────
-
-class Node_ {
-  constructor(tag) {
-    this.tagName = String(tag).toUpperCase();
-    this.children = [];
-    this.parent = null;
-    this.own = "";
-    this.className = "";
-    this.hidden = false;
-    this.id = "";
-    this.dataset = {};
-    this.listeners = {};
-    this.classList = { add() {}, remove() {} };
-  }
-  set textContent(v) {
-    for (const c of this.children) c.parent = null;
-    this.children = [];
-    this.own = String(v);
-  }
-  get textContent() {
-    return this.own + this.children.map((c) => c.textContent).join("");
-  }
-  append(...nodes) {
-    for (const n of nodes) {
-      n.remove();
-      n.parent = this;
-      this.children.push(n);
-    }
-  }
-  replaceChildren(...nodes) {
-    for (const c of this.children) c.parent = null;
-    this.children = [];
-    this.own = "";
-    this.append(...nodes);
-  }
-  remove() {
-    if (!this.parent) return;
-    this.parent.children = this.parent.children.filter((c) => c !== this);
-    this.parent = null;
-  }
-  get childElementCount() {
-    return this.children.length;
-  }
-  addEventListener(type, fn) {
-    (this.listeners[type] ||= []).push(fn);
-  }
-  fire(type, extra = {}) {
-    for (const fn of this.listeners[type] || []) fn({ preventDefault() {}, ...extra });
-  }
-  click() {
-    this.fire("click");
-  }
-  getContext() {
-    const canvas = this;
-    return {
-      drawImage(bitmap) {
-        canvas.drawn = bitmap.tag;
-      },
-      strokeRect() {},
-    };
-  }
-  all(className, out = []) {
-    for (const c of this.children) {
-      if (c.className.split(/\s+/).includes(className)) out.push(c);
-      c.all(className, out);
-    }
-    return out;
-  }
-  one(className) {
-    return this.all(className)[0] ?? null;
-  }
-}
-
-const deferred = () => {
-  let resolve;
-  let reject;
-  const promise = new Promise((res, rej) => {
-    resolve = res;
-    reject = rej;
-  });
-  return { promise, resolve, reject };
-};
-
-const abortError = () => new DOMException("The operation was aborted.", "AbortError");
-const bufferOf = (bytes) => bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
-
-// Every queued continuation in the page gets to run before the next step.
-async function settle() {
-  for (let i = 0; i < 20; i++) await new Promise((r) => setImmediate(r));
-}
-
-class FakeWorker {
-  constructor(url, options) {
-    this.url = url;
-    this.options = options;
-    this.posted = [];
-    this.terminated = false;
-    this.onmessage = null;
-    this.onerror = null;
-    env.workers.push(this);
-  }
-  postMessage(message) {
-    if (this.terminated) return;
-    this.posted.push(message);
-  }
-  terminate() {
-    this.terminated = true;
-  }
-}
-
 let env = null;
-
 async function boot() {
-  const ids = ["intake-refusal", "processing", "result", "dropzone", "file-input", "choose", "sample", "sample-proposal"];
-  const byId = Object.fromEntries(ids.map((id) => [id, Object.assign(new Node_(id === "file-input" ? "input" : "div"), { id })]));
-  byId["intake-refusal"].hidden = true;
-  const body = new Node_("body");
-  env = { byId, body, workers: [], fetches: [], downloads: [] };
-
-  globalThis.document = {
-    readyState: "complete",
-    body,
-    querySelector: (selector) => byId[selector.replace(/^#/, "")] ?? null,
-    createElement: (tag) => new Node_(tag),
-    addEventListener() {},
-  };
-  globalThis.window = globalThis;
-  globalThis.Worker = FakeWorker;
-  globalThis.fetch = (url, init = {}) => {
-    const reply = deferred();
-    const entry = { url, signal: init.signal ?? null, release: () => reply.resolve({ ok: true, arrayBuffer: async () => bufferOf(SAMPLE_BYTES) }) };
-    if (init.signal) {
-      if (init.signal.aborted) reply.reject(abortError());
-      init.signal.addEventListener("abort", () => reply.reject(abortError()));
-    }
-    env.fetches.push(entry);
-    return reply.promise;
-  };
-  URL.createObjectURL = (blob) => {
-    env.downloads.push(blob);
-    return "blob:test";
-  };
-  URL.revokeObjectURL = () => {};
-
-  // A fresh module instance per case: the query string makes it a different module.
-  await import(`${MODULE_URL}?case=${Math.random().toString(36).slice(2)}`);
+  env = await bootPage({ sampleBytes: SAMPLE_BYTES });
   return env;
 }
 
 // A local file the page reads when the test releases its bytes.
-function localFile() {
-  const read = deferred();
-  return { name: LOCAL_NAME, type: "application/pdf", arrayBuffer: () => read.promise, release: () => read.resolve(bufferOf(LOCAL_BYTES)) };
-}
-
-function chooseLocal(file) {
-  const input = env.byId["file-input"];
-  input.files = [file];
-  input.fire("change");
-}
-
-function pressSample() {
-  env.byId["sample-proposal"].click();
-}
-
-const inspects = () => env.workers.flatMap((w) => w.posted.filter((m) => m.type === "inspect").map((m) => ({ worker: w, message: m })));
-const renders = () => env.workers.flatMap((w) => w.posted.filter((m) => m.type === "render").map((m) => ({ worker: w, message: m })));
-
-// What a real worker would answer: the same pipeline, over the bytes it was handed.
-async function answerInspect({ worker, message }) {
-  const bytes = new Uint8Array(message.buffer);
-  const record = await readPdf({ pdfjsLib, data: bytes, standardFontDataUrl: STANDARD_FONT_DIR });
-  const view = buildView({ fileName: message.fileName, byteSize: bytes.length, detection: detectFileFindings({ record }), record });
-  worker.onmessage?.({ data: { type: "result", id: message.id, view } });
-  await settle();
-}
-
-function answerRender({ worker, message }, tag) {
-  worker.onmessage?.({
-    data: {
-      type: "page",
-      id: message.id,
-      page_index: message.pageIndex,
-      bitmap: { tag },
-      width: 10,
-      height: 10,
-      viewport_transform: [1, 0, 0, 1, 0, 0],
-    },
-  });
-}
-
-// The surface as a person reads it, and as the receipt records it.
-function shown() {
-  const result = env.byId.result;
-  return {
-    file: result.one("ii-result__file")?.textContent ?? null,
-    summary: (result.one("ii-summary__count") ?? result.one("ii-zero__statement"))?.textContent ?? null,
-    drawings: result.all("ii-contrast__slot").map((slot) => slot.children[0]?.drawn ?? null),
-    export: result.one("ii-export__action"),
-    view_file: window.__inputIntegrity.view?.file_name ?? null,
-  };
-}
+const localFile = () => fileFor(LOCAL_NAME, LOCAL_BYTES);
 
 async function receipt() {
-  const button = shown().export;
-  assert.ok(button, "no download on the page");
-  const before = env.downloads.length;
-  button.click();
-  assert.equal(env.downloads.length, before + 1, "the download produced nothing");
-  return JSON.parse(await env.downloads.at(-1).text());
+  const r = await downloadReceipt();
+  assert.ok(r, "no download on the page, or the download produced nothing");
+  return r;
 }
 
 const SAMPLE_SUMMARY_START = "This file carries 3 pieces of text";

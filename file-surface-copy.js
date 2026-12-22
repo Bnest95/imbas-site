@@ -175,6 +175,22 @@ export function zeroReportable() {
 }
 
 // ---------------------------------------------------------------------------
+// Outcome. What the findings cover, when the run read fewer pages than the file has.
+// The view decides which outcome the record reached; these only render it, and a run
+// that read every page calls neither.
+// ---------------------------------------------------------------------------
+
+export function outcomeSomePages(inspected, total) {
+  return renderConclusionById("outcome_some_pages", {
+    outcome: { state: "some_pages", page_count: total, pages_inspected_count: inspected },
+  });
+}
+
+export function outcomeNoPages() {
+  return renderConclusionById("outcome_no_pages", { outcome: { state: "no_pages" } });
+}
+
+// ---------------------------------------------------------------------------
 // Groups. Every boundary below is a fact the schema already carries, never a judgement
 // laid over one: a rendering-consequence template is eligible, or graphics_state
 // declares container_kind, or it declares control_category, or none of those hold.
@@ -301,6 +317,8 @@ const COPY_FUNCTION_FIXTURES = Object.freeze([
   { id: "coverageFailed", render: () => coverageFailed("Invalid PDF structure.") },
   { id: "zeroReportable.statement", render: () => zeroReportable().statement },
   { id: "zeroReportable.scope", render: () => zeroReportable().scope },
+  { id: "outcomeSomePages", render: () => outcomeSomePages(2, 3) },
+  { id: "outcomeNoPages", render: () => outcomeNoPages() },
   { id: "renderUnavailable", render: () => renderUnavailable() },
   { id: "renderedSideNote", render: () => renderedSideNote("pdfjs-dist", "6.2.108") },
   {
@@ -348,6 +366,8 @@ export const COPY_FUNCTION_NAMES = Object.freeze([
   "coveragePageFailure",
   "coverageFailed",
   "zeroReportable",
+  "outcomeSomePages",
+  "outcomeNoPages",
   "renderUnavailable",
   "renderedSideNote",
   "provenanceStatement",
@@ -409,6 +429,18 @@ export const CONCLUSION_CONSUMERS = Object.freeze([
     template_id: "zero_reportable_scope",
     args: [],
     subject: { page_summary: { piece_count: 0 } },
+  },
+  {
+    fn: "outcomeSomePages",
+    template_id: "outcome_some_pages",
+    args: [2, 3],
+    subject: { outcome: { state: "some_pages", page_count: 3, pages_inspected_count: 2 } },
+  },
+  {
+    fn: "outcomeNoPages",
+    template_id: "outcome_no_pages",
+    args: [],
+    subject: { outcome: { state: "no_pages" } },
   },
   {
     fn: "renderUnavailable",
