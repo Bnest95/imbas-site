@@ -2523,6 +2523,8 @@ body:has(main > section.hero) .nav__menu-btn {
   font-size: max(0.875rem, var(--text-min));
   color: var(--ink-muted);
 }
+/* --ink-secondary at full opacity. At --mono-min-opacity this label and the two field
+   labels below measured 3.77:1 on the intake panel; at full opacity they measure 6.01:1. */
 .experience-intake__form-label {
   margin: 0 0 0.35rem;
   font-family: var(--font-mono);
@@ -2531,7 +2533,6 @@ body:has(main > section.hero) .nav__menu-btn {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-secondary);
-  opacity: var(--mono-min-opacity);
 }
 .experience-capture {
   display: grid;
@@ -2556,7 +2557,6 @@ body:has(main > section.hero) .nav__menu-btn {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-secondary);
-  opacity: var(--mono-min-opacity);
 }
 .experience-capture__row--evidence .experience-capture__label {
   color: var(--ink-soft);
@@ -4092,6 +4092,11 @@ body:has(main > section.hero) .nav__menu-btn {
     grid-template-columns: 1fr;
     gap: var(--space-2);
   }
+  /* The same model list as the archive page's. Unbroken, it set the column's minimum
+     width and ran it, and the line below it, to x = 344 at 320px. It wraps here. */
+  .archive--home-preview .hp-arc-metrics__item--scope {
+    white-space: normal;
+  }
   .archive--home-preview .hp-arc-intro {
     grid-template-columns: 1fr;
     gap: var(--space-3);
@@ -4793,6 +4798,12 @@ main, .site-footer { position: relative; z-index: 2; }
 }
 .page__section li + li {
   margin-top: 0.5em;
+}
+/* A citation carries a URL and a DOI, each one unbroken run of characters, and at 320px
+   both ran past the column and were clipped. overflow-wrap breaks them inside it. The
+   papers' markup stays as published, so the fix lives here, and only #cite-this matches. */
+.page__section#cite-this p {
+  overflow-wrap: anywhere;
 }
 .page__lede {
   font-family: var(--font-display);
@@ -7625,6 +7636,11 @@ main, .site-footer { position: relative; z-index: 2; }
   }
   .page--archive .arc-stat-strip__num {
     font-size: 0.875rem;
+  }
+  /* The model list ran to x = 374 at 320px on one unbroken line. It wraps inside its
+     panel here, so all four names stay on screen. */
+  .page--archive .arc-stat-strip__metric--scope {
+    white-space: normal;
   }
   .page--archive .arc-rubric__scale {
     grid-template-columns: 1fr;
