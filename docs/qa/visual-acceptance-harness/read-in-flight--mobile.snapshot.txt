@@ -13,7 +13,7 @@ mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 818
+scroll_offset: 821
 timezone: UTC
 url: /reader.html
 viewport: 375x812
@@ -35,9 +35,10 @@ input disabled=false readonly=false type=text value_len=0
 div "Which AI did you ask? (optional)"
 select disabled=false
 p "Still reading. Long answers take longer."
-details expanded=false
-summary "Your text is sent to an AI model (Anthropic) to run the check and . It isn't published. Don't paste anything sensitive."
+p "Your text is sent to an AI model (Anthropic) to run the check and . It isn't published."
 a "stored by Imbas" href="/retention.html"
+details expanded=false
+summary "Don't paste anything sensitive."
 p "Inputs are used for this inspection and are not automatically published to the reviewed archive. Do not paste sensitive personal, confidential, privileged, regulated, or proprietary information. Reader outputs inspect answer behavior and are not professional advice; verify factual claims before relying on them. See and the ."
 a "what deletion means" href="/retention.html"
 a "privacy policy" href="/privacy.html"

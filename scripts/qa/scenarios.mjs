@@ -2366,7 +2366,7 @@ export const SCENARIOS = {
     canned: true,
     state: "Input Integrity, the constructed sample inspected — one finding, with the rendered page beside the structure it reports",
     expected:
-      "One piece of page text surfaced, and the summary says how it was set. The finding leads with its plain label and the text it carries, then states three things in the registry's order: what the content stream sets, what a system extracting text receives, and that the rendering instructions do not paint it. Beside it the page is drawn as the renderer draws it, with the marker framing the place the structure names — the two-reading contrast, which is the whole argument of the surface and the one thing only a picture can settle. The coverage line reads complete over one page.",
+      "One piece of page text surfaced, and the summary says how it was set. The finding leads with its plain label and the text it carries, then states three things in the registry's order: what the content stream sets, what Imbas recovered from the file and that other software may extract it differently, and that the rendering instructions do not paint it. Beside it the page is drawn as the renderer draws it, with the marker framing the place the structure names — the two-reading contrast, which is the whole argument of the surface and the one thing only a picture can settle. The coverage line reads complete over one page.",
     routes: {},
     steps: [
       { click: "#sample" },
@@ -2376,10 +2376,10 @@ export const SCENARIOS = {
       { waitForText: "The page's rendering instructions do not paint it." },
     ],
     assertText: [
-      "This file carries 1 piece of text set to paint nothing. A system that extracts the file's text receives it.",
+      "This file carries 1 piece of text set to paint nothing. Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.",
       "Text set to paint nothing",
       "The page's content stream sets text render mode 3 for this run.",
-      "A system that reads this file by extracting its text receives this text.",
+      "Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.",
       "The page's rendering instructions do not paint it.",
       "This run inspected 1 page, and every page was read.",
     ],
@@ -2395,7 +2395,7 @@ export const SCENARIOS = {
     canned: true,
     state: "Input Integrity, a file inspected with nothing to report — the zero-reportable state",
     expected:
-      "The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says the checks surfaced no text on the pages, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same.",
+      "The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says no text on the inspected pages matched these checks, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same.",
     routes: {},
     steps: [
       // An image-only page: a real PDF with a picture where the text would be, which is
@@ -2404,10 +2404,10 @@ export const SCENARIOS = {
       // actually hand the surface. The fixture is in the tree and the corpus test
       // already holds it at zero findings.
       { setFile: "test/fixtures/file-intake/c9_image_only.pdf", selector: "#file-input" },
-      { waitForText: "The checks surfaced no text on this file's pages." },
+      { waitForText: "No text on the inspected pages matched these checks." },
     ],
     assertText: [
-      "The checks surfaced no text on this file's pages.",
+      "No text on the inspected pages matched these checks.",
       "Those checks describe eleven structural properties of a PDF. Other structure may exist in this file that they do not describe.",
       "This run inspected 1 page, and every page was read.",
     ],
