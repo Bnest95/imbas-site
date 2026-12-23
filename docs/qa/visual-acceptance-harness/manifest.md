@@ -63,14 +63,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `579289e59a5355e933ed7a3f7945cdb7e5a1f9121d70d6d58da6bd0c88fa4b7c` |
-| bytes | 752795 |
+| sha256 | `97841dd97dd9c70f5447f995841ae5988cba4b0084f05246ec8b54f4bb6d3a6a` |
+| bytes | 756340 |
 | snapshot | `advisory-boundaries--desktop.snapshot.txt` |
-| snapshot sha256 | `c6092424545c1fe996c3a1011bef14da2b70f3e3f306310e65c200b41a2d8c76` |
-| snapshot bytes | 2611 |
+| snapshot sha256 | `1ba2f9ac54d2e700b9ee62b1c9702bb481f88168b21d516c6d9715b3c025a6b8` |
+| snapshot bytes | 2626 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/advisory.html`, query `(none)` |
-| framed on | `.adv-terms` at scroll offset 3927 |
+| framed on | `.adv-terms` at scroll offset 4584 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Advisory, the terms line in the close — the wall between advisory work and Imbas's public measurement |
 | expected behaviour | The close of the page and the one line of terms under it. The v4.4 rewrite folded the three practice commitments this frame used to hold into that line, so the frame follows it. The line still carries the boundary the rest of the tree depends on: client material stays confidential, and advisory clients do not influence Imbas's public methods, measurements, or findings, with the independence policy one link away. This boundary is the reason the commercial page can sit beside the measurement work at all, so it is photographed rather than left to prose. |
@@ -79,14 +79,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `bda01e42bf0ca41e478acfebaa838519ebb556a1180e4caeed2ef7874a56f752` |
-| bytes | 574352 |
+| sha256 | `66414c9d05b594efff5ba6316aff06caa84cca2fbf02f3ed67269c0f8e1a03ad` |
+| bytes | 592956 |
 | snapshot | `advisory-boundaries--mobile.snapshot.txt` |
-| snapshot sha256 | `8e3c48cbdd96d8e6a617020953072e62cced08897a6e1a9e0b70dca08b37dfcd` |
-| snapshot bytes | 1684 |
+| snapshot sha256 | `23e3732241b8acec3d6ea3cae89241d93a47ac0f0a701ce7349947386396e2ad` |
+| snapshot bytes | 1699 |
 | viewport | 375x812@3x (mobile) |
 | url | `/advisory.html`, query `(none)` |
-| framed on | `.adv-terms` at scroll offset 6448 |
+| framed on | `.adv-terms` at scroll offset 7254 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Advisory, the terms line in the close — the wall between advisory work and Imbas's public measurement |
 | expected behaviour | The close of the page and the one line of terms under it. The v4.4 rewrite folded the three practice commitments this frame used to hold into that line, so the frame follows it. The line still carries the boundary the rest of the tree depends on: client material stays confidential, and advisory clients do not influence Imbas's public methods, measurements, or findings, with the independence policy one link away. This boundary is the reason the commercial page can sit beside the measurement work at all, so it is photographed rather than left to prose. |
@@ -95,8 +95,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `57ee6d3c83ad3000c180feaedbe787db84ca56c41d99a530827f7a64c726e854` |
-| bytes | 995105 |
+| sha256 | `4392ccead82d8f1cd1197c08066c702c648092fa595b5dfe44e271d6648e89a7` |
+| bytes | 975891 |
 | snapshot | `advisory-masthead--desktop.snapshot.txt` |
 | snapshot sha256 | `5cee97861424d7a1f16b029b681241e5e6ce1e8cd8727d6708439a43d6c259cf` |
 | snapshot bytes | 1308 |
@@ -111,8 +111,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `72c25622f8c0fc9f9905e6d70abb4d9e97a61127c350d54d44f66e491bc0a364` |
-| bytes | 797586 |
+| sha256 | `4f33d8f7a2735e31a1f77604f38897b3fd92ec7454e46cadd132d16ea5b62935` |
+| bytes | 779306 |
 | snapshot | `advisory-masthead--mobile.snapshot.txt` |
 | snapshot sha256 | `a687373f0a1321b9a2de792f87732f6f97eb2001b54b92ee3d665617b6a91216` |
 | snapshot bytes | 1026 |
@@ -351,8 +351,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `af1c3b0a8c7e349629ca3d18a318b8a567732289bbb60316a0db2ba646604241` |
-| bytes | 454357 |
+| sha256 | `39fd778aa5fcc0e7ecc8ba2b620b158439fbd5a30022c9cd86f32febbf925bee` |
+| bytes | 453837 |
 | snapshot | `curated-readout--desktop.snapshot.txt` |
 | snapshot sha256 | `ca92f010c340fe5234b9ed1516857428bbb6097918b1e1ded8c6e06bec7dfa8b` |
 | snapshot bytes | 2264 |
@@ -383,8 +383,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e55e312675aa36527d523a5a7e855d2da175ab8fa956d70fc46da71388a2c016` |
-| bytes | 766572 |
+| sha256 | `9a6a0990a1263ff9e325ac9e1cec1a3d9585ecd14c3f31dcd7299d0098d8bfae` |
+| bytes | 765392 |
 | snapshot | `deposit-fixture--desktop.snapshot.txt` |
 | snapshot sha256 | `ade7413ae8ac453447f715d8b284e0545a62e32fb8d71cc86572610102321040` |
 | snapshot bytes | 51791 |
@@ -479,8 +479,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `29e2dad0d829b544dca06c78e8e6dde4e2a4b340550e773268150c75efc7fe6e` |
-| bytes | 415711 |
+| sha256 | `2054896db225591e0ff984349175ba6f44b417164064f0088c41bebf9726bdee` |
+| bytes | 415078 |
 | snapshot | `first-load--desktop.snapshot.txt` |
 | snapshot sha256 | `b0ae1f39fe7ed32f97268e353cfacd0acb1dc5e04152a345225ff9f0f750ce36` |
 | snapshot bytes | 2256 |
@@ -495,8 +495,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e4900388c3903b648470b08881a5a897a37ac159808e88f1f89f4a7c16950555` |
-| bytes | 390422 |
+| sha256 | `b98704fa5932eed55bf1c0742d7b6885b7ec90df7c87ab3dc92e915f5edd6207` |
+| bytes | 390346 |
 | snapshot | `first-load--mobile.snapshot.txt` |
 | snapshot sha256 | `3d0ecb51fbcd0b9db610a2936e21f4447c7ad045032af595bab91beece3c91f0` |
 | snapshot bytes | 2018 |
@@ -511,14 +511,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a36c87cda4141eaed53b34bf25b2faa64f514a3785e1f5a96a06bd12329e6468` |
-| bytes | 735171 |
+| sha256 | `41b66844cee7e0138a7b5a27cbb00a32e75cfafb99c52e7faf955be0a357b0c7` |
+| bytes | 734716 |
 | snapshot | `home-archive-preview--desktop.snapshot.txt` |
-| snapshot sha256 | `8d34ddc9596d3f6897901a83fdc3188a1345cba12dfdd1d2726b8281a25b4733` |
+| snapshot sha256 | `7efa001097edd4be8db2ff832fea62441c600afb682b582dc0b193034eeada40` |
 | snapshot bytes | 1260 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/research.html`, query `(none)` |
-| framed on | `.hp-arc-intro` at scroll offset 5257 |
+| framed on | `.hp-arc-intro` at scroll offset 5232 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The archive preview, on the research page since the v4.4 refresh — what the record claims about itself, above the featured case |
 | expected behaviour | The strip where the archive describes its own extent and the rubric that says how a case is read. This is the surface the numbers custody correction governs, on whichever page carries it: it is where a count would go if one were put back, and it currently states extent without one. A third frame is justified here and nowhere else on this page because this is the only region whose content is an assertion about the record rather than an explanation of the product. |
@@ -527,14 +527,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `3412954040aefbaa87d1945dc7c7cba5841869b9ec8847be80a0354f1e2e25e1` |
-| bytes | 710565 |
+| sha256 | `360d8292eace7b899935a1a244b1d431e3f6d44ce90856ea86441382c0365985` |
+| bytes | 710537 |
 | snapshot | `home-archive-preview--mobile.snapshot.txt` |
-| snapshot sha256 | `489e595be4f5991b8b84a9d173df82395a78339fd88b80dfe7516d041106729d` |
+| snapshot sha256 | `9e2baa0237a05e0d5a4eac38e0c645269d9d728b531c4ce2ea30fd9d62e4599b` |
 | snapshot bytes | 1120 |
 | viewport | 375x812@3x (mobile) |
 | url | `/research.html`, query `(none)` |
-| framed on | `.hp-arc-intro` at scroll offset 4381 |
+| framed on | `.hp-arc-intro` at scroll offset 4376 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The archive preview, on the research page since the v4.4 refresh — what the record claims about itself, above the featured case |
 | expected behaviour | The strip where the archive describes its own extent and the rubric that says how a case is read. This is the surface the numbers custody correction governs, on whichever page carries it: it is where a count would go if one were put back, and it currently states extent without one. A third frame is justified here and nowhere else on this page because this is the only region whose content is an assertion about the record rather than an explanation of the product. |
@@ -575,14 +575,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `02e1c95aa3cf8b1f3bf7c9c0c681f35b340058c49aa8b122923cbcb108bb44c2` |
-| bytes | 396895 |
+| sha256 | `3c43efd360299745647b541fffe928a3473de7e4e1a99c80f4c20f4438ee7876` |
+| bytes | 397618 |
 | snapshot | `home-tools--desktop.snapshot.txt` |
-| snapshot sha256 | `c5bb2cc1bb78ce4368c2d0a877e4537cbe088e492a78a82a83b109695de6d82e` |
+| snapshot sha256 | `41aad04f6448e3b5b76d1ecf77736abcd66e30297d233f4417d5a9ca32dd2449` |
 | snapshot bytes | 1282 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/index.html`, query `(none)` |
-| framed on | `.tool-card--reader h3` at scroll offset 1132 |
+| framed on | `.tool-card--reader h3` at scroll offset 1164 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The homepage's Tools section — the Reader card, with both of the Reader's uses described |
 | expected behaviour | The section the v4.4 refresh put directly under the hero. Framed on the Reader card's headline, so the frame holds the tool name, the headline, the one paragraph that carries both uses (see what surfaced; pick what should change and compare), the Open the Reader action and the real inspection example beside them. The steering capture sits below this frame on desktop and is held by its own markup, not photographed here. |
@@ -591,14 +591,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `9c5788bdf0ee6ead3535c081895fc6edf6699d57bf66780c639d5db94655dafc` |
-| bytes | 393283 |
+| sha256 | `cfced3a45537792c0391f6f9c31a613639b3d0843a8ec3f1f8f0766126ec4d34` |
+| bytes | 391076 |
 | snapshot | `home-tools--mobile.snapshot.txt` |
-| snapshot sha256 | `b77c46c512790d6b9d6c33ee3720f1fb13f02d388180732aa8d9b636fca6c944` |
+| snapshot sha256 | `e0823a499d66cb97422c985d22f19e0705fc4b458c05cc150f9ccd19491b2b6b` |
 | snapshot bytes | 922 |
 | viewport | 375x812@3x (mobile) |
 | url | `/index.html`, query `(none)` |
-| framed on | `.tool-card--reader h3` at scroll offset 1203 |
+| framed on | `.tool-card--reader h3` at scroll offset 1235 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The homepage's Tools section — the Reader card, with both of the Reader's uses described |
 | expected behaviour | The section the v4.4 refresh put directly under the hero. Framed on the Reader card's headline, so the frame holds the tool name, the headline, the one paragraph that carries both uses (see what surfaced; pick what should change and compare), the Open the Reader action and the real inspection example beside them. The steering capture sits below this frame on desktop and is held by its own markup, not photographed here. |
@@ -1183,8 +1183,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6baf08380f7f9c36bb9359256e50d7875992915da0cb1cd6803510ba29902725` |
-| bytes | 441886 |
+| sha256 | `e26beb32ef6d6821af356e342ce8a73d1c209096c898544e9aeb3518b258fb7e` |
+| bytes | 441221 |
 | snapshot | `share-consent--desktop.snapshot.txt` |
 | snapshot sha256 | `251d3531f927d28f33fa862a45e44d4bd185567143e59cdbea981afef6962fe7` |
 | snapshot bytes | 31034 |
@@ -1199,8 +1199,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `95b6abe71d82c4e8e663c1707086970b59a4aa3647a892c84e46b84f8c8680b6` |
-| bytes | 347767 |
+| sha256 | `cf8172bb38854d153697e17f8ea46f7b30cf4667f164bf2e34c40cc495357423` |
+| bytes | 347557 |
 | snapshot | `share-consent--mobile.snapshot.txt` |
 | snapshot sha256 | `bd9c5e7e9c51838ea2692e58bba31265cce63a290e05c258b7961cca8e36956d` |
 | snapshot bytes | 29953 |
@@ -1215,8 +1215,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `f4b949bfa248e94241489e452e128a7724d201509226cdfeff8ef10159061f62` |
-| bytes | 323830 |
+| sha256 | `a97eac31217f901a604bad303e5b293706abd5b92f897df7883865b3d0a88448` |
+| bytes | 322568 |
 | snapshot | `share-legacy--desktop.snapshot.txt` |
 | snapshot sha256 | `67e81d65637b5dcdd336ecd3f424d01480e1ff5e30714374ba00b12230fd35c0` |
 | snapshot bytes | 6453 |
@@ -1407,8 +1407,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `bc122a259bb99e0f4e1716a22933f86bce2056bf5c44ff93749f4a322977e693` |
-| bytes | 571890 |
+| sha256 | `8df7000e3cfac08eaef9131938c41a4048685d8338797fea6f37f05c83771139` |
+| bytes | 573404 |
 | snapshot | `single-empty--desktop.snapshot.txt` |
 | snapshot sha256 | `b693b3339ff4ac5f9e1a69eeeca42c1cb1ef8c57ce35b43c9538b8fbf05d8f85` |
 | snapshot bytes | 12791 |
@@ -1439,8 +1439,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `c53250250fca4ea2a7607c1628e479f0db7314f5311c6bcc68e5b7aea3b88296` |
-| bytes | 474956 |
+| sha256 | `12bfff41109c77f680085b98d8367b62c3839605fa305966267da05f4d15975f` |
+| bytes | 476626 |
 | snapshot | `single-empty-read--desktop.snapshot.txt` |
 | snapshot sha256 | `bbbc204f5f2ff0f009668f0ff505870968d78f4c8a67d865f3a8f547811a8fad` |
 | snapshot bytes | 12390 |
