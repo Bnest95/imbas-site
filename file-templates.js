@@ -844,6 +844,16 @@ export const CONCLUSION_TEMPLATES = Object.freeze(
         `Those checks describe ${DESCRIBED_CLASS_COUNT_WORD} structural properties of a PDF. ` +
         "Other structure may exist in this file that they do not describe.",
     },
+    {
+      // Stands in the no-match statement's place when the inspected pages carry no text
+      // run at all, as a scanned page does. "Nothing matched" over a page with nothing to
+      // match reads as a clean result. The scope sentence still follows. Wording from the
+      // PR 4 handoff of 2026-12-22.
+      id: "no_page_text_statement",
+      requires: ["page_text.run_count"],
+      requires_values: { "page_text.run_count": 0 },
+      render: () => "The inspected pages hold no text. These checks read text and structure, not what an image shows.",
+    },
 
     // ── how much of the file was read ──────────────────────────────────────────
     {
@@ -966,6 +976,7 @@ export const CONCLUSION_LINT_FIXTURES = Object.freeze([
     },
   },
   { id: "page_summary.zero", subject: { page_summary: { piece_count: 0 } } },
+  { id: "page_text.none", subject: { page_text: { run_count: 0 } } },
   { id: "coverage.complete.singular", subject: { coverage: { state: "complete", page_count: 1 } } },
   { id: "coverage.complete.plural", subject: { coverage: { state: "complete", page_count: 12 } } },
   {

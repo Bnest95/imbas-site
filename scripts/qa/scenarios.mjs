@@ -2393,9 +2393,9 @@ export const SCENARIOS = {
     page: "/input-integrity.html",
     drivable: true,
     canned: true,
-    state: "Input Integrity, a file inspected with nothing to report — the zero-reportable state",
+    state: "Input Integrity, an image-only page inspected with nothing to report — the zero-reportable state for pages that hold no text",
     expected:
-      "The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says no text on the inspected pages matched these checks, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same.",
+      "The run completed and surfaced nothing, and the page says so without implying the file is clean. The page holds an image and no text, so the statement says the inspected pages hold no text and that these checks read text and structure, not what an image shows, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same.",
     routes: {},
     steps: [
       // An image-only page: a real PDF with a picture where the text would be, which is
@@ -2404,10 +2404,10 @@ export const SCENARIOS = {
       // actually hand the surface. The fixture is in the tree and the corpus test
       // already holds it at zero findings.
       { setFile: "test/fixtures/file-intake/c9_image_only.pdf", selector: "#file-input" },
-      { waitForText: "No text on the inspected pages matched these checks." },
+      { waitForText: "The inspected pages hold no text. These checks read text and structure, not what an image shows." },
     ],
     assertText: [
-      "No text on the inspected pages matched these checks.",
+      "The inspected pages hold no text. These checks read text and structure, not what an image shows.",
       "Those checks describe eleven structural properties of a PDF. Other structure may exist in this file that they do not describe.",
       "This run inspected 1 page, and every page was read.",
     ],
