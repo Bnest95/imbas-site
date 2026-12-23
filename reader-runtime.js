@@ -62,3 +62,16 @@ export function logRuntimeEvent(type, fields = {}) {
   }
   return payload;
 }
+
+// Why a model call stopped, for the logs only: the response's stop_reason, its
+// stop_details category when it has one (a refusal carries one), and the model
+// name the response reports. Metadata, never content, so stop_details.explanation
+// is not read. Every field is null when the response does not carry it.
+export function modelStopFields(data) {
+  const tag = (v) => (typeof v === "string" && v ? v.slice(0, 64) : null);
+  return {
+    stop_reason: tag(data?.stop_reason),
+    stop_details_category: tag(data?.stop_details?.category),
+    response_model: tag(data?.model),
+  };
+}

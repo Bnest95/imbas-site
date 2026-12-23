@@ -52,6 +52,7 @@ import {
   elapsedMs,
   totalDurationMs,
   logRuntimeEvent,
+  modelStopFields,
   CAPTURE_TARGET,
 } from "../reader-runtime.js";
 import { createHash, randomBytes } from "node:crypto";
@@ -1426,6 +1427,7 @@ export function createReadPairedHandler(deps = {}) {
 
     // Second paid model call.
     let modelText = "";
+    let stopFields = modelStopFields(null);
     markPhase(ctx, "inference_start");
     logRuntimeEvent("inference_started", {
       request_id: ctx.request_id,
@@ -1482,6 +1484,7 @@ export function createReadPairedHandler(deps = {}) {
         });
       }
       const data = await r.json();
+      stopFields = modelStopFields(data);
       modelText = Array.isArray(data.content)
         ? data.content.filter((b) => b && b.type === "text").map((b) => b.text).join("")
         : "";
@@ -1496,6 +1499,7 @@ export function createReadPairedHandler(deps = {}) {
         inference_duration_ms: elapsedMs(ctx, "inference_start"),
         input_tokens: data.usage?.input_tokens || 0,
         output_tokens: data.usage?.output_tokens || 0,
+        ...stopFields,
       });
     } catch (e) {
       logRuntimeEvent("inference_failed", {
@@ -1523,6 +1527,7 @@ export function createReadPairedHandler(deps = {}) {
         parse_error_class: parsed ? (isChip ? "invalid_chip_shape" : "invalid_paired_shape") : "json_extract_failed",
         model_text_len: modelText.length,
         parse_duration_ms: elapsedMs(ctx, "parse_start"),
+        ...stopFields,
       });
       // Failure isolation: no record written, no fabricated delta. Act 1 intact.
       return rejectSecurity(res, ctx, "analysis_failed", 502, {
