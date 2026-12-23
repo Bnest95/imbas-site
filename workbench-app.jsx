@@ -6275,7 +6275,10 @@ function ChipLane({ headingRef, onReturn, openedFrom, heldReceipt, enteredVia })
       {entry ? (
         <div className="wb-chip__instruction">
           <p className="wb-act2__prompt-note">{CHIP_UI.card.framing}</p>
-          <pre className="wb-act2__prompt" aria-label="Instruction to paste into your AI">{entry.instruction_text}</pre>
+          {/* Focusable because it scrolls: at 320 and 390 px the longer instructions run
+              past the box's max-height, and a keyboard can only scroll a region it can
+              reach (axe scrollable-region-focusable). */}
+          <pre className="wb-act2__prompt" aria-label="Instruction to paste into your AI" tabIndex={0}>{entry.instruction_text}</pre>
           <div className="wb-reader-result__copy wb-act2__actions">
             <Btn kind="primary" className={copied ? "is-copied" : ""} onClick={copyInstruction}>
               {copied ? CHIP_UI.compose.copy_done : CHIP_UI.compose.copy_label}
