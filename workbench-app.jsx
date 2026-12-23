@@ -5173,6 +5173,18 @@ function pairedRunErrorCopy(err) {
   return "The second read didn't reach the Reader. Your first read is safe. Try the two-question test again shortly.";
 }
 
+// What Compare sends and keeps, said before the button in both doors: the inspection
+// door's paired test and the Steer door's chip lane. Written once so the two doors
+// cannot say different things, and styled like the first check's notice above the
+// inspect button.
+function CompareNotice() {
+  return (
+    <p className="wb-reader-v2__post-privacy wb-reader-v2__privacy-lead wb-act2__compare-notice">
+      Both answers are sent to an AI model (Anthropic) to run the comparison. Imbas stores the second answer and quoted excerpts of both. They aren't published. Don't paste anything sensitive.
+    </p>
+  );
+}
+
 // Reader v2 P2 (Phase B) — the paired test. Mounts under the Act 2 offer: a paste
 // box for the second answer (same caps + escaping as the first paste, via
 // PasteField), a compare button disabled while in flight (the client half of the
@@ -5404,6 +5416,8 @@ function PairedTest({ openReceipt, run, check, onTryCleaner, onPairedChange, inp
 
         <p className="wb-act2__capture-disclosure">{PAIR_CAPTURE_UI.disclosure}</p>
       </div>
+
+      <CompareNotice />
 
       <div className="wb-action-row wb-act2__test-cta">
         <Btn
@@ -6332,6 +6346,8 @@ function ChipLane({ headingRef, onReturn, openedFrom, heldReceipt, enteredVia })
 
             <p className="wb-act2__capture-disclosure">{PAIR_CAPTURE_UI.disclosure}</p>
           </div>
+
+          <CompareNotice />
 
           <div className="wb-action-row wb-act2__test-cta">
             <Btn
