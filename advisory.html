@@ -192,7 +192,6 @@
         <a class="adv-btn" href="#work-with-me">Work with me <span aria-hidden="true">&rarr;</span></a>
         <a class="adv-textlink" href="#adv-help-h2">What I take on</a>
       </div>
-      <p class="adv-free">The first conversation is free.</p>
     </div>
   </section>
 
@@ -206,9 +205,9 @@
         <li><span>Custom tools</span><div><p>I build quoting tools, searchable references and reports from your own records. If you’ve built a tool for your team, I’ll test it on jobs you’ve finished. If I find a gap, I’ll show you what to fix first and how to check that the fix worked.</p><p class="adv-actions"><a class="adv-textlink" href="/custom-software.html">Custom software</a><a class="adv-textlink" href="/software-review.html">Software review</a></p></div></li>
         <li><span>Customer follow-up</span><p>Customer inquiries and follow-ups in one place, each with a next step and someone responsible for it.</p></li>
         <li><span>Implementation</span><p>I connect the tools you use and follow a job from start to finish. If AI saves one person ten minutes and costs someone else twenty, we haven’t made the job any easier.</p></li>
-        <li><span>Training</span><p>Your team learns on its own work, including the exceptions. We practice how to check an answer, spot what’s missing and decide when a person needs to take over.</p></li>
+        <li id="training"><span>Training</span><p>Your team learns on its own work, including the exceptions. We practice how to check an answer, spot what’s missing and decide when a person needs to take over.</p></li>
         <li><span>Research</span><p>A comparison of your options, backed by research into the market, suppliers or competitors.</p></li>
-        <li><span>Customer research</span><p>I talk with customers about why they chose you, how they use your product and where they get stuck. With their permission, I can write up what they learned for other customers.</p></li>
+        <li id="customer-research"><span>Customer research</span><p>I talk with your customers about how they use your product, whether the investment has paid off and what they’d like to see improved. With their permission, I can write a case study that helps other customers weighing the same decision.</p></li>
         <li><span>Positioning</span><p>A clearer offer, based on what customers value and what stops them from buying.</p></li>
       </ul>
     </div>
@@ -229,7 +228,7 @@
               </div>
               <p class="adv-place">Central Pennsylvania</p>
               <p class="adv-founder-p">I built and ran Coastal Roots, a landscaping business in Los Angeles that served more than 200 clients. I was the guy who quoted the job and the guy who had to do it for that price.</p>
-              <p class="adv-founder-p">I’ve also sold industrial cutting tools across the Northeast and led growth at a venture-backed startup. At Imbas I build software and test it against the work people actually do.</p>
+              <p class="adv-founder-p">I joined a venture-backed startup before we had a product, worked directly with the founder and engineers to develop it and led a team of ten as Head of Growth. I’ve also sold industrial cutting tools across the Northeast as the fifth generation to work in my family’s manufacturing business. At Imbas I build software and test it against the work people actually do.</p>
             </div>
           </div>
         </div>
@@ -300,7 +299,6 @@
     <div class="adv-wrap">
       <h2 id="adv-close-h2">Tell me what&rsquo;s slowing you down.</h2>
       <p class="adv-close__note">A recent example is enough. What took longer than it should have? Please leave out confidential details.</p>
-      <p class="adv-close__free">The first conversation is free.</p>
       <div class="reply-block">
         <div class="adv-actions">
           <a class="adv-btn" href="sms:+17179827168?&amp;body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20">Text me <span aria-hidden="true">&rarr;</span></a>
@@ -357,6 +355,15 @@
 
 <script>
   (function () {
+    // A link into this page can land before the web fonts swap in, and the swap shortens the hero
+    // enough to leave the target under the header. Once the fonts are in, land on it again.
+    if (location.hash && document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () {
+        var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) target.scrollIntoView({ block: 'start' });
+      });
+    }
+
     var btn = document.querySelector('.nav__menu-btn');
     var nav = document.getElementById('primary-nav');
     if (btn && nav) {
