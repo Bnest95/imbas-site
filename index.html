@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Imbas — AI tools, research and implementation</title>
+  <title>Imbas — Custom software, AI consulting and training</title>
   <meta name="description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
   <link rel="canonical" href="https://www.imbaslabs.com/">
 
@@ -15,14 +15,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.imbaslabs.com/">
   <meta property="og:site_name" content="Imbas">
-  <meta property="og:title" content="Imbas — AI tools, research and implementation">
+  <meta property="og:title" content="Imbas — Custom software, AI consulting and training">
   <meta property="og:description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
   <meta property="og:image" content="https://www.imbaslabs.com/og-home.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Imbas: Making AI work for you.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Imbas — AI tools, research and implementation">
+  <meta name="twitter:title" content="Imbas — Custom software, AI consulting and training">
   <meta name="twitter:description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
   <meta name="twitter:image" content="https://www.imbaslabs.com/og-home.png">
   <meta name="twitter:image:alt" content="Imbas: Making AI work for you.">
@@ -83,10 +83,14 @@
   .hero2-actions { display: flex !important; max-width: 640px !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem 1.25rem; }
   .hero2-adv { display: inline-flex; align-items: center; gap: .6rem; border: 1px solid var(--ember); color: var(--bg-deep); background: var(--ember); box-shadow: 0 4px 22px rgba(var(--ember-rgb), .34); font-family: var(--font-mono); font-size: max(.875rem, var(--mono-min)); letter-spacing: .16em; text-transform: uppercase; padding: 1.1rem 2rem; text-decoration: none; border-radius: 2px; }
   .hero2-adv:hover { background: var(--ember-soft); border-color: var(--ember-soft); color: var(--bg-deep); box-shadow: 0 6px 26px rgba(var(--ember-rgb), .42); }
-  /* "Work with me" is the hero's primary action, so "Try the Reader" takes the outlined treatment .hero2-adv had. */
-  .hero2-actions .hero__capture button { background: rgba(var(--ember-rgb), .08); color: var(--ember-bright); border-color: var(--ember); box-shadow: none; }
-  .hero2-actions .hero__capture button:hover { background: rgba(var(--ember-rgb), .18); border-color: var(--ember); color: var(--ink-luminous); box-shadow: none; }
-  @media (max-width: 600px) { .hero2-actions > * { width: 100%; } .hero2-actions .hero__capture button, .hero2-adv { width: 100%; justify-content: center; } .hero2-actions .hero__capture { display: flex; } }
+  /* "Work with me" is the hero's primary action. "Meet Brendan" is a link with the outlined look the
+     form button before it had: the .hero__capture button rules in styles.css, restated for a link at
+     each width where they applied, with the outlined colours this page gave that button. */
+  .hero2-meet { display: inline-block; box-sizing: border-box; background: rgba(var(--ember-rgb), .08); color: var(--ember-bright); border: 1px solid var(--ember); border-radius: 2px; font-family: var(--font-mono); font-size: max(var(--mono-min), clamp(0.875rem, 1.9vw, 1rem)); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: normal; text-align: center; white-space: nowrap; padding: 1.15rem 2.85rem; transition: background .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
+  .hero2-meet:hover { background: rgba(var(--ember-rgb), .18); border-color: var(--ember); color: var(--ink-luminous); box-shadow: none; transform: translateY(-1px); }
+  .hero2-meet:active { transform: translateY(0); }
+  @media (max-width: 699px) { main > .hero .hero2-meet { padding: 0.72rem 1.55rem; font-size: max(0.78rem, var(--mono-min)); letter-spacing: 0.13em; margin-bottom: 0.28rem; } }
+  @media (max-width: 600px) { .hero2-actions > * { width: 100%; } .hero2-meet, .hero2-adv { width: 100%; justify-content: center; } }
   /* The eyebrow needs 356px on one line at the 13px mono floor, so phones get two balanced, centred lines without the side rules. */
   @media (max-width: 519px) {
     main > .hero .hero__meta--instrument { text-align: center; text-wrap: balance; }
@@ -216,7 +220,7 @@
     <div class="hero__stage">
 
       <div class="hero__meta hero__meta--instrument reveal">
-        <span class="hero__meta-copy">AI tools, research and implementation</span>
+        <span class="hero__meta-copy">Custom software, AI consulting and training</span>
       </div>
 
       <div class="hero__center">
@@ -231,10 +235,7 @@
 
         <div class="hero__capture-block hero2-actions">
           <a class="hero2-adv" href="/advisory.html">Work with me <span aria-hidden="true">&rarr;</span></a>
-          <form class="hero__capture" action="/reader.html" method="get">
-            <input type="hidden" name="reader" value="1">
-            <button type="submit">Try the Reader</button>
-          </form>
+          <a class="hero2-meet" href="/advisory.html#adv-proof">Meet Brendan</a>
         </div>
 
       </div>

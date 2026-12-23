@@ -168,6 +168,8 @@ export const STYLES = [
   // and the sample landed on the filled "Try the Reader" button beside it (#de6f38), which
   // printed 1.68 for a link that is not on that colour. A viewport capture with the glyphs
   // hidden measured it at 6.21 modal / 5.75 worst band at 1440 and 7.07 / 6.31 at 390.
+  // Those numbers predate 2026-12-23: PR 2 replaced the "Try the Reader" button with the
+  // outlined "Meet Brendan" link (.hero2-meet), and nothing here has measured the new pair.
   ".adv-work span",
   ".adv-built__label",
   ".adv-built__cap",
