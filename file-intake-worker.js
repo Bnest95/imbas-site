@@ -48,6 +48,27 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = new URL("./vendor/pdfjs/pdf.worker.min.
 
 const STANDARD_FONT_DATA_URL = new URL("./vendor/pdfjs/standard_fonts/", import.meta.url).href;
 
+// pdf.js's browser loader checks each data URL against `document.baseURI` before it
+// fetches, and a worker has no document. The check throws, pdf.js logs "Unable to load
+// font data" as a warning, and the read goes on without the standard font data: the
+// degraded read file-intake-pdfjs.js describes, and the one the live page returned for
+// f13_tag_block.pdf. This loader makes the same same-origin fetch without that check. It
+// serves the evidence read only; every other option the read passes is unchanged.
+class WorkerBinaryDataFactory {
+  constructor({ cMapUrl = null, standardFontDataUrl = null, wasmUrl = null }) {
+    this.urls = { cMapUrl, standardFontDataUrl, wasmUrl };
+  }
+
+  async fetch({ kind, filename }) {
+    const base = Object.hasOwn(this.urls, kind) ? this.urls[kind] : null;
+    if (!base) throw new Error(`Ensure that the \`${kind}\` API parameter is provided.`);
+    const url = `${base}${filename}`;
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`Unable to load ${kind} data at: ${url}`);
+    return new Uint8Array(await response.arrayBuffer());
+  }
+}
+
 // Held between messages so a page can be drawn after the walk without re-reading the
 // file. Cleared on reset, which is also what drops the bytes.
 let renderState = null;
@@ -83,7 +104,12 @@ async function inspect({ id, fileName, buffer }) {
   let record;
   try {
     post({ type: "stage", id, stage: "reading" });
-    record = await readPdf({ pdfjsLib, data: bytes, standardFontDataUrl: STANDARD_FONT_DATA_URL });
+    record = await readPdf({
+      pdfjsLib,
+      data: bytes,
+      standardFontDataUrl: STANDARD_FONT_DATA_URL,
+      BinaryDataFactory: WorkerBinaryDataFactory,
+    });
   } catch (err) {
     if (id === latest) post({ type: "result", id, view: failedView(fileName, String(err?.message || err)) });
     return;
