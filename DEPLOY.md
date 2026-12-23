@@ -289,7 +289,7 @@ list of paths it tried. It never installs a browser.
 
 ## Reader inference security (rate limits + spend ceiling)
 
-`POST /api/read` calls Anthropic Opus and is public. Durable abuse controls live in
+`POST /api/read` calls Anthropic and is public. Durable abuse controls live in
 `reader-security.js` (repo root, shared by the `/api` endpoints) and activate when both Upstash env vars are set on Vercel.
 
 Required for **durable** cross-instance protection (recommended before traffic):
@@ -421,7 +421,7 @@ the metered lane:
 |------|------|------|-------------------------|
 | 1 | Follow-up **instruction generation** (the targeted prompt / cleaner bundle) | Free — deterministic, client-side | **Always available**, even at capacity |
 | 2 | The person **runs the follow-up in their own AI** | Free to Imbas | Always available |
-| 3 | **Reader inspection + automated comparison** (`/api/read`, `/api/read-paired`) | Metered (Anthropic Opus) | Withheld coherently when capacity is reached |
+| 3 | **Reader inspection + automated comparison** (`/api/read`, `/api/read-paired`) | Metered (Anthropic) | Withheld coherently when capacity is reached |
 
 ### One coherent capacity-degradation path
 
@@ -554,13 +554,15 @@ created on this base on 2026-07-03 (via the Airtable schema API, not auto-create
 | Field | Source | Notes |
 |-------|--------|-------|
 | `Request ID` | server-side `ctx.request_id` (16 hex) | Ties the row to the `reader_runtime` logs for the same run |
-| `Reader Model` | `MODEL` constant (`claude-opus-4-8`) | The configured Reader model |
+| `Reader Model` | `MODEL` constant (`claude-fable-5-2`) | The configured Reader model |
 | `Reader Prompt Version` | `READER_PROMPT_VERSION` (`reader.v3`) | Bump when `SYSTEM_PROMPT` / output contract changes |
 | `Topic` | request `case.topic` | Empty when the request carries none |
 | `Anchor` | request `case.anchor` | Empty when the request carries none |
 | `Inspected AI Model` | request `inspected_model` (Workbench model select) | Empty when unknown; no new UI, no user requirement |
 | `Source Content Hash` | SHA-256 hex of `open_question` + "\n" + `answer` | Deterministic source fingerprint |
 | `Reader Output Hash` | SHA-256 hex of the output (fixed key order: completeness, the_read, what_was_left_out, how_it_was_shaped, inspection_note, source) | Deterministic read fingerprint |
+
+**Reader Model history:** `claude-opus-4-7` until July 8, 2026; `claude-opus-4-8` until PR #276; `claude-fable-5-2` after it.
 
 **Manual creation (fresh base / new environment):** if you point the Reader at a base where these
 fields do not yet exist, create all eight as **single line text** fields on the Reader Runs table
@@ -593,7 +595,7 @@ The downloadable receipt envelope (`reader-receipt.js`) carries a **versioned co
 fingerprint** in `open_run.provenance`, derived deterministically from the recorded conditions
 only — `reader_model_version`, `inspector_prompt_version`, and `inspector_run_conditions`:
 
-- `condition_fingerprint` — e.g. `cfp.1|model=claude-opus-4-8|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive`
+- `condition_fingerprint` — e.g. `cfp.1|model=claude-fable-5-2|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive`
 - `fingerprint_version` — `CONDITION_FINGERPRINT_VERSION` (`cfp.1`)
 
 Two receipts sharing a fingerprint were produced under the same measurement conditions, so their
