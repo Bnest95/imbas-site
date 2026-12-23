@@ -328,7 +328,7 @@ Existing Reader env vars (unchanged):
   explicit positive ceiling in Production before public traffic (founder input); tests and
   local dev inject a test-only value through `deps.env`. No public or operational claim
   treats any historical development number as a launch ceiling.
-- `READER_MODEL_TIMEOUT_MS` — bound on every Workbench model call (default `45000`).
+- `READER_MODEL_TIMEOUT_MS` — bound on every Workbench model call (default `150000`).
   A stalled provider aborts into the coherent capacity-degradation path (§ below),
   never hangs the request. Distinguished from a plain network error in the logs
   (`failure_class: timeout`) and on the fallback body (`(timeout)` vs `(network)`).
