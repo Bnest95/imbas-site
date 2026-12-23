@@ -133,7 +133,7 @@ const USD_PER_MTOK = { in: 8, out: 40, cacheWrite: 10, cacheRead: 0.2 };
 // Bounded, config-driven ceiling on the second paid model call. Aborts a stalled
 // provider connection into the coherent failure-isolation path (Act 1 intact) instead
 // of hanging. Keep below the platform function ceiling (DEPLOY.md).
-const MODEL_CALL_TIMEOUT_MS = Number(process.env.READER_MODEL_TIMEOUT_MS) || 45000;
+const MODEL_CALL_TIMEOUT_MS = Number(process.env.READER_MODEL_TIMEOUT_MS) || 150000;
 // The one capacity-degradation sentence, verbatim and founder-approved (architecture
 // v3.1 §D) — identical across the Reader 429, the paired 429, and the client Act 2
 // degraded state so every capacity surface speaks with one voice.

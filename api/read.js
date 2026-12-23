@@ -180,7 +180,7 @@ const USD_PER_MTOK = { in: 8, out: 40, cacheWrite: 10, cacheRead: 0.2 }; // Fabl
 // hang the invocation until the platform kills it. Default is generous for adaptive
 // thinking + MAX_TOKENS yet finite; keep it below the platform function ceiling so OUR
 // catch runs first (DEPLOY.md).
-const MODEL_CALL_TIMEOUT_MS = Number(process.env.READER_MODEL_TIMEOUT_MS) || 45000;
+const MODEL_CALL_TIMEOUT_MS = Number(process.env.READER_MODEL_TIMEOUT_MS) || 150000;
 // The one capacity-degradation sentence, verbatim and founder-approved (architecture
 // v3.1 §D). One string across every capacity surface — Reader 429, paired 429, and the
 // client Act 2 degraded state — so the three failure modes (ceiling, timeout, provider
