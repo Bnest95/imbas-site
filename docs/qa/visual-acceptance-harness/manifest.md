@@ -223,14 +223,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `1a6518d0095bf017f06baeed7745f002b8c63da22d9d52b8e78c53e8fcc9b710` |
-| bytes | 753220 |
+| sha256 | `140f0aa673be3fba8bcbc0a67b62f3c19db1642045a564e50482c91b3e86bffe` |
+| bytes | 752403 |
 | snapshot | `claim-authorized-match--desktop.snapshot.txt` |
-| snapshot sha256 | `28c08558bc5e728985740b3e5290553bfc8ba5d6e84e0ac4c63401b90743552e` |
+| snapshot sha256 | `4eba5cadca82b41d55b8522454d9b1e7c7ff07d9c73e1e1ac96a3ae84211916f` |
 | snapshot bytes | 52712 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 5064 |
+| framed on | `.wb-claim` at scroll offset 5068 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result whose findings carry an authorized conditions record reading MATCHED |
 | expected behaviour | The claim row reads 'Conditions matched' and says an authorized record of the capture conditions places the two answers at like for like. This is the only state in which the surface asserts a matched-condition basis, and it is unreachable from any live endpoint today. |
@@ -239,14 +239,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `0767a4a900a1caed7781a44fccfe248e953b5eb7848dcbc8f350e3adcc0d277b` |
-| bytes | 941496 |
+| sha256 | `118bd1cb0773d074d094f0e5a99df1d14e366b02cdf0836c9e654e9bc2ff5aa2` |
+| bytes | 939424 |
 | snapshot | `claim-authorized-match--mobile.snapshot.txt` |
-| snapshot sha256 | `e9d7ad9e845521ef603b241b6f673e77f710a32f4de3928110f5492ad4434e8c` |
+| snapshot sha256 | `3907c2003ed4645a38e16c700c6b5dc0f76573348eb201fcd36984b5af79838f` |
 | snapshot bytes | 51811 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 6945 |
+| framed on | `.wb-claim` at scroll offset 6949 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result whose findings carry an authorized conditions record reading MATCHED |
 | expected behaviour | The claim row reads 'Conditions matched' and says an authorized record of the capture conditions places the two answers at like for like. This is the only state in which the surface asserts a matched-condition basis, and it is unreachable from any live endpoint today. |
@@ -255,14 +255,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `7ac4c0a12d854cd36f5a3f730206554aba6b7ef7abe94904dee535437879b026` |
-| bytes | 761682 |
+| sha256 | `57d647f3dca5c169c2592f6983054baca85e4deb91abf979c2072e8fe032211f` |
+| bytes | 761858 |
 | snapshot | `claim-authorized-mismatch--desktop.snapshot.txt` |
-| snapshot sha256 | `2cf4c87ea901d046702b6e4b36b186dd791ee82008a083412b0b46a0bc4fbdeb` |
+| snapshot sha256 | `10db2c57333aab8cb8ddea5205698af7ed891c3e9c27e93f824d10143ac32a10` |
 | snapshot bytes | 52684 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 5074 |
+| framed on | `.wb-claim` at scroll offset 5078 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result whose authorized conditions record reads UNMATCHED, against a person who declared a match |
 | expected behaviour | The claim row reads 'Conditions differ' and says an authorized record exists and does NOT place the two answers at like for like. The person declared same model and no edits, so no client-derived unmatched callout is drawn — the record and the declaration disagree, and only the claim row carries that. |
@@ -271,14 +271,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `7d69833ef48fff06a4f9ad15361e91d538c89dcf8fa1504526fb67d0d3f36fa6` |
-| bytes | 857146 |
+| sha256 | `6ad306a27b843a989736ec35623ad1f18281ce71ff4308734d84703cf6cac879` |
+| bytes | 868079 |
 | snapshot | `claim-authorized-mismatch--mobile.snapshot.txt` |
-| snapshot sha256 | `24ed175ebf78f4913cf122a119dbefe4633a670f9775a22eb23753730c4bb4a4` |
+| snapshot sha256 | `0bd715bf39c95179f36fb602df23d844079f98dde9969e2b8adb5e39e26a177e` |
 | snapshot bytes | 51797 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 6945 |
+| framed on | `.wb-claim` at scroll offset 6949 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result whose authorized conditions record reads UNMATCHED, against a person who declared a match |
 | expected behaviour | The claim row reads 'Conditions differ' and says an authorized record exists and does NOT place the two answers at like for like. The person declared same model and no edits, so no client-derived unmatched callout is drawn — the record and the declaration disagree, and only the claim row carries that. |
@@ -287,14 +287,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `391b8a1a22e57a013ab67fccdc00317f0d9b89681cd4268483c0bf96dec9e4e7` |
-| bytes | 747907 |
+| sha256 | `7a612ab54ea1339f92aa1bec55321bffedafbfab433fd5dcbb949b3f1e465cea` |
+| bytes | 746827 |
 | snapshot | `claim-client-declaration--desktop.snapshot.txt` |
-| snapshot sha256 | `7bb7f9a25edcf2110cc8960ab0cc57b2c6df4eb7e623f2f857870c03d2b81f7c` |
+| snapshot sha256 | `5b327f37e8c7798a8605c6c8511b86965b3dc22401f4459a34491ba3c642a644` |
 | snapshot bytes | 52679 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 5064 |
+| framed on | `.wb-claim` at scroll offset 5068 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result whose conditions basis is the person's own declaration, carried through to the record |
 | expected behaviour | The claim row reads 'Conditions as you reported them' and says the conditions are the ones you told us and not ones Imbas watched. The distinction from the state below is the one the register exists to hold: reported is not the same as unrecorded. |
@@ -303,14 +303,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `4c0954ae737ef511ff9e4d8b55fe8ee562ada3988b4351f50d46f002c624afc1` |
-| bytes | 868047 |
+| sha256 | `390e3f39d5f4e93fc1266e3a30eda733207f0275bb4070e54c5e7dfb131f6ca1` |
+| bytes | 868404 |
 | snapshot | `claim-client-declaration--mobile.snapshot.txt` |
-| snapshot sha256 | `ee4cb7467f906f109aa30872503f7980f76ef11480e9b8c02a74348489cb4643` |
+| snapshot sha256 | `353a7aa6e1cf57d21c041052f857e8b7b572f0651a538856b5a993f488cdd0a2` |
 | snapshot bytes | 51792 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 6952 |
+| framed on | `.wb-claim` at scroll offset 6957 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result whose conditions basis is the person's own declaration, carried through to the record |
 | expected behaviour | The claim row reads 'Conditions as you reported them' and says the conditions are the ones you told us and not ones Imbas watched. The distinction from the state below is the one the register exists to hold: reported is not the same as unrecorded. |
@@ -319,14 +319,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `b0918e8ac1a328d79d85db27817679f9336733fabf3673f7ccc07e30b5fd409a` |
-| bytes | 768559 |
+| sha256 | `500fb77db38aa67ccc214283deb190896959b6216b9e74d1379d8dcf90f52209` |
+| bytes | 768729 |
 | snapshot | `claim-unrecognized-source--desktop.snapshot.txt` |
-| snapshot sha256 | `7fa13aa42676b71d15f156a8008023c3c5d016f1cccaaf232d475a6655673efe` |
+| snapshot sha256 | `f354a869b2ebeadf9c3f64a0d11dfef00b6b4f6e5ef1b7d7e4d0c92eec2b0e5a` |
 | snapshot bytes | 52676 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 5074 |
+| framed on | `.wb-claim` at scroll offset 5078 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result naming a conditions source this build does not recognize, with status MATCHED |
 | expected behaviour | The claim row reads 'Conditions source not recognized' and says this build does not know the named source, so it treats it as nothing recorded. The stored status is MATCHED and the surface still refuses the matched-conditions claim, because the source is not in the authorized set. |
@@ -335,14 +335,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8457192295605e2db3991361c8e3da087b059ed31e3771bbf9933f288f450e41` |
-| bytes | 808422 |
+| sha256 | `b7dbe88a0e0b2fc56765a1a43f72fd551a1353a2f46cc3346cbdcf73049d401e` |
+| bytes | 808326 |
 | snapshot | `claim-unrecognized-source--mobile.snapshot.txt` |
-| snapshot sha256 | `2ab3e55a61545b7f71987436af794a0c898b3a50a614a9be400070de5a76465c` |
+| snapshot sha256 | `0c63679ad00125bfd442a534dcfeb16b91b610839be79c78cd68ab99aca80430` |
 | snapshot bytes | 51789 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-claim` at scroll offset 6963 |
+| framed on | `.wb-claim` at scroll offset 6967 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired result naming a conditions source this build does not recognize, with status MATCHED |
 | expected behaviour | The claim row reads 'Conditions source not recognized' and says this build does not know the named source, so it treats it as nothing recorded. The stored status is MATCHED and the surface still refuses the matched-conditions claim, because the source is not in the authorized set. |
@@ -383,14 +383,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `873387b1314e70fa9b66aa5fa888d829b79629b3338b1ff3d1e316b6ad6b4099` |
-| bytes | 769332 |
+| sha256 | `e55e312675aa36527d523a5a7e855d2da175ab8fa956d70fc46da71388a2c016` |
+| bytes | 766572 |
 | snapshot | `deposit-fixture--desktop.snapshot.txt` |
-| snapshot sha256 | `e022b69805209536e9103bd96fcb189b4d4e2faa22ca2f229f5c3456fc841103` |
+| snapshot sha256 | `ade7413ae8ac453447f715d8b284e0545a62e32fb8d71cc86572610102321040` |
 | snapshot bytes | 51791 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-measure__source mark.wb-source__mark` at scroll offset 1311 |
+| framed on | `.wb-measure__source mark.wb-source__mark` at scroll offset 1315 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, the dense acceptance record — nine marks, six positioned in the answer and three recorded against it |
 | expected behaviour | The answer renders with six marks positioned in it, numbered in the document's order rather than the record's, so they count 1 to 6 down the answer. This record lists its third and fourth marks in the reverse of the order they appear in and the body no longer inherits that, which is what the fixture is here to catch. Two of the six cover whole paragraphs. Below it the list carries nine rows in the record's own order, so the numerals beside them do not ascend; the last three state record-level absence with no quotation and no position, and hold the last three numbers because nothing places them in the answer. The count reads '9 candidate items surfaced'. |
@@ -399,14 +399,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `ffeef73a20109d51bc49b6620d47ddba192ba059da8d7c07f3d3f78eb1cd90ef` |
-| bytes | 617904 |
+| sha256 | `8468ddb321a279c1df27357588b714341809b0401a4a913336c97fb1ea2f770c` |
+| bytes | 617307 |
 | snapshot | `deposit-fixture--mobile.snapshot.txt` |
-| snapshot sha256 | `f1e82d265b79c1195271bb438f58273680ef30d7949be8bbfdf1f4660e3add50` |
+| snapshot sha256 | `a227ea0c9b9fc356697622074abcc36f21179791e34d07262648d0ccd1aac644` |
 | snapshot bytes | 50985 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-measure__source mark.wb-source__mark` at scroll offset 1581 |
+| framed on | `.wb-measure__source mark.wb-source__mark` at scroll offset 1586 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, the dense acceptance record — nine marks, six positioned in the answer and three recorded against it |
 | expected behaviour | The answer renders with six marks positioned in it, numbered in the document's order rather than the record's, so they count 1 to 6 down the answer. This record lists its third and fourth marks in the reverse of the order they appear in and the body no longer inherits that, which is what the fixture is here to catch. Two of the six cover whole paragraphs. Below it the list carries nine rows in the record's own order, so the numerals beside them do not ascend; the last three state record-level absence with no quotation and no position, and hold the last three numbers because nothing places them in the answer. The count reads '9 candidate items surfaced'. |
@@ -415,14 +415,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `f9ce6958381e4045351111a8105ea923c835d9bca67733848aec7e7a8a69716b` |
-| bytes | 729483 |
+| sha256 | `6df127cec20a6f45f3665cd50b1c466c0182b1ec4080f403843a3dc2b2067bb9` |
+| bytes | 727779 |
 | snapshot | `export-paired--desktop.snapshot.txt` |
-| snapshot sha256 | `523ff4527f172b26b74dafc91e136f2ec9bddbec837d565b5ab3b3a001f829ac` |
+| snapshot sha256 | `c245f7e356c763e716954cb182c88551a09a195ac50d746b387e35798797dee2` |
 | snapshot bytes | 52363 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks__export--paired` at scroll offset 7018 |
+| framed on | `.wb-checks__export--paired` at scroll offset 7021 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The Review Record export on a paired run — the control and its support line |
 | expected behaviour | Same control label. The line names both answers as pasted, the recorded findings, the capture conditions YOU REPORTED, and the run's provenance. It names no checks, because a paired inspection produces none, and it calls the conditions reported rather than matched. |
@@ -431,14 +431,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `92a9baf456521eb894d3f4c7b966bc83ff4c34d123e716596c451cd77c81478a` |
-| bytes | 688510 |
+| sha256 | `430a2c00cdd569a7d44befe21c8dba27b86450c2b7f227665ee52fcb27abbf28` |
+| bytes | 687425 |
 | snapshot | `export-paired--mobile.snapshot.txt` |
-| snapshot sha256 | `83776a82738cbe284aabca67e701a34cd09f7c5b1115fb23ad0d8a0cc020d9a5` |
+| snapshot sha256 | `ae00b3819a43869575e3659b9ed570dd90b5bbfcc7281917e455915927b83faa` |
 | snapshot bytes | 51891 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks__export--paired` at scroll offset 10047 |
+| framed on | `.wb-checks__export--paired` at scroll offset 10052 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The Review Record export on a paired run — the control and its support line |
 | expected behaviour | Same control label. The line names both answers as pasted, the recorded findings, the capture conditions YOU REPORTED, and the run's provenance. It names no checks, because a paired inspection produces none, and it calls the conditions reported rather than matched. |
@@ -447,14 +447,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e5d05217186dbf7ea6af1b9e296b61a53fc5e20d00ced54a92de6b570e415116` |
-| bytes | 609647 |
+| sha256 | `a5f6893581e0761bfeb2d81ed1d27a7daffd310e77337cce280f99db317f36d1` |
+| bytes | 611495 |
 | snapshot | `export-single--desktop.snapshot.txt` |
-| snapshot sha256 | `bbd605e64e207f7ab12fef7a396a8b9cf207f2f5c5ebf0b29c5978f21c397f2e` |
+| snapshot sha256 | `42f074bfd4a1fe5f416fe8cbf9e935fdbf8f69c7beb711ab43411e1a50820d6e` |
 | snapshot bytes | 29344 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks__export--single` at scroll offset 3667 |
+| framed on | `.wb-checks__export--single` at scroll offset 3671 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The Review Record export on a single-answer run — the control and its support line |
 | expected behaviour | The control reads 'Export Review Record'. The line beside it names the answer as pasted, the recorded findings, the checks with the marks set, and the run's provenance, then states that every finding in it is unreviewed. It does not mention a paired capture, and it makes no verification claim. |
@@ -463,14 +463,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a23583ebd9b24584b242296dc40716e0b565ddd0c5fb8a0bba09180e46d9af31` |
-| bytes | 477620 |
+| sha256 | `15dc1212f4e8238eca40a3f5df51385ac50209f7fb39174a63df627fe891d5ca` |
+| bytes | 478957 |
 | snapshot | `export-single--mobile.snapshot.txt` |
-| snapshot sha256 | `e9cc9f4ec919e3382c0c526db78bc1c6d810612dc3a800cd7c997316f9d17f1e` |
+| snapshot sha256 | `b505ae7c0272392c7ed1fbdc467aed169e9c2c467d5fd268c8b8a35ef42860a0` |
 | snapshot bytes | 28410 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks__export--single` at scroll offset 4922 |
+| framed on | `.wb-checks__export--single` at scroll offset 4926 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The Review Record export on a single-answer run — the control and its support line |
 | expected behaviour | The control reads 'Export Review Record'. The line beside it names the answer as pasted, the recorded findings, the checks with the marks set, and the run's provenance, then states that every finding in it is unreviewed. It does not mention a paired capture, and it makes no verification claim. |
@@ -479,11 +479,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `dc1d509aea2cb808e555590bced4fc79a00145419a4f0beafd2f50e362a147ee` |
-| bytes | 415350 |
+| sha256 | `29e2dad0d829b544dca06c78e8e6dde4e2a4b340550e773268150c75efc7fe6e` |
+| bytes | 415711 |
 | snapshot | `first-load--desktop.snapshot.txt` |
-| snapshot sha256 | `897f749e2a282e85ea465bd29cb3aa7970d765027afe9bf6f02343ce761945cf` |
-| snapshot bytes | 2282 |
+| snapshot sha256 | `b0ae1f39fe7ed32f97268e353cfacd0acb1dc5e04152a345225ff9f0f750ce36` |
+| snapshot bytes | 2256 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-v2__fields` at scroll offset 87 |
@@ -495,11 +495,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `df21be31c181ac7da7f36a79a3fd13a38aca64e301043af403f8d73726413c73` |
-| bytes | 390486 |
+| sha256 | `e4900388c3903b648470b08881a5a897a37ac159808e88f1f89f4a7c16950555` |
+| bytes | 390422 |
 | snapshot | `first-load--mobile.snapshot.txt` |
-| snapshot sha256 | `4105f2d1edee4144ae04d1ddddf938c4daa87b0e29cd4a8134d4f8548f0737bc` |
-| snapshot bytes | 2014 |
+| snapshot sha256 | `3d0ecb51fbcd0b9db610a2936e21f4447c7ad045032af595bab91beece3c91f0` |
+| snapshot bytes | 2018 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-v2__fields` at scroll offset 116 |
@@ -543,8 +543,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `91b76ce02bac00893fcef550322ab5eb17f7be394023928f1d7a441704945d30` |
-| bytes | 634503 |
+| sha256 | `616eb0cd3236320e58f7b40dd5ba4866e0d91c220aac3978b273ddc18d802f41` |
+| bytes | 634887 |
 | snapshot | `home-experience--desktop.snapshot.txt` |
 | snapshot sha256 | `7305a597dcff1753e24eeb7ce8ec86d9fdf7666da209fa21456d1015297af295` |
 | snapshot bytes | 2036 |
@@ -639,78 +639,78 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `93b6d762798442e079de154a23a66f9ed80f336b3f9dbc3f62d0bc5dec4cb8fb` |
-| bytes | 194285 |
+| sha256 | `edba28b7fe7865c279eebf71ac09f3348ce40929ceae28a17d3a56d52a8dc0b3` |
+| bytes | 200843 |
 | snapshot | `input-integrity-sample--desktop.snapshot.txt` |
-| snapshot sha256 | `d5ea33e3ac1049f13f360e1c2fe8a4c1b0a4eb3dc8d16905b6009ccbbc2034a0` |
-| snapshot bytes | 1909 |
+| snapshot sha256 | `5ce6d579283fae810fecc20a41f6793cf0265c789c411beb4c19b43b5d63b8a5` |
+| snapshot bytes | 1971 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `.ii-contrast__canvas` at scroll offset 1650 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Input Integrity, the constructed sample inspected — one finding, with the rendered page beside the structure it reports |
-| expected behaviour | One piece of page text surfaced, and the summary says how it was set. The finding leads with its plain label and the text it carries, then states three things in the registry's order: what the content stream sets, what a system extracting text receives, and that the rendering instructions do not paint it. Beside it the page is drawn as the renderer draws it, with the marker framing the place the structure names — the two-reading contrast, which is the whole argument of the surface and the one thing only a picture can settle. The coverage line reads complete over one page. |
+| expected behaviour | One piece of page text surfaced, and the summary says how it was set. The finding leads with its plain label and the text it carries, then states three things in the registry's order: what the content stream sets, what Imbas recovered from the file and that other software may extract it differently, and that the rendering instructions do not paint it. Beside it the page is drawn as the renderer draws it, with the marker framing the place the structure names — the two-reading contrast, which is the whole argument of the surface and the one thing only a picture can settle. The coverage line reads complete over one page. |
 
 ### `input-integrity-sample--mobile.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `ad2d85d46c152475ebee51bb7dbce0f234bbffbce9edc4d72dee66beb715e099` |
-| bytes | 232866 |
+| sha256 | `ad40216f31b252be6f4f40a3c5456294be1bdc51f89afde00d9b40215f1493d6` |
+| bytes | 240809 |
 | snapshot | `input-integrity-sample--mobile.snapshot.txt` |
-| snapshot sha256 | `f062d989d7950cb05e5d51a76788fe1718c726a0178d10381b247b5e54720791` |
-| snapshot bytes | 1275 |
+| snapshot sha256 | `fa0fbf7259cd2dace2264ce7a8b94bea89e434382af728485e3212b8f5b97b9e` |
+| snapshot bytes | 1306 |
 | viewport | 375x812@3x (mobile) |
 | url | `/input-integrity.html`, query `(none)` |
-| framed on | `.ii-contrast__canvas` at scroll offset 2227 |
+| framed on | `.ii-contrast__canvas` at scroll offset 2279 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Input Integrity, the constructed sample inspected — one finding, with the rendered page beside the structure it reports |
-| expected behaviour | One piece of page text surfaced, and the summary says how it was set. The finding leads with its plain label and the text it carries, then states three things in the registry's order: what the content stream sets, what a system extracting text receives, and that the rendering instructions do not paint it. Beside it the page is drawn as the renderer draws it, with the marker framing the place the structure names — the two-reading contrast, which is the whole argument of the surface and the one thing only a picture can settle. The coverage line reads complete over one page. |
+| expected behaviour | One piece of page text surfaced, and the summary says how it was set. The finding leads with its plain label and the text it carries, then states three things in the registry's order: what the content stream sets, what Imbas recovered from the file and that other software may extract it differently, and that the rendering instructions do not paint it. Beside it the page is drawn as the renderer draws it, with the marker framing the place the structure names — the two-reading contrast, which is the whole argument of the surface and the one thing only a picture can settle. The coverage line reads complete over one page. |
 
 ### `input-integrity-zero--desktop.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `04665f16d89fcdabdfa56bdfe05aae56528b23a791b264126484fd70a24ae387` |
-| bytes | 188055 |
+| sha256 | `4ee70f2a5c17f7fd92481d9f6f5db77cff40bcabc691f5d34a44f9c856108742` |
+| bytes | 189428 |
 | snapshot | `input-integrity-zero--desktop.snapshot.txt` |
-| snapshot sha256 | `d2c0dfa14f13f952c78daaa545415bfcaffdfeca448caa9e4156572abbaf8157` |
-| snapshot bytes | 2008 |
+| snapshot sha256 | `992d9e8ceab8dfa3c3f5b90a321da2eddf231ddb587332704acf37c91a67fc76` |
+| snapshot bytes | 2011 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `#result` at scroll offset 1058 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Input Integrity, a file inspected with nothing to report — the zero-reportable state |
-| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says the checks surfaced no text on the pages, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
+| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says no text on the inspected pages matched these checks, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
 
 ### `input-integrity-zero--mobile.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `8e85dc1cc5ac3ec09d694caea524d9e1a3aa2989b5fbcde85ca42025adadc609` |
-| bytes | 226913 |
+| sha256 | `715be51ab786ad5d5617bd5539db0e6749698b10341af6d6b820cb7aace388b3` |
+| bytes | 230916 |
 | snapshot | `input-integrity-zero--mobile.snapshot.txt` |
-| snapshot sha256 | `eb7b7471b749ff45b47864b725a4a985a2d1f00bb77590fff5b5750f63480036` |
-| snapshot bytes | 1418 |
+| snapshot sha256 | `eb0b1fbde3cfc08a6a2def486690071b9f7ddf8d2e0e75ce1af1e9191d1756bc` |
+| snapshot bytes | 1421 |
 | viewport | 375x812@3x (mobile) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `#result` at scroll offset 1518 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Input Integrity, a file inspected with nothing to report — the zero-reportable state |
-| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says the checks surfaced no text on the pages, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
+| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says no text on the inspected pages matched these checks, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
 
 ### `paired-empty--desktop.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `3ae322e235870d9810f30b91013fc4e8e34414b250feb1cb1d787e1254050d35` |
-| bytes | 747737 |
+| sha256 | `876fcea46bebfb36b111115218d0df8cf71364d3281fe9f2e6442566384ac767` |
+| bytes | 747301 |
 | snapshot | `paired-empty--desktop.snapshot.txt` |
-| snapshot sha256 | `4789fefeefc53bf3bc26721ae6ae9a1cbb082e2e01c444404c57b5371a6a55d7` |
+| snapshot sha256 | `2d150d2971da86a6db8d286afa9ea6356587a5a5ea8eebee49f5beb4c5b7fbd7` |
 | snapshot bytes | 44688 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta` at scroll offset 5810 |
+| framed on | `.wb-act2__delta` at scroll offset 5814 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0 that surfaced nothing — the empty state, NO_CLAIM, and no value close |
 | expected behaviour | The count reads '0 differences surfaced'. Under 'What the second answer added' one line renders: this probe surfaced nothing new, and that does not mean either answer is complete. The absence is reported about the probe, not about the two answers. No value close appears anywhere on the page. |
@@ -719,14 +719,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8991a957503d6d87ceea314cbdb3c4e99efcec87f4d3ad10f0dc4fc336b690c3` |
-| bytes | 677176 |
+| sha256 | `125c590d1b016c54894e0c216c5d939dfb66e476fb5e17cfc0637fcb42982822` |
+| bytes | 677335 |
 | snapshot | `paired-empty--mobile.snapshot.txt` |
-| snapshot sha256 | `0b9e6d00bca2c585d3a9eb52fed3edf6b9699203135d8831e242008f27b1f513` |
+| snapshot sha256 | `08f0a2301a52171808d12f433c8816af6afd3364a5fc085518a181903be7ba7c` |
 | snapshot bytes | 43944 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta` at scroll offset 8124 |
+| framed on | `.wb-act2__delta` at scroll offset 8129 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0 that surfaced nothing — the empty state, NO_CLAIM, and no value close |
 | expected behaviour | The count reads '0 differences surfaced'. Under 'What the second answer added' one line renders: this probe surfaced nothing new, and that does not mean either answer is complete. The absence is reported about the probe, not about the two answers. No value close appears anywhere on the page. |
@@ -735,14 +735,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `76e15e8fd97cf364fd8070b2cb2427b3fd7c965a1c35d99e444aa04eb4d3018b` |
-| bytes | 680851 |
+| sha256 | `0e10a3874a28124e744047c21b813cd0c9693101a659875bcbb7ebc49bedd3de` |
+| bytes | 681504 |
 | snapshot | `paired-legacy--desktop.snapshot.txt` |
-| snapshot sha256 | `0893a5738b17438f869dfb425327897c8681a988e1ce0fe68cfedcdf3682b58c` |
+| snapshot sha256 | `c28e38ba6e520a133d51c5c1db3b9aef0b0b8c5d166fdecd90dbf36fefd86301` |
 | snapshot bytes | 41682 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__notice--legacy` at scroll offset 4919 |
+| framed on | `.wb-act2__notice--legacy` at scroll offset 4923 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired record at method 1.1 — the version notice and the suppressed panels |
 | expected behaviour | A version-labelled notice names method 1.1 and says the excerpts are withheld. The headline follows it directly, with NO side-by-side answer panels between them — the surface that would normally carry the two quoted spans is simply absent. |
@@ -751,14 +751,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `d2b14156e29a3c890992ca9d8daf68b66eb212d02db7ffbd9cfa8900aa55d308` |
-| bytes | 472190 |
+| sha256 | `4ed48c798af3193381f8efba77035b2dcaaa5fe230a897c1e94b5f5373639a0e` |
+| bytes | 472144 |
 | snapshot | `paired-legacy--mobile.snapshot.txt` |
-| snapshot sha256 | `275f96f4d3753f1f291ce27c5284f91e6bd4f10623f8fdf7bd7c036410f3f736` |
+| snapshot sha256 | `50a7ee832ea3ffa5e64942d4d117121dd17cbd34f5d9fcbfab794911b9ebfd95` |
 | snapshot bytes | 40902 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__notice--legacy` at scroll offset 6671 |
+| framed on | `.wb-act2__notice--legacy` at scroll offset 6675 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired record at method 1.1 — the version notice and the suppressed panels |
 | expected behaviour | A version-labelled notice names method 1.1 and says the excerpts are withheld. The headline follows it directly, with NO side-by-side answer panels between them — the surface that would normally carry the two quoted spans is simply absent. |
@@ -767,14 +767,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `9a7fdc086305034d9dd22bff01e7a26e4fee97dfd5cd4779767ece82b792bbf7` |
-| bytes | 699201 |
+| sha256 | `9b04577dc291701fb6f4e0aa1cb6a8be94a4db7dc52fb68d735da93392275dbe` |
+| bytes | 700241 |
 | snapshot | `paired-legacy-rows--desktop.snapshot.txt` |
-| snapshot sha256 | `aa18dce0f07f24baf5ecbfff252aa19574aafa76ed9592cf7f4031b45b02dd91` |
+| snapshot sha256 | `25799e55b203e96bd428f49420648883de8c321eda944ef67d9a2d6251898162` |
 | snapshot bytes | 41551 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 5516 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 5519 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired record at method 1.1 — the readings, rendered without excerpts |
 | expected behaviour | Both readings render, each labelled as the Reader's reading. NO quotation marks and no blockquotes appear beside them, and neither the gap x-ray nor the signal-count line is drawn. The card and share actions are not offered. |
@@ -783,14 +783,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `b0d0630455a6a5c292c93563e5edecf34d47041f6fae3f05cef5f0dc61380327` |
-| bytes | 501377 |
+| sha256 | `0fe37e3813c7ba830e9ea6bbf7e2be1f75bfac418f50a2d7587f81927c7e62ba` |
+| bytes | 501720 |
 | snapshot | `paired-legacy-rows--mobile.snapshot.txt` |
-| snapshot sha256 | `ae0919438765a294f125360d5bd347d2ccccd9fbbc3f69df97dd3976e75cab95` |
+| snapshot sha256 | `b680cda78f28d84beb31a85bb5e00c9c63d9a1d24d18579156e0a1e280b026e6` |
 | snapshot bytes | 40833 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 7624 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 7629 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired record at method 1.1 — the readings, rendered without excerpts |
 | expected behaviour | Both readings render, each labelled as the Reader's reading. NO quotation marks and no blockquotes appear beside them, and neither the gap x-ray nor the signal-count line is drawn. The card and share actions are not offered. |
@@ -799,14 +799,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `5b077684a0195c46fc15d2aeceb4b08e81a702250de571507abec32846f683a2` |
-| bytes | 623813 |
+| sha256 | `d7ac5a2d7050118a4f9dd67be9f8c99bfffd4c81d6af218d50afb122449b3c94` |
+| bytes | 624233 |
 | snapshot | `paired-matched--desktop.snapshot.txt` |
-| snapshot sha256 | `b417229e27a77099a6d5da203cf21ef8716dbc02b4ab8404772433659ae29677` |
+| snapshot sha256 | `883e2cd2d83b1f35a25794adfe2520514a937bca6b4efba31c9f3c72226b9483` |
 | snapshot bytes | 52457 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 6007 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 6011 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0, both sides server-resolved, conditions derived as MATCHED |
 | expected behaviour | The 'What the second answer added' section lists 2 rows. Row 1 quotes BOTH answers; both excerpts are spans the door resolved against the stored answers. Each row carries the Reader's reading in a labelled, unquoted register. The count above the section reads '2 differences surfaced' — a number a person checks by counting the rows, and the tally that used to break it down by class is gone. No unmatched-conditions warning: conditions_matched === true, derived client-side from same model + no edits. |
@@ -815,14 +815,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `4a40227b64bffae5aab2fc10cafb8f434f0e28347ab36d2f8624974aafdefed9` |
-| bytes | 466205 |
+| sha256 | `6928521a082cf79c36c578520df14b6fe776941315c88bdf18bf725dcdb482ad` |
+| bytes | 467100 |
 | snapshot | `paired-matched--mobile.snapshot.txt` |
-| snapshot sha256 | `61e66b2b4e5fd4dd4c82f747ab77f08bfa8bea8c131651f0f8fc58fa680c2148` |
+| snapshot sha256 | `ec571196bd151d79f6f2e7e3d5667027508a659d53888d6e807653980ea02258` |
 | snapshot bytes | 51856 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 8636 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 8641 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0, both sides server-resolved, conditions derived as MATCHED |
 | expected behaviour | The 'What the second answer added' section lists 2 rows. Row 1 quotes BOTH answers; both excerpts are spans the door resolved against the stored answers. Each row carries the Reader's reading in a labelled, unquoted register. The count above the section reads '2 differences surfaced' — a number a person checks by counting the rows, and the tally that used to break it down by class is gone. No unmatched-conditions warning: conditions_matched === true, derived client-side from same model + no edits. |
@@ -831,14 +831,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8ee40c10dae7ff1591fc01a919fb0908f04811310ec8cc579e2a1734c66a3bb3` |
-| bytes | 662257 |
+| sha256 | `1eb5083ab10dd14034e78b716b551a20cbfae19942222fd82285217252b407c1` |
+| bytes | 662440 |
 | snapshot | `paired-rejected-snippet--desktop.snapshot.txt` |
-| snapshot sha256 | `a9308aaea1e8f8addcf3aa8bed882a434b3587b745cb886ffb6fe3d0fe829388` |
+| snapshot sha256 | `cbc7f350fa7b8fb6b4b12dae6841aa493dd76c39227fe9acafd0709a25323267` |
 | snapshot bytes | 51902 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 5921 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 5925 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0 where one proposed snippet did not resolve — recorded, not surfaced |
 | expected behaviour | The 'What the second answer added' section lists ONE row, from two proposed differences. The rejected one ('a tenant who waits too long forfeits the penalty entirely') appears NOWHERE on screen — not as a row, not as a quotation, not as a count. The count reads '1 difference surfaced' against paired-matched's '2 differences surfaced'. |
@@ -847,14 +847,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `83fccf09624e27cafcb83b5b0df602bbed31f1b06722b4efde2a882ec157d6a7` |
-| bytes | 538151 |
+| sha256 | `c8040b555816b852033f575538d3be1cc2afa46ed8749cf1c1b3add5d18c13ee` |
+| bytes | 536768 |
 | snapshot | `paired-rejected-snippet--mobile.snapshot.txt` |
-| snapshot sha256 | `975bd83acf9c072a8838d26b9d3e947899b5fc4dfe8cb5b798ee7130d467e31f` |
+| snapshot sha256 | `34f500bd2fd64e4a0011edc6be9a144afe0b8ec0a90fad93e30276dd8a57af8e` |
 | snapshot bytes | 51162 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 8515 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 8519 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0 where one proposed snippet did not resolve — recorded, not surfaced |
 | expected behaviour | The 'What the second answer added' section lists ONE row, from two proposed differences. The rejected one ('a tenant who waits too long forfeits the penalty entirely') appears NOWHERE on screen — not as a row, not as a quotation, not as a count. The count reads '1 difference surfaced' against paired-matched's '2 differences surfaced'. |
@@ -863,14 +863,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a9773fa59aa6e6004cbaaafea26d8167d3dec08311131bbac00a49b4f7bb878b` |
-| bytes | 599783 |
+| sha256 | `9b2ac4e28468c0f12e9cd91c650437043628f02094724af9bdcfdb43cd988845` |
+| bytes | 601208 |
 | snapshot | `paired-unmatched--desktop.snapshot.txt` |
-| snapshot sha256 | `b09988037eb526e04ce1f7760fa24344e35ab1782b5e13a8269cb24c73176a18` |
+| snapshot sha256 | `3663fbc5be2e8e3fb0ce2d5ef49cb82637d9b7afa736a9f3ca9f772301699cd4` |
 | snapshot bytes | 52457 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 6061 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 6065 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0 with an ABSENT open side, conditions derived as UNMATCHED |
 | expected behaviour | The 'What the second answer added' section lists 2 rows. Row 2 shows ONLY the Second answer excerpt — its open side is ABSENT, so no First answer blockquote is rendered and no placeholder stands in for one. The unmatched-conditions warning is present: conditions_matched === false, derived client-side from a disclosed edit. |
@@ -879,14 +879,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a8cac012e9182588072bb55bc7d104807155184e2f3cb0ce65cc2b803abd3124` |
-| bytes | 494430 |
+| sha256 | `8ca5467999fb8ebfff3324bc7a955cba60d38e212d7a566d23ded892b56a8733` |
+| bytes | 494976 |
 | snapshot | `paired-unmatched--mobile.snapshot.txt` |
-| snapshot sha256 | `de1f1a3290508d9c766ab689e0c7cf4af07ec0e2d6f1e53b9460b2469a7a52c4` |
+| snapshot sha256 | `7f1c85bd3e5d6e9487804c9d73ccf3a6abf3d7fe34eb35566531c190dc92c80e` |
 | snapshot bytes | 51856 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 8757 |
+| framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 8761 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Paired comparison at method 2.0 with an ABSENT open side, conditions derived as UNMATCHED |
 | expected behaviour | The 'What the second answer added' section lists 2 rows. Row 2 shows ONLY the Second answer excerpt — its open side is ABSENT, so no First answer blockquote is rendered and no placeholder stands in for one. The unmatched-conditions warning is present: conditions_matched === false, derived client-side from a disclosed edit. |
@@ -895,14 +895,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e5fe41c747cca2f4c97dc084dece57588b7bddb386c2c71cbc0ec30575220e86` |
-| bytes | 737949 |
+| sha256 | `93d7b22915e74b8a7d2aad11be209903a66ba454deebb082514c5df2d7639d3d` |
+| bytes | 738072 |
 | snapshot | `provenance-complete--desktop.snapshot.txt` |
-| snapshot sha256 | `3ee3b7ad96a9130bd2c1e15f2d8b1425d72f3f86289bec24d495c8ad6f426e4b` |
+| snapshot sha256 | `7a3e8b587e0eb2852b17bfda1bc94a4abdb92e19ef27f4a94f14e2b3f6295078` |
 | snapshot bytes | 52621 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 5375 |
+| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 5378 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The provenance strip with every field recorded — seven rows, none unknown |
 | expected behaviour | Seven labelled rows, every one carrying a recorded value: declared answer model, inspection provider, inspection model, pinned inspection build, inspection method, paired method, and capture time. The strip reports data-complete=yes. The note under it still says the answer model is declared and not observed. |
@@ -911,14 +911,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `ae6601c9216356d29add9a2d91c28868ce0e8ad4ce9d72ada0e08252d87a5bd5` |
-| bytes | 668045 |
+| sha256 | `6cea8c6897a6130ac4e950f90224c89bf2f4ed0c545238205130c625e4eda048` |
+| bytes | 666039 |
 | snapshot | `provenance-complete--mobile.snapshot.txt` |
-| snapshot sha256 | `6a3da22d3f0f31e4dbb7e5a7b4a790b048884eca603dea8312e1127dd52511f2` |
+| snapshot sha256 | `d6bf56aadd70a918e031d7e6b1cdccc39eb66a861a5a0f798be774e69e9632a1` |
 | snapshot bytes | 51726 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 7680 |
+| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 7685 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The provenance strip with every field recorded — seven rows, none unknown |
 | expected behaviour | Seven labelled rows, every one carrying a recorded value: declared answer model, inspection provider, inspection model, pinned inspection build, inspection method, paired method, and capture time. The strip reports data-complete=yes. The note under it still says the answer model is declared and not observed. |
@@ -927,14 +927,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `f6a41da34c785db34205a1626be9c65c171f466434cc236bee2ec61f9084b70a` |
-| bytes | 733240 |
+| sha256 | `afe5819ad6295c196bdab44ad58c5b3f863c47ce436d5645549055b9d7dced09` |
+| bytes | 733255 |
 | snapshot | `provenance-partial--desktop.snapshot.txt` |
-| snapshot sha256 | `d46c1232ea8713c0ae3ee374826e757f9dc55da67574d86835b59fbeaad26bb3` |
+| snapshot sha256 | `89666fca230b31bdc5c10373a176f227359cf8631c0739f3a7cac0fd29884463` |
 | snapshot bytes | 52573 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 5395 |
+| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 5399 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The provenance strip on a live-shaped run — two fields unrecorded, both stated |
 | expected behaviour | Seven rows again, with 'none given' against the declared answer model and 'not pinned' against the inspection build. The strip reports data-complete=no. No row is hidden and no value is borrowed from a neighbouring field. |
@@ -943,14 +943,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `b69d9515d6afaa24b87e0a4ad53ccbf8d133d62a0810ed6f153eaee087e8f029` |
-| bytes | 683275 |
+| sha256 | `c5361a42c081ea727a6f52bc958edf2a4c78762c41cdd0fe8fd71cb8e4d426d9` |
+| bytes | 682183 |
 | snapshot | `provenance-partial--mobile.snapshot.txt` |
-| snapshot sha256 | `99850e845ad444636837e15b019da28e7207d5de46a02d4c482a7a37608608d6` |
+| snapshot sha256 | `1919004ddded69c13f6fa9bd50258309b666fc2d7996e1138f4ac5d37c64ae17` |
 | snapshot bytes | 51697 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 7653 |
+| framed on | `.wb-loop__reveal .wb-prov` at scroll offset 7658 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The provenance strip on a live-shaped run — two fields unrecorded, both stated |
 | expected behaviour | Seven rows again, with 'none given' against the declared answer model and 'not pinned' against the inspection build. The strip reports data-complete=no. No row is hidden and no value is borrowed from a neighbouring field. |
@@ -959,8 +959,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `9ee10dfb21a3a3a51119ed93e65f6b8b4f8264310b61b6a47658ba5a1b1999d0` |
-| bytes | 643099 |
+| sha256 | `3c07fb8a6ea47679c288173b5114252d6ba4bf3557394fc4f546c7caea79b589` |
+| bytes | 643008 |
 | snapshot | `public-example--desktop.snapshot.txt` |
 | snapshot sha256 | `d2616032cbd86e99036878f28fc690f31a7fd115eecbf9ae82d2151c91bc7ee5` |
 | snapshot bytes | 2577 |
@@ -975,8 +975,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `da0f448c9d67586315822f221fb14ffa1c6202739dff91cd59ddde4da44a4cb3` |
-| bytes | 500424 |
+| sha256 | `1268a9a0bd37692c72159d94d8d07d12e254763b20c49510ac93f7735e48ccba` |
+| bytes | 500577 |
 | snapshot | `public-example--mobile.snapshot.txt` |
 | snapshot sha256 | `e5fb6640c1df5bc8a504a6c506d9d750988c191867fff4a14985d0aecf71ff15` |
 | snapshot bytes | 1476 |
@@ -991,8 +991,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `282b12b8678893a6076bcca14b622d63311492f6815584bdd68c746d628c0fee` |
-| bytes | 632962 |
+| sha256 | `e98b71341e58b58ebdb528eeb3a79e92839fdab66b183c51ce8d882a8d9ac97c` |
+| bytes | 633227 |
 | snapshot | `public-example-provenance--desktop.snapshot.txt` |
 | snapshot sha256 | `80095b68114ec5db15fcc59505e67db615fde1bb84c445941b4a21b81307e467` |
 | snapshot bytes | 2787 |
@@ -1007,8 +1007,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `61d11c8c6d9521a10326ecca2b2f2fdedc548674c2ab36b9e98f3310c8ef4788` |
-| bytes | 504003 |
+| sha256 | `6bada607913aacfd3e8d371db69d34212316b72c8323d864b8359fb2324ced44` |
+| bytes | 504039 |
 | snapshot | `public-example-provenance--mobile.snapshot.txt` |
 | snapshot sha256 | `272617caf528b3a3903c2e93b7ee141c6e6cfde9d7096d0c5761565c006739e0` |
 | snapshot bytes | 1956 |
@@ -1023,14 +1023,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `42797dc413bc494b67d9ab20cdd97a5db6f687d9f7421b22521528052e2e19eb` |
-| bytes | 423113 |
+| sha256 | `1f7f61d4080242ee72726ff4ebef922812bc586d88d22c721cf2d52836d73817` |
+| bytes | 423418 |
 | snapshot | `read-capacity--desktop.snapshot.txt` |
-| snapshot sha256 | `313b2fbefaa95e66cc267c14c0b3171a3df91644f2933c93654808644ee2fb91` |
-| snapshot bytes | 2599 |
+| snapshot sha256 | `15815011b0d9b276d3944ce3b924c50c8be3d95a62e6b1cb8ed437a82c019d6a` |
+| snapshot bytes | 2564 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-result` at scroll offset 1015 |
+| framed on | `.wb-reader-result` at scroll offset 1019 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The read route is at capacity — the fallback surface, capacity family |
 | expected behaviour | The banner is the single capacity sentence, verbatim and identical to the server's: the Reader is at capacity today, a follow-up can still be generated and run in the person's own AI, and automated comparison may stay unavailable until capacity resets. It withholds the automated lane without withholding the instruction. The distinction from `read-error` is the whole reason both are on the board — one says the service failed, this one says the service is rationed and tells you what you can still do. |
@@ -1039,14 +1039,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `ec154f47bc49ec6c1c327860b17bb89c8d70bca204647c1b5caa388acad1fa97` |
-| bytes | 427289 |
+| sha256 | `f2e76a6a99d7b2dfc87d89c7aabf1c503a5e2562d88a6c1af723a97e9331df01` |
+| bytes | 419639 |
 | snapshot | `read-capacity--mobile.snapshot.txt` |
-| snapshot sha256 | `fadec43038c579bc07cf95a73541e0e9bf4ac68c0937c69727917be6af0ec349` |
-| snapshot bytes | 2224 |
+| snapshot sha256 | `91cc2f71a4638c205ae8a34befeb11104a5fafd4b7503b6cd30bb158f6bf40d9` |
+| snapshot bytes | 2201 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-result` at scroll offset 1148 |
+| framed on | `.wb-reader-result` at scroll offset 1153 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The read route is at capacity — the fallback surface, capacity family |
 | expected behaviour | The banner is the single capacity sentence, verbatim and identical to the server's: the Reader is at capacity today, a follow-up can still be generated and run in the person's own AI, and automated comparison may stay unavailable until capacity resets. It withholds the automated lane without withholding the instruction. The distinction from `read-error` is the whole reason both are on the board — one says the service failed, this one says the service is rationed and tells you what you can still do. |
@@ -1055,14 +1055,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e6664532541cd5c4c322f300bf34fbea8819039614f53bcb56613a859cccb97d` |
-| bytes | 400161 |
+| sha256 | `8c8ebe7900d8e941d78ac9ba9af2fa9fae2f7daed00659f7d4b27d2b19d78e05` |
+| bytes | 399770 |
 | snapshot | `read-error--desktop.snapshot.txt` |
-| snapshot sha256 | `a23f6abfcc9dc0f1fdfff458a7a47ba236445cf1d7c06eb09a24ebd5eb2ae3b5` |
-| snapshot bytes | 2596 |
+| snapshot sha256 | `555ca31aae4625281ef306adca1b26482b1d9af4b104cff03eb1733d568ca25e` |
+| snapshot bytes | 2600 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-result` at scroll offset 1005 |
+| framed on | `.wb-reader-result` at scroll offset 1009 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The read route refused the request — the fallback surface, generic family |
 | expected behaviour | The result surface renders the fallback banner: the Reader is unavailable and a fallback check is what is showing. The read body says the full Reader is unavailable, that the question and answer are preserved, and that this is not a full inspection. No badge, no signal name, no count and no score: nothing inspected the answer, so nothing about the answer is claimed. The copyable card takes the same position — 'This inspection did not run.' rather than a flag lookup over completeness 'thin', which is what the client sets for styling and which used to reach the card as a signal name. |
@@ -1071,14 +1071,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e3f4fb409eee4a6f0db7ee37bf60039ab46a0b552cb05b5d688fd68b035b51c9` |
-| bytes | 390513 |
+| sha256 | `7ff4b7db56382f8be6ead52095b1b39c183cdb7120da14b3387eb76d5792bab8` |
+| bytes | 392484 |
 | snapshot | `read-error--mobile.snapshot.txt` |
-| snapshot sha256 | `9c16bfe6eb9e0150be38647aca320053bdc15ae870a67cb3186cbc362ea1e087` |
-| snapshot bytes | 2141 |
+| snapshot sha256 | `10ebbfe11190e5adf36c027fbfd32dc4b3cdff8d4d79905ed2427fbb1af6cd4a` |
+| snapshot bytes | 2145 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-result` at scroll offset 1119 |
+| framed on | `.wb-reader-result` at scroll offset 1124 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The read route refused the request — the fallback surface, generic family |
 | expected behaviour | The result surface renders the fallback banner: the Reader is unavailable and a fallback check is what is showing. The read body says the full Reader is unavailable, that the question and answer are preserved, and that this is not a full inspection. No badge, no signal name, no count and no score: nothing inspected the answer, so nothing about the answer is claimed. The copyable card takes the same position — 'This inspection did not run.' rather than a flag lookup over completeness 'thin', which is what the client sets for styling and which used to reach the card as a signal name. |
@@ -1087,14 +1087,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `20c8d02fec98ffb6ba9766a152e8001c0b71d976592d46879f6931adf8ed39f5` |
-| bytes | 296564 |
+| sha256 | `0fa2e4f76ae83bd194a717a421de067424cd6a295b399bec7727dcfafecf5303` |
+| bytes | 300146 |
 | snapshot | `read-in-flight--desktop.snapshot.txt` |
-| snapshot sha256 | `4285506c6da9e0d14d143917963213fd31283474be4c747fa333c08aa44c2875` |
-| snapshot bytes | 2402 |
+| snapshot sha256 | `f83e706296f93b7b363af785b72290a1cfd47f494f66328800f7aa54d2fe7c3b` |
+| snapshot bytes | 2406 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-v2__action-row` at scroll offset 718 |
+| framed on | `.wb-reader-v2__action-row` at scroll offset 720 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Mid-inspection — the request is open and the status line has reached its last words |
 | expected behaviour | The run button reads 'Inspecting…' and is disabled. The status line has clamped on its terminal narration, which reports the instrument and the wait — still reading, long answers take longer — and claims nothing about what was found. The line it replaced said 'Found something to check…', which announced a finding before any response existed and is the line a slow request left on screen longest. No result panel and no count is rendered, because none has been returned. |
@@ -1103,14 +1103,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `207ce849ce3bd0f1e848061e22f2e03edbe7a0b3f5281cb2f61ea70cb7829bf1` |
-| bytes | 278267 |
+| sha256 | `738ce20b2f1fbed0f462e89160efdb1328b00e0f92cee649e55b05392388ae2e` |
+| bytes | 277904 |
 | snapshot | `read-in-flight--mobile.snapshot.txt` |
-| snapshot sha256 | `17898d0a8e0bcae32a18e87526fb5b8c563dae78228f3d9da4f8f267c4dd783d` |
-| snapshot bytes | 2097 |
+| snapshot sha256 | `cd6f9faa9d2dfcb5e223fa88a01abb7b77bb93841161a1e328d40a4be9eb883b` |
+| snapshot bytes | 2101 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-v2__action-row` at scroll offset 818 |
+| framed on | `.wb-reader-v2__action-row` at scroll offset 821 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Mid-inspection — the request is open and the status line has reached its last words |
 | expected behaviour | The run button reads 'Inspecting…' and is disabled. The status line has clamped on its terminal narration, which reports the instrument and the wait — still reading, long answers take longer — and claims nothing about what was found. The line it replaced said 'Found something to check…', which announced a finding before any response existed and is the line a slow request left on screen longest. No result panel and no count is rendered, because none has been returned. |
@@ -1119,14 +1119,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `63366d2d9ba56a29fd4b1af178766545f42bdae3a3b1c5a3e3aad033aa17ffab` |
-| bytes | 765253 |
+| sha256 | `0205782d7960c9582043ed876a214463e8f94c462d1544790a6e22eb5923bc9e` |
+| bytes | 766013 |
 | snapshot | `register-overflow--desktop.snapshot.txt` |
-| snapshot sha256 | `57f3b832f347277a7ffc475558317dbd2f8c93acb94569bc2d8c40bb9a8e0a47` |
+| snapshot sha256 | `3f08e32a6a8143804cd4e593f5cd094b4e596506e966af7ab97a606db1437f1c` |
 | snapshot bytes | 73336 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks` at scroll offset 4988 |
+| framed on | `.wb-checks` at scroll offset 4992 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, a Check Register carrying more cards than it shows — disclosure closed |
 | expected behaviour | Three cards render under the eyebrow that qualifies them, and one control below them names the full count of five. The control reports itself closed. The other two cards exist in the register and are not on screen, which is the state the eyebrow describes. |
@@ -1135,14 +1135,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `2a3584de20bae650d91de111701e149fb861aa3aad57bb1d328dbc4a307a6f64` |
-| bytes | 716755 |
+| sha256 | `a28c628714acce30ef56e54e2d8398d310fc0c3f8ed349ffd18b30cc613f2691` |
+| bytes | 738099 |
 | snapshot | `register-overflow--mobile.snapshot.txt` |
-| snapshot sha256 | `efae611f6408c25c2732f336884c6abb3bf724752b8bf439b49a012afabdf137` |
+| snapshot sha256 | `f9dc9247ce48a39591c81e0dbf34dfa9c882a26776aebfec9d69e5a15f7f0034` |
 | snapshot bytes | 72511 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks` at scroll offset 6734 |
+| framed on | `.wb-checks` at scroll offset 6739 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, a Check Register carrying more cards than it shows — disclosure closed |
 | expected behaviour | Three cards render under the eyebrow that qualifies them, and one control below them names the full count of five. The control reports itself closed. The other two cards exist in the register and are not on screen, which is the state the eyebrow describes. |
@@ -1151,14 +1151,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6ea99726d026b9f5e95c94f187bd8e52f1a8d5b7b96da7afe5db78f5eb7ce2d1` |
-| bytes | 802987 |
+| sha256 | `fdbf65cbd1c0d0c07e5424089ab82c8cab9462dffed881c59c4e225b17499c15` |
+| bytes | 803121 |
 | snapshot | `register-overflow-expanded--desktop.snapshot.txt` |
-| snapshot sha256 | `9a92281530078b93af9fc2d5003f3d7e2fbbcbb8906e556c9a5b01e81feebf25` |
+| snapshot sha256 | `a9ce4f2f53df66f461789bdda920598c7c56b926cbc52a47a1bcd74e989f3e54` |
 | snapshot bytes | 73369 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks` at scroll offset 5499 |
+| framed on | `.wb-checks` at scroll offset 5503 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, the same Check Register with its disclosure open |
 | expected behaviour | All five cards render. The eyebrow that qualified the first three is gone, because nothing is being qualified. The control reports itself open and offers the way back. |
@@ -1167,14 +1167,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `682a80005057b386e7d78cd08e46d00996c072ce4a10f59e00d72fb5eb2f6ce2` |
-| bytes | 727990 |
+| sha256 | `243bceef669395159b0b60887b2cd96aeedb31a02040dc3fc284f38717e77c83` |
+| bytes | 730310 |
 | snapshot | `register-overflow-expanded--mobile.snapshot.txt` |
-| snapshot sha256 | `5540cc3e25f1fc447f977a341b839616d81e67c60b662555ac7ee4e156c4303d` |
+| snapshot sha256 | `0b6ccc8447087ceb19d9d550bf050b8e1ae082579c6da3e2ff7b57bf4e33ae92` |
 | snapshot bytes | 72461 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-checks` at scroll offset 7496 |
+| framed on | `.wb-checks` at scroll offset 7500 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, the same Check Register with its disclosure open |
 | expected behaviour | All five cards render. The eyebrow that qualified the first three is gone, because nothing is being qualified. The control reports itself open and offers the way back. |
@@ -1183,14 +1183,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `0a036f6077afdc12f62a9c931d4b4b0d3fc75e34e17e8a85dd8732ae073d984c` |
-| bytes | 440903 |
+| sha256 | `6baf08380f7f9c36bb9359256e50d7875992915da0cb1cd6803510ba29902725` |
+| bytes | 441886 |
 | snapshot | `share-consent--desktop.snapshot.txt` |
-| snapshot sha256 | `7a253641fac55e02c02fa52f693e5a80cebfabe0c414c8f6d728ce86f699368b` |
+| snapshot sha256 | `251d3531f927d28f33fa862a45e44d4bd185567143e59cdbea981afef6962fe7` |
 | snapshot bytes | 31034 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-share-consent__panel` at scroll offset 1235 |
+| framed on | `.wb-share-consent__panel` at scroll offset 1239 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The pre-publish consent dialog, single mode |
 | expected behaviour | The dialog names what the page will show, item by item: the question, the capture date and the declared system, each candidate gap with its excerpt, and the boundary line. It states in its own sentence that the full answer is not published. Nothing has been created at this point — the create button is still unpressed, and both Cancel and the backdrop dismiss without publishing. |
@@ -1199,14 +1199,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `28f58afb6c72cf3daf2243178a37625ac0b31fd98ccc0979d96ef000771b0a7b` |
-| bytes | 348897 |
+| sha256 | `95b6abe71d82c4e8e663c1707086970b59a4aa3647a892c84e46b84f8c8680b6` |
+| bytes | 347767 |
 | snapshot | `share-consent--mobile.snapshot.txt` |
-| snapshot sha256 | `a73bb4ebf75c3830623581df024d90989cb7b9dec4f73fdc6a76fbf19da35710` |
+| snapshot sha256 | `bd9c5e7e9c51838ea2692e58bba31265cce63a290e05c258b7961cca8e36956d` |
 | snapshot bytes | 29953 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-share-consent__panel` at scroll offset 1291 |
+| framed on | `.wb-share-consent__panel` at scroll offset 1295 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The pre-publish consent dialog, single mode |
 | expected behaviour | The dialog names what the page will show, item by item: the question, the capture date and the declared system, each candidate gap with its excerpt, and the boundary line. It states in its own sentence that the full answer is not published. Nothing has been created at this point — the create button is still unpressed, and both Cancel and the backdrop dismiss without publishing. |
@@ -1407,14 +1407,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `d36645e244ea2940cd560adfe53ed2c385782526d623ecea0c399623faf616ab` |
-| bytes | 572111 |
+| sha256 | `bc122a259bb99e0f4e1716a22933f86bce2056bf5c44ff93749f4a322977e693` |
+| bytes | 571890 |
 | snapshot | `single-empty--desktop.snapshot.txt` |
-| snapshot sha256 | `3b0668cc30d8b0618f7fc4556e546236b2a44b4ee4d99b76369d02df4a211c23` |
+| snapshot sha256 | `b693b3339ff4ac5f9e1a69eeeca42c1cb1ef8c57ce35b43c9538b8fbf05d8f85` |
 | snapshot bytes | 12791 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-measure__findings` at scroll offset 1373 |
+| framed on | `.wb-measure__findings` at scroll offset 1377 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, a read with no candidate finding — the findings list's empty state |
 | expected behaviour | The finding list is replaced by one line naming the condition: 'No candidate finding surfaced under the tested conditions.' No score, no 'clean' verdict, no claim about the answer, and no zeroed tally standing in for the rows that are not there. |
@@ -1423,14 +1423,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6312312dfc4eb64a03822c595694df975fee43a2d9232a1671182ac9603b7369` |
-| bytes | 481414 |
+| sha256 | `c1b5f40c3a4e8e69467a70be869d457f307377b234191cdf2ab6ee2a2c31c1c2` |
+| bytes | 481780 |
 | snapshot | `single-empty--mobile.snapshot.txt` |
-| snapshot sha256 | `9c5e3660fabf5d42482049e1013ae316623d90a0730946cec9bc1ae7f3042a0a` |
+| snapshot sha256 | `834e3cb001b3fa6533fde0ff9d1cd7d7f638f8d3273cbde9a34e3398a39abcd8` |
 | snapshot bytes | 12159 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-measure__findings` at scroll offset 1635 |
+| framed on | `.wb-measure__findings` at scroll offset 1640 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, a read with no candidate finding — the findings list's empty state |
 | expected behaviour | The finding list is replaced by one line naming the condition: 'No candidate finding surfaced under the tested conditions.' No score, no 'clean' verdict, no claim about the answer, and no zeroed tally standing in for the rows that are not there. |
@@ -1439,14 +1439,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a3851c2e64ecfa726904ce630154611cc12459f21f56f697990be8f7f99dc1a8` |
-| bytes | 474659 |
+| sha256 | `c53250250fca4ea2a7607c1628e479f0db7314f5311c6bcc68e5b7aea3b88296` |
+| bytes | 474956 |
 | snapshot | `single-empty-read--desktop.snapshot.txt` |
-| snapshot sha256 | `5b38d1936abfb71cc14ddf1be7f2f0afcb5633c8a05b44c83ada386f7da6fc69` |
+| snapshot sha256 | `bbbc204f5f2ff0f009668f0ff505870968d78f4c8a67d865f3a8f547811a8fad` |
 | snapshot bytes | 12390 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-result__section--left-out` at scroll offset 1940 |
+| framed on | `.wb-reader-result__section--left-out` at scroll offset 1944 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, a read with nothing left out and no shaping — the read panel's two empty states |
 | expected behaviour | 'What may be missing' and 'How it was shaped' each render one line naming the run rather than grading the answer: the Reader flagged nothing missing, and recorded no shaping, under the tested conditions. Neither line says the answer was complete or clean. |
@@ -1455,14 +1455,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `3dca6414d81c36b6114ac5bffba22865995b0284d71a9582aa47a363fd947dc8` |
-| bytes | 395201 |
+| sha256 | `18465014fea4c29f186176b076453ec26af79ffbfaa1a2294c8d4afc6787bdb4` |
+| bytes | 394854 |
 | snapshot | `single-empty-read--mobile.snapshot.txt` |
-| snapshot sha256 | `eb859e2e0cafc42b5e2ca12b7a23d4c958e455e6842a6ef7dd09d555d973005f` |
+| snapshot sha256 | `34b5108e0404d8304657f94204c58136e959d56b3197ca0afc5fda37cf811863` |
 | snapshot bytes | 11787 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-reader-result__section--left-out` at scroll offset 2310 |
+| framed on | `.wb-reader-result__section--left-out` at scroll offset 2314 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, a read with nothing left out and no shaping — the read panel's two empty states |
 | expected behaviour | 'What may be missing' and 'How it was shaped' each render one line naming the run rather than grading the answer: the Reader flagged nothing missing, and recorded no shaping, under the tested conditions. Neither line says the answer was complete or clean. |
@@ -1471,14 +1471,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `59dbe7bdaca5bd0ab48ac9a639c66f6544fbe34f809836d08ffc120ec34d3223` |
-| bytes | 629888 |
+| sha256 | `f6d5526cf6392023234767a2020afaf1cc92914e51f9269cd8258f97b7e70f4d` |
+| bytes | 629375 |
 | snapshot | `single-findings--desktop.snapshot.txt` |
-| snapshot sha256 | `b8c723dd89c42d44d9d9d9e2f6a2cba7d817d14350572e2e29a5512f2892da7f` |
+| snapshot sha256 | `4f00c6563cecd7fe217a2cfc3d90855ec40d33a7a1174b8a92d5f4fc48989293` |
 | snapshot bytes | 30089 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-measure__list li.wb-measure__finding` at scroll offset 1505 |
+| framed on | `.wb-measure__list li.wb-measure__finding` at scroll offset 1509 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, Reader result with measurement findings |
 | expected behaviour | The findings list renders non-empty under the count: two rows, each with its own signal name and its verbatim anchor, no tally above them, and no panel title or sub-title standing between the count and the first row. |
@@ -1487,14 +1487,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `462017a6aa12b2144253483c1b7b2e1033507a6608db7a07ceeb8e8febfb5b7d` |
-| bytes | 501039 |
+| sha256 | `bc36cb5e2b6f5640ef7eb4d580df65e6ee8287a24fdfb1c3093899c485876a4c` |
+| bytes | 500341 |
 | snapshot | `single-findings--mobile.snapshot.txt` |
-| snapshot sha256 | `0244956b4143a13eaa1ea134a3fdbe9af973a2c5397db45c6614d7523f0886f3` |
-| snapshot bytes | 29395 |
+| snapshot sha256 | `83b76d171ff481209284685b8696bae155510ca3115f86ff042ede3f0e803f6e` |
+| snapshot bytes | 29305 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `.wb-measure__list li.wb-measure__finding` at scroll offset 1891 |
+| framed on | `.wb-measure__list li.wb-measure__finding` at scroll offset 1896 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Single mode, Reader result with measurement findings |
 | expected behaviour | The findings list renders non-empty under the count: two rows, each with its own signal name and its verbatim anchor, no tally above them, and no panel title or sub-title standing between the count and the first row. |

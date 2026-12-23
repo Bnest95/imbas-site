@@ -13,7 +13,7 @@ mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 1891
+scroll_offset: 1896
 timezone: UTC
 url: /reader.html
 viewport: 375x812
@@ -677,7 +677,6 @@ viewport: 375x812
 a href="/"
 span "Imbas"
 button "Menu" disabled=false expanded=false
-mark "A landlord must return a security deposit within 30 days of the tenant moving out."
 span "If the landlord keeps any part of the deposit, they have to send an itemized list of deductions."
 mark "Most tenants get the full amount back without any trouble, so there is usually nothing to worry about."
 a "2" href="#wb-finding-single_candidate_item-1"

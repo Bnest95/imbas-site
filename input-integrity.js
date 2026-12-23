@@ -57,21 +57,73 @@ let currentView = null;
 // render request, and the drawing goes into each of their slots.
 const pendingRenders = new Map();
 
+// Every choice of a file gets the next number, and everything that comes back later — a
+// file read, a sample download, a worker message, a page drawing, a failure — is checked
+// against it. A reply for any number but the current one belongs to a file the person has
+// already moved past, and it is dropped whatever it says. Without this a slow sample that
+// arrived after a local file replaced the local file's result, and its receipt with it.
+let selection = 0;
+// The choice whose result has not come back yet, or null when nothing is being read.
+let awaiting = null;
+// The sample download in flight, so a newer choice can cancel it.
+let sampleDownload = null;
+
 function show(name) {
   for (const [key, node] of Object.entries(regions)) {
     if (node) node.hidden = key !== name;
   }
 }
 
+// A new choice supersedes everything before it. The previous result leaves the page with
+// its download, so neither can be read or saved as though it belonged to the new file.
+function beginSelection() {
+  selection += 1;
+  if (sampleDownload) sampleDownload.abort();
+  sampleDownload = null;
+  pendingRenders.clear();
+  currentView = null;
+  if (regions.result) regions.result.replaceChildren();
+  awaiting = null;
+  return selection;
+}
+
 function ensureWorker() {
   if (worker) return worker;
-  worker = new Worker("/file-intake-worker.js", { type: "module" });
-  worker.onmessage = (event) => onWorkerMessage(event.data || {});
-  worker.onerror = () => {
+  const created = new Worker("/file-intake-worker.js", { type: "module" });
+  created.onmessage = (event) => onWorkerMessage(event.data || {});
+  created.onerror = () => onWorkerError(created);
+  worker = created;
+  return created;
+}
+
+// A worker that failed answers nothing more, so it is shut down and the next attempt
+// starts a new one. Keeping it was why a retry after a failure stalled: the file was
+// posted to a worker that would never reply.
+function onWorkerError(failed) {
+  if (failed !== worker) return;
+  worker.onmessage = null;
+  worker.onerror = null;
+  worker.terminate();
+  worker = null;
+  for (const slots of pendingRenders.values()) {
+    for (const slot of slots) slot.replaceChildren(el("p", "ii-contrast__unavailable", COPY.renderUnavailable()));
+  }
+  pendingRenders.clear();
+  if (awaiting === selection) {
+    awaiting = null;
     currentView = unavailableView();
     renderResult(currentView);
-  };
-  return worker;
+  }
+}
+
+// A download or file read that failed for the current choice ends it in the state the
+// page already has for an inspection that never started. One that failed for a choice
+// the person has moved past, including a cancelled sample download, is ignored.
+function readFailed(id) {
+  if (id !== selection) return;
+  awaiting = null;
+  currentView = unavailableView();
+  renderResult(currentView);
 }
 
 // ---------------------------------------------------------------------------
@@ -95,23 +147,46 @@ function clearRefusal() {
 }
 
 async function accept(file) {
+  const id = beginSelection();
   clearRefusal();
   if (!isPdf(file)) {
+    show("none");
     refuse(file.name);
     return;
   }
+  awaiting = id;
   show("processing");
-  const buffer = await file.arrayBuffer();
-  ensureWorker().postMessage({ type: "inspect", fileName: file.name, buffer }, [buffer]);
+  let buffer;
+  try {
+    buffer = await file.arrayBuffer();
+  } catch {
+    readFailed(id);
+    return;
+  }
+  if (id !== selection) return;
+  ensureWorker().postMessage({ type: "inspect", id, fileName: file.name, buffer }, [buffer]);
 }
 
 async function inspectSample(which = "demonstration") {
   const sample = SAMPLES[which];
+  const id = beginSelection();
   clearRefusal();
+  awaiting = id;
   show("processing");
-  const response = await fetch(sample.url);
-  const buffer = await response.arrayBuffer();
-  ensureWorker().postMessage({ type: "inspect", fileName: sample.name, buffer }, [buffer]);
+  const download = new AbortController();
+  sampleDownload = download;
+  let buffer;
+  try {
+    const response = await fetch(sample.url, { signal: download.signal });
+    buffer = await response.arrayBuffer();
+  } catch {
+    readFailed(id);
+    return;
+  } finally {
+    if (sampleDownload === download) sampleDownload = null;
+  }
+  if (id !== selection) return;
+  ensureWorker().postMessage({ type: "inspect", id, fileName: sample.name, buffer }, [buffer]);
 }
 
 // ---------------------------------------------------------------------------
@@ -119,7 +194,14 @@ async function inspectSample(which = "demonstration") {
 // ---------------------------------------------------------------------------
 
 function onWorkerMessage(message) {
+  if (message.id !== selection) {
+    // A drawing for a file nobody is looking at any more. Its memory is released here,
+    // because no slot will ever take it.
+    if (message.bitmap && typeof message.bitmap.close === "function") message.bitmap.close();
+    return;
+  }
   if (message.type === "result") {
+    awaiting = null;
     currentView = message.view;
     renderResult(message.view);
     return;
@@ -174,7 +256,7 @@ function requestPage(slot, pageIndex, width) {
     return;
   }
   pendingRenders.set(pageIndex, [slot]);
-  ensureWorker().postMessage({ type: "render", pageIndex, targetWidth: width });
+  ensureWorker().postMessage({ type: "render", id: selection, pageIndex, targetWidth: width });
 }
 
 // ---------------------------------------------------------------------------
@@ -289,6 +371,10 @@ function renderSummary(view) {
   section.id = "result-summary";
   section.append(el("h2", "ii-summary__heading", COPY.RESULT.summary_label));
 
+  // A read that covered fewer pages than the file has leads with that limit, before its
+  // findings or its no-match sentence. A read that reached no page says only that.
+  if (view.outcome_copy) section.append(el("p", "ii-summary__count ii-summary__outcome", view.outcome_copy));
+
   if (view.zero_reportable) {
     const zero = el("div", "ii-zero");
     zero.append(el("p", "ii-zero__statement", view.zero_reportable.statement));
@@ -296,6 +382,7 @@ function renderSummary(view) {
     section.append(zero);
     return section;
   }
+  if (!view.page_summary_copy) return section;
 
   section.append(el("p", "ii-summary__count", view.page_summary_copy));
   const list = el("ol", "ii-summary__list");
@@ -428,6 +515,9 @@ function renderEstablishes(establishes) {
 // ---------------------------------------------------------------------------
 
 function downloadReceipt(view) {
+  // Only the result on the page can be saved. A button left over from an earlier file
+  // has nothing to hand over.
+  if (view !== currentView) return;
   const receipt = buildReceipt({ view, generatedAt: new Date().toISOString() });
   const blob = new Blob([JSON.stringify(receipt, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);

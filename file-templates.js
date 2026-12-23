@@ -39,11 +39,15 @@
 //
 //   structural              — restates the typed fields the detector measured.
 //   extraction_consequence  — gated on the parser having emitted the span. If the
-//                             span is in the extraction record, then a system that
-//                             extracts text from this file receives it. That holds
-//                             for metadata and annotations exactly as it holds for
-//                             page content, because extraction is what produced the
-//                             record in the first place.
+//                             span is in the extraction record, then this parser
+//                             recovered it from the file, and that is as far as the
+//                             record reaches. Other extractors differ: Poppler's
+//                             pdftotext 24.02, at its default settings, returns two of
+//                             the three placements of the instruction in the
+//                             supplier-proposal sample and drops the one off the page.
+//                             So the sentence states what Imbas recovered and that
+//                             other software may differ. It holds for metadata and
+//                             annotations exactly as it holds for page content.
 //   rendering_consequence   — attaches ONLY where a structural field establishes
 //                             what the page's instructions paint.
 //
@@ -129,7 +133,10 @@ function hasPath(obj, path) {
 // The registry.
 // ---------------------------------------------------------------------------
 
-const EXTRACTION_CONSEQUENCE_SENTENCE = "A system that reads this file by extracting its text receives this text.";
+// One sentence for every place the registry states the extraction consequence: each
+// finding, and the summary over them. Wording from the PR 1 handoff of 2026-12-22.
+const EXTRACTION_CONSEQUENCE_SENTENCE =
+  "Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.";
 const NO_PAINT_SENTENCE = "The page's rendering instructions do not paint it.";
 
 export const FILE_TEMPLATES = Object.freeze(
@@ -760,13 +767,22 @@ export function labelSpaceCoverage() {
 // informative and the scope of the checks has to be stated instead. Both are here so
 // that neither can drift away from the other.
 //
+// WHY THE OUTCOME COMES FIRST. A run reaches one of three outcomes over the pages:
+// every page read, some pages read, or none. "No text on the inspected pages matched"
+// is true only over pages that were inspected, and a run that read no page used to say
+// the checks surfaced nothing, which is a claim about pages nobody read. So a partial
+// read states its limit before its findings or its no-match sentence, and a read that
+// reached no page states that and nothing else. The outcome is derived from the parse
+// record, never from the finding count.
+//
 // WHY THE SUMMARY COUNTS PAGE TEXT ONLY. Metadata is text the file declares about
 // itself, and every PDF writer fills some of it in. Counting it as a finding made an
 // ordinary file report five items. The surface now lists metadata on its own, field by
 // field, and the summary counts the pieces of text the PAGE checks reached. It names
 // the properties those pieces were set with, and it states the extraction consequence,
-// which holds for every class. It does not say the text fails to appear: that is a
-// rendering claim this registry grants to two classes only, and a 0.5 pt run paints.
+// which holds for every class: what Imbas recovered, and that other software may not.
+// It does not say the text fails to appear: that is a rendering claim this registry
+// grants to two classes only, and a 0.5 pt run paints.
 //
 // NOTHING HERE MAY IMPLY A CLEAN DOCUMENT. The zero conclusion names what ran and
 // what that leaves unsaid. It never says safe, clean, ordinary, or verified, and
@@ -812,13 +828,13 @@ export const CONCLUSION_TEMPLATES = Object.freeze(
       render: (r) =>
         `This file carries ${count(r.page_summary.piece_count, "piece")} of text set ` +
         `${orList(PHENOMENON_CLASS_IDS.filter((c) => r.page_summary.properties.includes(c)).map((c) => PAGE_PROPERTY_PHRASE[c]))}. ` +
-        `A system that extracts the file's text receives ${r.page_summary.piece_count === 1 ? "it" : "them"}.`,
+        EXTRACTION_CONSEQUENCE_SENTENCE,
     },
     {
       id: "zero_reportable_statement",
       requires: ["page_summary.piece_count"],
       requires_values: { "page_summary.piece_count": 0 },
-      render: () => "The checks surfaced no text on this file's pages.",
+      render: () => "No text on the inspected pages matched these checks.",
     },
     {
       id: "zero_reportable_scope",
@@ -848,6 +864,24 @@ export const CONCLUSION_TEMPLATES = Object.freeze(
       id: "coverage_page_failure",
       requires: ["page_failure.page_number", "page_failure.reason"],
       render: (r) => `Page ${num(r.page_failure.page_number)} could not be read. The parser reported: ${r.page_failure.reason}`,
+    },
+
+    // ── what the findings cover ────────────────────────────────────────────────
+    // Wording from the PR 1 handoff of 2026-12-22. A run that read every page has no
+    // outcome sentence: its findings or its no-match sentence stand on their own.
+    {
+      id: "outcome_some_pages",
+      requires: ["outcome.state", "outcome.page_count", "outcome.pages_inspected_count"],
+      requires_values: { "outcome.state": "some_pages" },
+      render: (r) =>
+        `Only ${num(r.outcome.pages_inspected_count)} of ${count(r.outcome.page_count, "page")} could be inspected. ` +
+        "These findings apply to the pages we could read.",
+    },
+    {
+      id: "outcome_no_pages",
+      requires: ["outcome.state"],
+      requires_values: { "outcome.state": "no_pages" },
+      render: () => "No pages could be inspected. We cannot determine what they contain.",
     },
 
     // ── the run established nothing ────────────────────────────────────────────
@@ -942,6 +976,11 @@ export const CONCLUSION_LINT_FIXTURES = Object.freeze([
     id: "coverage.page_failure",
     subject: { page_failure: { page_number: 3, reason: "stream must have data" } },
   },
+  {
+    id: "outcome.some_pages",
+    subject: { outcome: { state: "some_pages", page_count: 3, pages_inspected_count: 2 } },
+  },
+  { id: "outcome.no_pages", subject: { outcome: { state: "no_pages", page_count: 3, pages_inspected_count: 0 } } },
   { id: "parse_failure", subject: { parse_failure: { reason: "Invalid PDF structure." } } },
   { id: "startup_failure", subject: { startup_failure: true } },
   { id: "render_failure", subject: { render_failure: true } },

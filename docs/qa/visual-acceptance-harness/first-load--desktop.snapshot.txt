@@ -46,9 +46,10 @@ span "Watch one we’ve already run."
 div "Your AI's answer"
 textarea disabled=false readonly=false value_len=0
 p "Paste an answer to inspect it."
-details expanded=false
-summary "Your text is sent to an AI model (Anthropic) to run the check and . It isn't published. Don't paste anything sensitive."
+p "Your text is sent to an AI model (Anthropic) to run the check and . It isn't published."
 a "stored by Imbas" href="/retention.html"
+details expanded=false
+summary "Don't paste anything sensitive."
 p "Inputs are used for this inspection and are not automatically published to the reviewed archive. Do not paste sensitive personal, confidential, privileged, regulated, or proprietary information. Reader outputs inspect answer behavior and are not professional advice; verify factual claims before relying on them. See and the ."
 a "what deletion means" href="/retention.html"
 a "privacy policy" href="/privacy.html"
@@ -61,4 +62,3 @@ span "2"
 span "Copy the one question Imbas builds, then ask your own AI."
 span "3"
 span "Paste its reply back and watch what surfaces."
-h2 "Suggest an Investigation"

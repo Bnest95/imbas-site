@@ -9,7 +9,7 @@
     "withdrawn_claim": "The historical claim that every surviving result-region free alpha also painted outside the region is WITHDRAWN as inaccurate, by the founder ruling of 2026-08-22. This census measures the opposite: most free-alpha spends in the region are region-only. The scope field on every row of free_alpha_inventory carries the measured answer per declaration.",
     "what_the_free_alpha_count_is_not": "The free-alpha count is NOT a pass/fail R14 compliance threshold. Per the founder ruling of 2026-08-22 it is a governed measurement and a technical-debt and reconciliation signal. A rising count is a thing to look at, never on its own a thing to fix. See r14_adjudication for the ruling in full."
   },
-  "measured_at_master": "39904630278814795d4dd692626f94cabfea355c",
+  "measured_at_master": "9e5aeefcc1b158d4ea9c7aa96866884c7af53ed4",
   "renderer": "HeadlessChrome/148.0.7778.96",
   "coverage_fingerprint": {
     "region_selector": ".wb-reader-v2__result",
@@ -67,7 +67,7 @@
     "sources": [
       {
         "path": "styles.css",
-        "sha256": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4"
+        "sha256": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d"
       },
       {
         "path": "workbench-app.jsx",
@@ -78,7 +78,7 @@
         "sha256": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00"
       }
     ],
-    "sha256": "e1369eb4221f03783998d9d4d1cf8429aa22ee0f27ac2e8bc702d075fe05c151"
+    "sha256": "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac"
   },
   "provenance": {
     "reseal_rule": {
@@ -747,6 +747,80 @@
             "sha256_before": "c9b698c3a879c5167b420c07cbb36a0d0d23710d07172a521ec12e5719d53e65",
             "sha256_after": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4",
             "edit": "comment text only, in three comments of the two blocks appended earlier on this branch: the section heading, the reply-block comment and the person/reviews/close comment no longer say the homepage reuses these rules. No selector, property or value changed, so no declared-token spend, free alpha or adjacent hue moved. The :root ember ramp is byte-identical."
+          }
+        ],
+        "counts_before": {
+          "declared_token_spends": 33,
+          "free_alpha_spends": 13,
+          "distinct_free_alphas": 9,
+          "free_alpha_spends_resting": 7,
+          "free_alpha_spends_pseudo_state_only": 6
+        },
+        "free_alpha_inventory_before": [
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+          "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+          "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+          "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+          "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+          "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+          "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)"
+        ],
+        "counts_after": {
+          "declared_token_spends": 33,
+          "free_alpha_spends": 13,
+          "distinct_free_alphas": 9,
+          "free_alpha_spends_resting": 7,
+          "free_alpha_spends_pseudo_state_only": 6
+        },
+        "counts_identical": true,
+        "free_alpha_inventory_after": [
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+          "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+          "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+          "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+          "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+          "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+          "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)"
+        ],
+        "free_alpha_inventory_identical": true,
+        "measured_state_moved": false,
+        "is_terminal_source_record": false,
+        "authorized_edits_hold_live": null,
+        "sources_recorded_unmoved_hold_live": null,
+        "carries_population_evidence": []
+      },
+      {
+        "date": "2026-12-22",
+        "reason": "authorized source edit in commit 608afed on branch claude/adoring-hypatia-dn7l5e (PR #273), fix G of the PR 1 handoff the founder sent on 2026-12-22: the model lists and citations fit a 320px screen, and three research-page labels reach 6:1. One governed source moved: styles.css. workbench.css was not touched, so the chain carries it through by silence. workbench-app.jsx was edited on the same branch, by fix F in commit cca1aa6, and its governed extraction did not move.",
+        "fingerprint_before": "e1369eb4221f03783998d9d4d1cf8429aa22ee0f27ac2e8bc702d075fe05c151",
+        "fingerprint_after": "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac",
+        "authorized_edits": [
+          {
+            "source": "styles.css",
+            "extraction": "whole file",
+            "sha256_before": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4",
+            "sha256_after": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+            "edit": "removed opacity: var(--mono-min-opacity) from .experience-intake__form-label and .experience-capture__label, which keep color: var(--ink-secondary); added white-space: normal for .archive--home-preview .hp-arc-metrics__item--scope inside @media (max-width: 900px) and for .page--archive .arc-stat-strip__metric--scope inside @media (max-width: 699px); added .page__section#cite-this p { overflow-wrap: anywhere }; and put a comment above each. --ink-secondary is an ink token, not an ember token. No added or removed line names an ember token, an rgba value or a hex colour, and none of these selectors reaches the governed region, so no declared-token spend, free alpha or adjacent hue moved. The :root ember ramp is byte-identical."
+          }
+        ],
+        "edits_that_moved_no_governed_source": [
+          {
+            "source": "workbench-app.jsx",
+            "extraction": "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
+            "sha256_unchanged": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+            "edit": "commit cca1aa6, fix F of the same handoff: the Reader's privacy notice became a paragraph that carries the retention link, followed by the toggle, so the link no longer sits inside the summary. JSX markup only. The five CSS template literals this census extracts are byte-identical."
           }
         ],
         "counts_before": {
@@ -1900,8 +1974,8 @@
       ],
       "terminal": {
         "route": "source",
-        "date": "2026-11-10",
-        "fingerprint_after": "e1369eb4221f03783998d9d4d1cf8429aa22ee0f27ac2e8bc702d075fe05c151"
+        "date": "2026-12-22",
+        "fingerprint_after": "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac"
       },
       "links": [
         {
@@ -2022,12 +2096,21 @@
           "holds": true
         },
         {
-          "link": "2026-11-10/source → live",
+          "link": "2026-11-10/source → 2026-12-22/source",
+          "path": "styles.css",
+          "route": "source",
+          "kind": "moved",
+          "started_from": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4",
+          "produced": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+          "holds": true
+        },
+        {
+          "link": "2026-12-22/source → live",
           "path": "styles.css",
           "route": "source",
           "kind": "terminal",
-          "produced": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4",
-          "live": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4",
+          "produced": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+          "live": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
           "holds": true
         },
         {
@@ -2148,7 +2231,16 @@
           "holds": true
         },
         {
-          "link": "2026-11-10/source → live",
+          "link": "2026-11-10/source → 2026-12-22/source",
+          "path": "workbench-app.jsx",
+          "route": "source",
+          "kind": "held",
+          "started_from": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+          "produced": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+          "holds": true
+        },
+        {
+          "link": "2026-12-22/source → live",
           "path": "workbench-app.jsx",
           "route": "source",
           "kind": "terminal",
@@ -2274,7 +2366,16 @@
           "holds": true
         },
         {
-          "link": "2026-11-10/source → live",
+          "link": "2026-11-10/source → 2026-12-22/source",
+          "path": "workbench.css",
+          "route": "source",
+          "kind": "carried",
+          "started_from": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+          "produced": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+          "holds": true
+        },
+        {
+          "link": "2026-12-22/source → live",
           "path": "workbench.css",
           "route": "source",
           "kind": "terminal",
@@ -2291,7 +2392,7 @@
     {
       "path": "styles.css",
       "extraction": "whole file",
-      "sha256": "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4"
+      "sha256": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d"
     },
     {
       "path": "workbench.css",
