@@ -173,7 +173,7 @@ function resolveSpendCeiling(raw) {
   const n = Number(raw);
   return Number.isFinite(n) && n > 0 ? n : null;
 }
-const USD_PER_MTOK = { in: 5, out: 25, cacheWrite: 6.25, cacheRead: 0.5 }; // Opus 4.8 list
+const USD_PER_MTOK = { in: 8, out: 40, cacheWrite: 10, cacheRead: 0.2 }; // Fable 5.2 list
 // Bounded, config-driven ceiling on a single Workbench model call. A stalled provider
 // connection must abort into the coherent capacity-degradation path (fallback), never
 // hang the invocation until the platform kills it. Default is generous for adaptive

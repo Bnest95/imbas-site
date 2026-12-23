@@ -128,7 +128,7 @@ function resolveSpendCeiling(raw) {
   const n = Number(raw);
   return Number.isFinite(n) && n > 0 ? n : null;
 }
-const USD_PER_MTOK = { in: 5, out: 25, cacheWrite: 6.25, cacheRead: 0.5 };
+const USD_PER_MTOK = { in: 8, out: 40, cacheWrite: 10, cacheRead: 0.2 };
 // Bounded, config-driven ceiling on the second paid model call. Aborts a stalled
 // provider connection into the coherent failure-isolation path (Act 1 intact) instead
 // of hanging. Keep below the platform function ceiling (DEPLOY.md).
