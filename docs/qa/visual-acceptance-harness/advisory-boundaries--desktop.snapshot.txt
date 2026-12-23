@@ -13,7 +13,7 @@ mobile_emulation: false
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 3927
+scroll_offset: 4584
 timezone: UTC
 url: /advisory.html
 viewport: 1440x900
@@ -32,7 +32,7 @@ a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
 span "▾"
 h2 "Tell me what’s slowing you down."
-p "A few lines about what you want to improve and how you handle it now are enough to start."
+p "A recent example is enough. What took longer than it should have? Please leave out confidential details."
 p "The first conversation is free."
 a "Text me" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
 span "→"

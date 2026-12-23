@@ -13,7 +13,7 @@ mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 6448
+scroll_offset: 7254
 timezone: UTC
 url: /advisory.html
 viewport: 375x812
@@ -25,7 +25,7 @@ viewport: 375x812
 a href="/"
 span "Imbas"
 button "Menu" disabled=false expanded=false
-p "A few lines about what you want to improve and how you handle it now are enough to start."
+p "A recent example is enough. What took longer than it should have? Please leave out confidential details."
 p "The first conversation is free."
 a "Text me" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
 span "→"
