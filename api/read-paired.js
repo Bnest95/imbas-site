@@ -96,7 +96,7 @@ import {
   selectSubset,
 } from "../reader-result.js";
 
-const MODEL = "claude-opus-4-8";
+const MODEL = "claude-fable-5-2";
 const ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
 const MAX_TOKENS = 8192;
 // Two answers plus the embedded open receipt travel in one body, so the paired
