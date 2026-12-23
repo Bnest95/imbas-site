@@ -1456,6 +1456,75 @@ export const PROVENANCE_RESEALS = [
       "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)",
     ],
   },
+  // Fix G of the PR 1 handoff moved styles.css. The same branch also edited workbench-app.jsx
+  // (fix F), and that file's governed extraction did not move. It is recorded below, so a
+  // later reader does not infer a second contribution from the branch's diff.
+  {
+    date: "2026-12-22",
+    reason:
+      "authorized source edit in commit 608afed on branch claude/adoring-hypatia-dn7l5e (PR #273), " +
+      "fix G of the PR 1 handoff the founder sent on 2026-12-22: the model lists and citations fit " +
+      "a 320px screen, and three research-page labels reach 6:1. One governed source moved: " +
+      "styles.css. workbench.css was not touched, so the chain carries it through by silence. " +
+      "workbench-app.jsx was edited on the same branch, by fix F in commit cca1aa6, and its " +
+      "governed extraction did not move.",
+    fingerprint_before: "e1369eb4221f03783998d9d4d1cf8429aa22ee0f27ac2e8bc702d075fe05c151",
+    fingerprint_after: "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac",
+    authorized_edits: [
+      {
+        source: "styles.css",
+        extraction: "whole file",
+        sha256_before: "0ec4220cee481686883c590494670b3f51b4dae88add98921a85bd70363643b4",
+        sha256_after: "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+        edit:
+          "removed opacity: var(--mono-min-opacity) from .experience-intake__form-label and " +
+          ".experience-capture__label, which keep color: var(--ink-secondary); added white-space: " +
+          "normal for .archive--home-preview .hp-arc-metrics__item--scope inside @media (max-width: " +
+          "900px) and for .page--archive .arc-stat-strip__metric--scope inside @media (max-width: " +
+          "699px); added .page__section#cite-this p { overflow-wrap: anywhere }; and put a comment " +
+          "above each. --ink-secondary is an ink token, not an ember token. No added or removed line " +
+          "names an ember token, an rgba value or a hex colour, and none of these selectors reaches " +
+          "the governed region, so no declared-token spend, free alpha or adjacent hue moved. The " +
+          ":root ember ramp is byte-identical.",
+      },
+    ],
+    edits_that_moved_no_governed_source: [
+      {
+        source: "workbench-app.jsx",
+        extraction:
+          "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, " +
+          "WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
+        sha256_unchanged: "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+        edit:
+          "commit cca1aa6, fix F of the same handoff: the Reader's privacy notice became a paragraph " +
+          "that carries the retention link, followed by the toggle, so the link no longer sits inside " +
+          "the summary. JSX markup only. The five CSS template literals this census extracts are " +
+          "byte-identical.",
+      },
+    ],
+    counts_before: {
+      declared_token_spends: 33,
+      free_alpha_spends: 13,
+      distinct_free_alphas: 9,
+      free_alpha_spends_resting: 7,
+      free_alpha_spends_pseudo_state_only: 6,
+    },
+    free_alpha_inventory_before: [
+      "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+      "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+      "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+      "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+      "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+      "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+      "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+      "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+      "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+      "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)",
+    ],
+  },
 ];
 
 // ── The population-reseal rule ───────────────────────────────────────────────
