@@ -671,33 +671,33 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `4ee70f2a5c17f7fd92481d9f6f5db77cff40bcabc691f5d34a44f9c856108742` |
-| bytes | 189428 |
+| sha256 | `44f7483ab2da18dd1b13875b188ec75f30f4b873ceffeea8529b9bb77f952ace` |
+| bytes | 194546 |
 | snapshot | `input-integrity-zero--desktop.snapshot.txt` |
-| snapshot sha256 | `992d9e8ceab8dfa3c3f5b90a321da2eddf231ddb587332704acf37c91a67fc76` |
-| snapshot bytes | 2011 |
+| snapshot sha256 | `0a9ff26a75024680f5c5acf49a7eb1b41eb002a0c25a5102aae5c2d9dfaa7db1` |
+| snapshot bytes | 2055 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `#result` at scroll offset 1058 |
 | browser | `HeadlessChrome/148.0.7778.96` |
-| state captured | Input Integrity, a file inspected with nothing to report — the zero-reportable state |
-| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says no text on the inspected pages matched these checks, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
+| state captured | Input Integrity, an image-only page inspected with nothing to report — the zero-reportable state for pages that hold no text |
+| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The page holds an image and no text, so the statement says the inspected pages hold no text and that these checks read text and structure, not what an image shows, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
 
 ### `input-integrity-zero--mobile.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `715be51ab786ad5d5617bd5539db0e6749698b10341af6d6b820cb7aace388b3` |
-| bytes | 230916 |
+| sha256 | `3028720ff49c084610de9a5a809b0aabb1bde934d863f085c250100e39cd3e6a` |
+| bytes | 242404 |
 | snapshot | `input-integrity-zero--mobile.snapshot.txt` |
-| snapshot sha256 | `eb0b1fbde3cfc08a6a2def486690071b9f7ddf8d2e0e75ce1af1e9191d1756bc` |
-| snapshot bytes | 1421 |
+| snapshot sha256 | `a7edd105d788e4395cd5ef04fed72c05861ec9c71a102279c5a11e5953b8f020` |
+| snapshot bytes | 1381 |
 | viewport | 375x812@3x (mobile) |
 | url | `/input-integrity.html`, query `(none)` |
-| framed on | `#result` at scroll offset 1518 |
+| framed on | `#result` at scroll offset 1530 |
 | browser | `HeadlessChrome/148.0.7778.96` |
-| state captured | Input Integrity, a file inspected with nothing to report — the zero-reportable state |
-| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The statement says no text on the inspected pages matched these checks, which names the checks rather than the document, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
+| state captured | Input Integrity, an image-only page inspected with nothing to report — the zero-reportable state for pages that hold no text |
+| expected behaviour | The run completed and surfaced nothing, and the page says so without implying the file is clean. The page holds an image and no text, so the statement says the inspected pages hold no text and that these checks read text and structure, not what an image shows, and the scope line states how many structural properties those checks describe and that other structure may exist which they do not. Coverage still reads complete over one page, because a run that found nothing and a run that could not read the file are different states and must not photograph the same. |
 
 ### `paired-empty--desktop.png`
 

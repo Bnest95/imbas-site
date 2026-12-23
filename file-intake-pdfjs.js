@@ -104,9 +104,12 @@ async function optionalContentRecords(doc) {
  * @param {*} input.pdfjsLib   the pdf.js module namespace
  * @param {Uint8Array} input.data
  * @param {string} input.standardFontDataUrl  required; see the header note
+ * @param {Function} [input.BinaryDataFactory]  passed to pdf.js only when given. The
+ *   browser worker supplies one, because pdf.js's own browser loader cannot run in a
+ *   worker; see file-intake-worker.js. Node uses pdf.js's default.
  * @returns {Promise<object>}
  */
-export async function readPdf({ pdfjsLib, data, standardFontDataUrl }) {
+export async function readPdf({ pdfjsLib, data, standardFontDataUrl, BinaryDataFactory }) {
   if (typeof standardFontDataUrl !== "string" || standardFontDataUrl === "") {
     throw new Error(
       "file-intake: standardFontDataUrl is required — without it pdf.js resolves tag-block codepoints to their low seven bits and the walk is silently degraded evidence.",
@@ -121,6 +124,7 @@ export async function readPdf({ pdfjsLib, data, standardFontDataUrl }) {
     standardFontDataUrl,
     useSystemFonts: false,
     isEvalSupported: false,
+    ...(BinaryDataFactory ? { BinaryDataFactory } : {}),
   });
   const doc = await task.promise;
 

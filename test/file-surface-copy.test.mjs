@@ -149,7 +149,8 @@ test("RECEIPT: the space is 70 strings", () => {
   // look for, the second sample's action, the page-findings heading and the two Document
   // details strings; -1 where the count line became the two-fixture page summary.
   // 2026-12-22: +2 for the two outcome sentences, some pages read and no pages read.
-  assert.equal(STRINGS.length, 70);
+  // PR 4: +1 for the statement that replaces the no-match sentence on pages with no text.
+  assert.equal(STRINGS.length, 71);
 });
 
 // ── (2b) this module CONSUMES the instrument's conclusions, it does not own them ─
@@ -212,6 +213,7 @@ test("this module authors no sentence that depends on run evidence", () => {
     /\bthe parser reported\b/i,
     /\bthis file carries \d+ pieces? of text\b/i,
     /\bno text on the inspected pages matched\b/i,
+    /\bthe inspected pages hold no text\b/i,
     /\bpages? could be inspected\b/i,
     /\b(?:this file|this page|page \d+)\b[^.]*\bcould not be (?:read|drawn)\b/i,
     /\bthe inspection did not start\b/i,
@@ -224,9 +226,10 @@ test("this module authors no sentence that depends on run evidence", () => {
   // state's scope disclosure, which states what the checks describe rather than what
   // this run found, and is correctly not result-shaped. 2026-12-22: the zero pattern
   // follows the new no-match wording, and one pattern covers the two outcome sentences.
+  // PR 4: one more pattern for the no-text statement, so fourteen of fifteen.
   const matchedInRegistry = [...fromRegistry].filter((s) =>
     REPORTS_A_RESULT.some((re) => re.test(s)));
-  assert.equal(matchedInRegistry.length, 13,
+  assert.equal(matchedInRegistry.length, 14,
     "the patterns no longer describe the registry's own conclusions, so this test " +
     "would pass without checking anything");
 

@@ -194,11 +194,12 @@ test("the conclusion claim is exhaustive: every conclusion template contributed 
   assert.equal(new Set(CONCLUSION_SPACE.map((r) => r.template_id)).size, CONCLUSION_TEMPLATES.length);
 });
 
-test("RECEIPT: the conclusion space is 14 strings across 11 templates", () => {
+test("RECEIPT: the conclusion space is 15 strings across 12 templates", () => {
   // 2026-12-22: +2 templates and +2 strings for the outcome sentences, some pages read
-  // and no pages read.
-  assert.equal(CONCLUSION_STRINGS.length, 14);
-  assert.equal(CONCLUSION_TEMPLATES.length, 11);
+  // and no pages read. PR 4: +1 template and +1 string for the statement that stands in
+  // the no-match sentence's place when the inspected pages hold no text.
+  assert.equal(CONCLUSION_STRINGS.length, 15);
+  assert.equal(CONCLUSION_TEMPLATES.length, 12);
 });
 
 // No conclusion may state or imply that the file is clean, safe, or free of anything.

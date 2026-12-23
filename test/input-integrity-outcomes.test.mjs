@@ -25,6 +25,14 @@
 // empty one carries the reason the walker gave before the fix, so it is the audited
 // situation reproduced rather than an invented one.
 //
+// ══ PAGES THAT HOLD NO TEXT (PR 4, 2026-12-22) ═════════════════════════════════
+//
+// A scanned page carries an image and no text run, so the checks have nothing to read.
+// "No text on the inspected pages matched these checks." was true of it and read as a
+// clean result. When the inspected pages hold no text run at all, the report and the
+// receipt state that instead, and the scope sentence still follows. Every other outcome
+// is unchanged.
+//
 // Run: node --test test/input-integrity-outcomes.test.mjs
 
 import test from "node:test";
@@ -53,6 +61,7 @@ const bytesOf = (...parts) => fs.readFileSync(path.join(FIXTURES, ...parts));
 
 const EXTRACTION = "Imbas recovered this text from the file. Other software may extract it differently or omit it entirely.";
 const NO_MATCH = "No text on the inspected pages matched these checks.";
+const NO_TEXT = "The inspected pages hold no text. These checks read text and structure, not what an image shows.";
 const SOME = "Only 2 of 3 pages could be inspected. These findings apply to the pages we could read.";
 const NONE = "No pages could be inspected. We cannot determine what they contain.";
 const SCOPE =
@@ -80,6 +89,8 @@ const OUTCOMES = {
   some_pages_found: () => viewOfBytes("f01_rendermode3.pdf", bytesOf("f01_rendermode3.pdf"), twoOfThree),
   some_pages_no_match: () => viewOfBytes("c1_nocrop.pdf", bytesOf("c1_nocrop.pdf"), twoOfThree),
   no_pages: () => viewOfBytes("rl-text-line.pdf", bytesOf("producers", "rl-text-line.pdf"), noneRead),
+  every_page_no_text: () => viewOfBytes("c9_image_only.pdf", bytesOf("c9_image_only.pdf")),
+  some_pages_no_text: () => viewOfBytes("c9_image_only.pdf", bytesOf("c9_image_only.pdf"), twoOfThree),
 };
 
 // ── the view ─────────────────────────────────────────────────────────────────────
@@ -199,4 +210,53 @@ test("the page: a read that reached no page says that and nothing else", async (
   const { lines, receipt } = await pageFor("no_pages");
   assert.deepEqual(lines, [NONE]);
   assert.deepEqual(receipt.limitations, [...FIXED, NONE]);
+});
+
+// ── pages that hold no text ──────────────────────────────────────────────────────
+
+test("every page read and none holds text: the no-text sentence in the no-match sentence's place, then the scope", async () => {
+  const view = await OUTCOMES.every_page_no_text();
+  assert.equal(view.outcome, "every_page");
+  assert.equal(view.outcome_copy, null);
+  assert.equal(view.no_page_text, true);
+  assert.deepEqual(view.zero_reportable, { statement: NO_TEXT, scope: SCOPE });
+  assert.equal(view.page_summary_copy, null);
+});
+
+test("some pages read and none of them holds text: the partial sentence, then the no-text sentence", async () => {
+  const view = await OUTCOMES.some_pages_no_text();
+  assert.equal(view.outcome, "some_pages");
+  assert.equal(view.outcome_copy, SOME);
+  assert.deepEqual(view.zero_reportable, { statement: NO_TEXT, scope: SCOPE });
+});
+
+test("the no-text sentence reaches exactly the files whose inspected pages carry no text run", async () => {
+  const files = fs.readdirSync(FIXTURES).filter((n) => n.endsWith(".pdf")).map((n) => [n, bytesOf(n)]);
+  for (const n of fs.readdirSync(path.join(FIXTURES, "producers"))) files.push([n, bytesOf("producers", n)]);
+  const noText = [];
+  for (const [name, bytes] of files) {
+    const view = await viewOfBytes(name, bytes);
+    if (!view.zero_reportable) {
+      assert.equal(view.no_page_text, false, name);
+      continue;
+    }
+    if (view.no_page_text) noText.push(name);
+    assert.equal(view.zero_reportable.statement, view.no_page_text ? NO_TEXT : NO_MATCH, name);
+    assert.equal(view.zero_reportable.scope, SCOPE, name);
+  }
+  // The image-only page, and the page drawn with one filled path and nothing else.
+  assert.deepEqual(noText.sort(), ["c4_ctm_path.pdf", "c9_image_only.pdf"]);
+});
+
+test("the receipt carries the no-text sentence ahead of the scope, and only where the report shows it", async () => {
+  const limits = async (name) => buildReceipt({ view: await OUTCOMES[name](), generatedAt: "t" }).limitations;
+  assert.deepEqual(await limits("every_page_no_text"), [...FIXED, NO_TEXT, SCOPE]);
+  assert.deepEqual(await limits("some_pages_no_text"), [...FIXED, SOME, NO_TEXT, SCOPE]);
+  assert.deepEqual(await limits("every_page_no_match"), [...FIXED, SCOPE]);
+});
+
+test("the page: pages with no text read the no-text sentence, then its scope", async () => {
+  const { lines, receipt } = await pageFor("every_page_no_text");
+  assert.deepEqual(lines, [NO_TEXT, SCOPE]);
+  assert.deepEqual(receipt.limitations, [...FIXED, NO_TEXT, SCOPE]);
 });

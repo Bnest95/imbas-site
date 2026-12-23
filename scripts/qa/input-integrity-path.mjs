@@ -134,6 +134,10 @@ const EXPECTED_REQUEST_INVENTORY = [
   // its own worker bundle in-process. Both are same-origin static files.
   "GET /vendor/pdfjs/pdf.min.mjs",
   "GET /vendor/pdfjs/pdf.worker.min.mjs",
+  // The standard font data for the non-embedded Helvetica in f01 and f09, which the
+  // evidence read needs to resolve glyphs to the codepoints the file carries. A
+  // same-origin static file, fetched by the worker; it carries nothing from the file.
+  "GET /vendor/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
   // The one off-origin request on the route, and it is denied. Listed rather than hidden:
   // claiming the page never reaches off-origin would be false.
   "GET https://fonts.googleapis.com/css2",

@@ -174,6 +174,12 @@ export function zeroReportable() {
   });
 }
 
+// The statement that takes the no-match sentence's place when the inspected pages hold no
+// text run at all. file-view.js decides when; the scope sentence above still follows it.
+export function noPageText() {
+  return renderConclusionById("no_page_text_statement", { page_text: { run_count: 0 } });
+}
+
 // ---------------------------------------------------------------------------
 // Outcome. What the findings cover, when the run read fewer pages than the file has.
 // The view decides which outcome the record reached; these only render it, and a run
@@ -317,6 +323,7 @@ const COPY_FUNCTION_FIXTURES = Object.freeze([
   { id: "coverageFailed", render: () => coverageFailed("Invalid PDF structure.") },
   { id: "zeroReportable.statement", render: () => zeroReportable().statement },
   { id: "zeroReportable.scope", render: () => zeroReportable().scope },
+  { id: "noPageText", render: () => noPageText() },
   { id: "outcomeSomePages", render: () => outcomeSomePages(2, 3) },
   { id: "outcomeNoPages", render: () => outcomeNoPages() },
   { id: "renderUnavailable", render: () => renderUnavailable() },
@@ -366,6 +373,7 @@ export const COPY_FUNCTION_NAMES = Object.freeze([
   "coveragePageFailure",
   "coverageFailed",
   "zeroReportable",
+  "noPageText",
   "outcomeSomePages",
   "outcomeNoPages",
   "renderUnavailable",
@@ -429,6 +437,12 @@ export const CONCLUSION_CONSUMERS = Object.freeze([
     template_id: "zero_reportable_scope",
     args: [],
     subject: { page_summary: { piece_count: 0 } },
+  },
+  {
+    fn: "noPageText",
+    template_id: "no_page_text_statement",
+    args: [],
+    subject: { page_text: { run_count: 0 } },
   },
   {
     fn: "outcomeSomePages",

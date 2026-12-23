@@ -284,6 +284,12 @@ export function buildView({ fileName, byteSize, detection, record }) {
   const properties = PHENOMENON_CLASS_IDS.filter((c) => pageItems.some((item) => item.class_label === c));
   const outcome = outcomeOf(coverage);
 
+  // The no-match sentence speaks about the inspected pages, so it needs some. When those
+  // pages hold no text run at all, as a scanned page does, the checks had nothing to read,
+  // and "nothing matched" would read as a clean result. That case states it instead.
+  const noMatch = pieceCount === 0 && outcome !== "no_pages" ? COPY.zeroReportable() : null;
+  const noPageText = !!noMatch && record.pages.every((page) => page.text_runs.length === 0);
+
   return {
     state: "read",
     file_name: fileName,
@@ -297,8 +303,8 @@ export function buildView({ fileName, byteSize, detection, record }) {
     surfaced_count: items.length,
     page_summary: { piece_count: pieceCount, properties },
     page_summary_copy: pieceCount > 0 ? COPY.pageSummary(pieceCount, properties) : null,
-    // The no-match sentence speaks about the inspected pages, so it needs some.
-    zero_reportable: pieceCount === 0 && outcome !== "no_pages" ? COPY.zeroReportable() : null,
+    zero_reportable: noPageText ? Object.freeze({ statement: COPY.noPageText(), scope: noMatch.scope }) : noMatch,
+    no_page_text: noPageText,
     outcome,
     outcome_copy: outcomeSentence(coverage),
     document_details: documentDetails(items, record),
@@ -329,6 +335,9 @@ export function buildReceipt({ view, generatedAt }) {
   // A read that covered fewer pages than the file has says so in the receipt in the
   // words the summary leads with, ahead of the no-match scope that applies to the rest.
   if (view.outcome_copy) limitations.push(view.outcome_copy);
+  // Pages with no text run at all: the receipt says so in the report's words, ahead of
+  // the scope, so a scanned file's record cannot read as a clean one.
+  if (view.no_page_text) limitations.push(view.zero_reportable.statement);
   if (view.zero_reportable) limitations.push(view.zero_reportable.scope);
 
   return {
