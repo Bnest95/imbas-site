@@ -28,6 +28,21 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Inter:wght@400..500&family=JetBrains+Mono:wght@400..500&display=swap">
   <link rel="stylesheet" href="/styles.css?v=reader-parity-v1">
   <link rel="stylesheet" href="/workbench.css?v=reader-doors-v2">
+  <!-- Holds the Reader's space until the app mounts into #workbench-root. The stage's
+       light field is placed in percentages of the stage's height, so a stage that grew
+       at mount moved it, and that move was this page's layout shift. Both heights stay
+       under the first view as measured on 2026-12-23 (smallest: 1160px below 1024px wide,
+       1189px from 1024px up, on a 600px-tall viewport), so the stage never shrinks at
+       mount. It applies only while the root is empty and only where scripts run, so the
+       noscript fallback keeps its place. -->
+  <style>
+    @media (scripting: enabled) {
+      #workbench-root:empty { min-height: 1150px; }
+    }
+    @media (scripting: enabled) and (min-width: 1024px) {
+      #workbench-root:empty { min-height: 1180px; }
+    }
+  </style>
   <script src="/site-header.js" defer></script>
   <script type="application/ld+json">
   {
