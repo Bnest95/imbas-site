@@ -34,6 +34,12 @@
 
   <link rel="stylesheet" href="/styles.css?v=homepage-gap-thesis-v1">
   <script src="/site-header.js" defer></script>
+  <script>
+    // The scroll reveal is an enhancement. This marks the page before it paints, and the reveal's
+    // hidden starting state applies only under the mark, so a reader or crawler that runs no
+    // script gets every block visible.
+    document.documentElement.classList.add('js-reveal');
+  </script>
 
   <script type="application/ld+json">
   {
@@ -81,6 +87,12 @@
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
 <style>
+  /* Without the head script's mark, every reveal block shows in place: styles.css starts .reveal at
+     opacity 0 and only a running script ever reveals it. With the mark, its rules apply unchanged. */
+  html:not(.js-reveal) .reveal, html:not(.js-reveal) .reveal-l, html:not(.js-reveal) .reveal-r { opacity: 1; transform: none; }
+  /* The Thesis diagram draws in by script too; without the mark it shows drawn, with its labels. */
+  html:not(.js-reveal) .divergence__path { stroke-dashoffset: 0; }
+  html:not(.js-reveal) .divergence__endpoint, html:not(.js-reveal) .divergence__label { opacity: 1; }
   .hero2-actions { display: flex !important; max-width: 640px !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem 1.25rem; }
   .hero2-adv { display: inline-flex; align-items: center; gap: .6rem; border: 1px solid var(--ember); color: var(--bg-deep); background: var(--ember); box-shadow: 0 4px 22px rgba(var(--ember-rgb), .34); font-family: var(--font-mono); font-size: max(.875rem, var(--mono-min)); letter-spacing: .16em; text-transform: uppercase; padding: 1.1rem 2rem; text-decoration: none; border-radius: 2px; }
   .hero2-adv:hover { background: var(--ember-soft); border-color: var(--ember-soft); color: var(--bg-deep); box-shadow: 0 6px 26px rgba(var(--ember-rgb), .42); }
