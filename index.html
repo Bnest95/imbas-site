@@ -144,15 +144,25 @@
     .tool-card .home-band__btn { width: 100%; justify-content: center; }
   }
 
-  /* Advisory: copy beside a plain list. Its ground is the Thesis slate (band-cool--slate) since it moved above Tools. */
-  .adv-band .home-band__inner { display: grid; grid-template-columns: 7fr 5fr; gap: var(--space-5); align-items: center; }
+  /* Advisory: copy beside a plain list. Its ground is the Thesis slate (band-cool--slate) since it moved above Tools.
+     Three grid areas: on two columns the examples sit beside the paragraph and the links and contact line
+     sit under it; on one column the examples come between the paragraph and the links. */
+  .adv-band .home-band__inner { display: grid; grid-template-columns: 7fr 5fr; grid-template-areas: "intro examples" "actions examples"; column-gap: var(--space-5); row-gap: 0; align-items: center; }
+  .adv-band__intro { grid-area: intro; align-self: end; }
+  .adv-band__intro > p:last-child { margin-bottom: 0; }
+  .adv-band__examples { grid-area: examples; }
+  .adv-band__actions { grid-area: actions; align-self: start; margin-top: var(--space-4); }
+  .adv-band__contact { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: var(--space-3) 0 0; font-family: var(--font-mono); font-size: max(0.875rem, var(--mono-min)); letter-spacing: 0.06em; }
   .adv-band .home-band__inner h2 { margin-bottom: var(--space-3); max-width: 18ch; }
   .adv-band p { font-family: var(--font-display); font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); max-width: 48ch; margin: 0 0 var(--space-4); }
   .adv-band p.adv-band__examples-label { font-family: var(--font-mono); font-size: max(0.75rem, var(--mono-min)); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-secondary); margin: 0 0 var(--space-2); }
   .adv-band__examples ul { list-style: none; margin: 0; padding: 0; }
   .adv-band__examples li { position: relative; padding: 0.55rem 0 0.55rem 1.5rem; font-size: 1.0625rem; line-height: 1.45; color: var(--ink-primary); }
   .adv-band__examples li::before { content: ""; position: absolute; left: 0.2rem; top: 1.1rem; width: 7px; height: 7px; border-radius: 50%; background: var(--ember); }
-  @media (max-width: 860px) { .adv-band .home-band__inner { grid-template-columns: 1fr; gap: var(--space-4); } .adv-band .home-band__btn { width: 100%; justify-content: center; } }
+  /* Each example links to its page, with the underline .res-teaser__map a gives the research map below. */
+  .adv-band__examples li a { color: inherit; border-bottom: none; padding-bottom: 0; text-decoration: underline; text-decoration-color: rgba(var(--ember-rgb), 0.5); text-underline-offset: 0.2em; }
+  .adv-band__examples li a:hover { color: var(--ember-bright); }
+  @media (max-width: 860px) { .adv-band .home-band__inner { grid-template-columns: 1fr; grid-template-areas: "intro" "examples" "actions"; gap: var(--space-4); } .adv-band__actions { margin-top: 0; } }
 
   /* Research: where each section that moved now lives. */
   .res-teaser p { font-family: var(--font-display); font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); margin: 0 0 var(--space-4); max-width: 52ch; }
@@ -246,22 +256,32 @@
   <!-- AI ADVISORY — cool, the Thesis slate (first after the hero, so it takes the cool ground) -->
   <section class="stakes section-scene band-cool band-cool--slate adv-band" aria-labelledby="advisory-h2">
     <div class="home-band__inner">
-      <div>
+      <div class="adv-band__intro">
         <span class="section-label section-label--named"><span>AI advisory</span></span>
         <h2 id="advisory-h2">Work out what&rsquo;s worth changing.</h2>
         <p><strong>Brendan Nestor · Central Pennsylvania</strong></p>
         <p>I build software and help businesses put AI to work. Before I recommend anything, I ask the people doing the work to walk me through a recent job. I want to see what slows them down, what they catch from experience and what already works well enough to leave alone.</p>
-        <a href="/advisory.html" class="home-band__btn">Work with me <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="adv-band__examples">
         <p class="adv-band__examples-label">For example</p>
         <ul role="list">
-          <li>A quoting tool built around your services</li>
-          <li>A searchable reference from your own documents</li>
-          <li>Reports prepared from the records you already keep</li>
-          <li>Positioning and customer research</li>
-          <li>A straight answer on which AI tools are worth paying for</li>
+          <li><a href="/custom-software.html">Custom software built around how your business operates</a></li>
+          <li><a href="/custom-software.html">Quoting, estimating and reporting from your existing records</a></li>
+          <li><a href="/software-review.html">Reviews of software your team already relies on</a></li>
+          <li><a href="/advisory.html#training">Hands-on AI training using your team&rsquo;s own work</a></li>
+          <li><a href="/advisory.html#customer-research">Customer interviews, market research and commissioned case studies</a></li>
         </ul>
+      </div>
+      <div class="adv-band__actions">
+        <div class="adv-actions">
+          <a class="adv-textlink" href="/custom-software.html">Custom software</a>
+          <a class="adv-textlink" href="/software-review.html">Software review</a>
+          <a class="adv-textlink" href="/selected-work.html">Selected work</a>
+        </div>
+        <div class="adv-band__contact">
+          <a href="sms:+17179827168?&amp;body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20">Text 717-982-7168</a>
+          <a href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me">brendan@imbaslabs.com</a>
+        </div>
       </div>
     </div>
   </section>
