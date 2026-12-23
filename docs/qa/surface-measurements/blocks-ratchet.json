@@ -2,7 +2,7 @@
   "instrument": "scripts/qa/blocks-ratchet.mjs",
   "rule": "R2",
   "doctrine": "docs/surface/IMBAS-SURFACE-FINISH-COGNITIVE-DOCTRINE-FINAL-RECONCILIATION-CANDIDATE.md",
-  "measured_at_master": "d808dba4571c31a8ed58f6e43fe07a208fac54d1",
+  "measured_at_master": "27f80fcbb0884558fc041cb04425c91d8e86077d",
   "browser": "HeadlessChrome/148.0.7778.96",
   "coverage_fingerprint": {
     "target_selectors": [
@@ -67,16 +67,16 @@
       },
       {
         "path": "scripts/qa/scenarios.mjs",
-        "sha256": "61c8e1259144b77c"
+        "sha256": "3f30798a9bd612b2"
       }
     ],
-    "sha256": "6fa9bde23b107aeb8fb173af9f812c8f16105f87ca488797a9491a4e8bb6bfd8"
+    "sha256": "323ce5deb7a7d199e27edc2c0987f14bb7f5167f4b5a70bcce3dee27ab024252"
   },
   "sources": [
     {
       "path": "scripts/qa/scenarios.mjs",
       "extraction": "whole file",
-      "sha256": "61c8e1259144b77c"
+      "sha256": "3f30798a9bd612b2"
     },
     {
       "path": "scripts/qa/comprehension.mjs",
@@ -194,7 +194,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -234,7 +234,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -274,7 +274,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -314,7 +314,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -351,7 +351,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 6,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -388,7 +388,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -428,7 +428,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -468,7 +468,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -508,7 +508,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -548,7 +548,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -588,7 +588,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -628,7 +628,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -668,7 +668,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -708,7 +708,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -748,7 +748,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -787,7 +787,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 8,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-reader-result__title",
         "wb-reader-result__fallback",
@@ -825,7 +825,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 8,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-reader-result__title",
         "wb-reader-result__fallback",
@@ -864,7 +864,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -904,7 +904,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -944,7 +944,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -981,7 +981,7 @@
       "region": "#insp-record-root",
       "boundary": "prompt",
       "blocks_before": 6,
-      "blocks_above_region": 8,
+      "blocks_above_region": 9,
       "block_classes": [
         "insp-record__eyebrow",
         "insp-record__status",
@@ -1013,7 +1013,7 @@
       "region": "#insp-record-root",
       "boundary": "prompt",
       "blocks_before": 4,
-      "blocks_above_region": 8,
+      "blocks_above_region": 9,
       "block_classes": [
         "insp-error__title",
         "insp-error__body",
@@ -1043,7 +1043,7 @@
       "region": "#insp-record-root",
       "boundary": "prompt",
       "blocks_before": 4,
-      "blocks_above_region": 8,
+      "blocks_above_region": 9,
       "block_classes": [
         "insp-record__eyebrow",
         "insp-record__status",
@@ -1074,7 +1074,7 @@
       "region": "#insp-record-root",
       "boundary": "prompt",
       "blocks_before": 5,
-      "blocks_above_region": 8,
+      "blocks_above_region": 9,
       "block_classes": [
         "insp-record__eyebrow",
         "insp-record__status",
@@ -1106,7 +1106,7 @@
       "region": "#insp-record-root",
       "boundary": "prompt",
       "blocks_before": 5,
-      "blocks_above_region": 8,
+      "blocks_above_region": 9,
       "block_classes": [
         "insp-record__eyebrow",
         "insp-record__status",
@@ -1138,7 +1138,7 @@
       "region": "#insp-record-root",
       "boundary": "prompt",
       "blocks_before": 5,
-      "blocks_above_region": 8,
+      "blocks_above_region": 9,
       "block_classes": [
         "insp-record__eyebrow",
         "insp-record__status",
@@ -1170,7 +1170,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 5,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -1202,7 +1202,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 5,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",
@@ -1238,7 +1238,7 @@
       "region": ".wb-reader-v2__result",
       "boundary": "answer",
       "blocks_before": 9,
-      "blocks_above_region": 29,
+      "blocks_above_region": 30,
       "block_classes": [
         "wb-result-hero__estimate",
         "wb-result-hero__summary",

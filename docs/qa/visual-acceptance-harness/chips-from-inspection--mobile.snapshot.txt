@@ -13,7 +13,7 @@ mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 5828
+scroll_offset: 5879
 timezone: UTC
 url: /reader.html
 viewport: 375x812
@@ -677,9 +677,9 @@ viewport: 375x812
 a href="/"
 span "Imbas"
 button "Menu" disabled=false expanded=false
-button "Ask your AI →" disabled=false
 button "Paste what came back" disabled=false
 p "Copy this question. Drop it in your chat. Paste what comes back."
+p "The Reader uses an AI model, and AI can make mistakes. It can miss things and it can be wrong."
 p "This inspection wasn't published to our reviewed archive. See ."
 a "what deletion means" href="/retention.html"
 button "Back to checking an answer" disabled=false expanded=true

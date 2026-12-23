@@ -13,7 +13,7 @@ mobile_emulation: false
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 4139
+scroll_offset: 4171
 timezone: UTC
 url: /reader.html
 viewport: 1440x900
@@ -1257,9 +1257,10 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
-a "Research" href="/research.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
@@ -1269,6 +1270,7 @@ p "Generated from this Reader run. Any question shapes an answer — this one in
 button "Ask your AI →" disabled=false
 button "Paste what came back" disabled=false
 p "Copy this question. Drop it in your chat. Paste what comes back."
+p "The Reader uses an AI model, and AI can make mistakes. It can miss things and it can be wrong."
 p "This inspection wasn't published to our reviewed archive. See ."
 a "what deletion means" href="/retention.html"
 button "Back to checking an answer" disabled=false expanded=true

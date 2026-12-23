@@ -13,7 +13,7 @@ mobile_emulation: false
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 4584
+scroll_offset: 4782
 timezone: UTC
 url: /advisory.html
 viewport: 1440x900
@@ -24,16 +24,16 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
-a "Research" href="/research.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
 span "▾"
 h2 "Tell me what’s slowing you down."
 p "A recent example is enough. What took longer than it should have? Please leave out confidential details."
-p "The first conversation is free."
 a "Text me" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
 span "→"
 a "Email me" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me"
@@ -46,6 +46,9 @@ p "Imbas builds practical AI tools, studies how AI behaves, and helps businesses
 a "Home" href="/"
 a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "The Volunteer Gap" href="/volunteer-gap.html"
 a "How It Works" href="/how-it-works.html"
@@ -66,6 +69,6 @@ a "Privacy Policy" href="/privacy.html"
 a "Terms of Use" href="/terms.html"
 a "Accessibility" href="/accessibility.html"
 a "Updates" href="/updates/"
-span "brendan@imbaslabs.com"
-span "© 2026 Imbas"
+a "Text 717-982-7168" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
+a "brendan@imbaslabs.com" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me"
 a "Public record licensed CC BY 4.0" href="https://creativecommons.org/licenses/by/4.0/"

@@ -1592,9 +1592,10 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
-a "Research" href="/research.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
