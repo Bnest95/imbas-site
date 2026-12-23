@@ -460,9 +460,16 @@ test("pin turnover record v2→v3 is confined to the record version string in al
 // The shape record v3 adds, pinned where it lands: a paired record whose capture carries
 // the paired inspection's collection. A reshaped collection, a dropped count, or the key
 // silently falling out of the body would all move these values.
+//
+// Turned over DELIBERATELY in PR #276, which moves the Reader's inspecting model from
+// claude-opus-4-8 to claude-fable-5-2. buildCanonicalPaired stamps the endpoint's own MODEL
+// into the collection's provenance (contents.paired_result.model), the one place this body
+// names the inspecting model, and the new name is one character longer: the byte length
+// moves 5661 → 5662. Proved by the turnover test below, which substitutes the old
+// name back and must reproduce the 5661-byte digest byte-for-byte.
 const PINNED_V3_PAIRED_WITH_DIFFERENCES = {
-  bytes: 5661,
-  digest: "2d1b17f0240fbe3ede758900e47f5a31647a322884284d480eb4d0fb13acc924",
+  bytes: 5662,
+  digest: "b93140ead50480d7c683d707f3dae78db1f9a79864057fa72fb26a173e0b06e2",
 };
 
 function pairedCollection() {
@@ -498,6 +505,24 @@ test("record v3: a paired record carries its own differences, validates, and mat
   assert.ok(canonical.includes('"paired_result":'), "the paired collection rides inside the hashed body");
   assert.equal(byteLen(canonical), PINNED_V3_PAIRED_WITH_DIFFERENCES.bytes, "canonical byte length drifted from the pin");
   assert.equal(record.integrity.digest, PINNED_V3_PAIRED_WITH_DIFFERENCES.digest, "digest drifted from the pin");
+});
+
+// The model switch claims the v3 paired pin moved for one reason only: the inspecting
+// model's name in the collection's provenance. Substituting the old name back must
+// reproduce the pre-switch digest exactly, or something else moved.
+test("pin turnover claude-opus-4-8→claude-fable-5-2 is confined to the inspecting model's name", async () => {
+  const PRE_SWITCH = { bytes: 5661, digest: "2d1b17f0240fbe3ede758900e47f5a31647a322884284d480eb4d0fb13acc924" };
+  const record = await buildReviewRecord({
+    result: buildResult().result,
+    createdAt: CREATED,
+    pair: { ...buildPair(), paired_result: pairedCollection() },
+  });
+  assert.equal(record.contents.paired_result.model, "claude-fable-5-2", "the pin is anchored to the endpoint's model");
+  const canonical = serializeCanonical(record);
+  assert.equal(canonical.split("claude-fable-5-2").length - 1, 1, "the model name is not unique in the canonical body");
+  const rebuilt = canonical.replaceAll("claude-fable-5-2", "claude-opus-4-8");
+  assert.equal(byteLen(rebuilt), PRE_SWITCH.bytes, "the substitution did not restore the pre-switch byte length");
+  assert.equal(createHash("sha256").update(rebuilt, "utf8").digest("hex"), PRE_SWITCH.digest, "more than the model name moved");
 });
 
 test("record v3: a paired collection is refused on a single-mode record, and must be a collection", async () => {

@@ -52,6 +52,7 @@ import {
   elapsedMs,
   totalDurationMs,
   logRuntimeEvent,
+  modelStopFields,
   CAPTURE_TARGET,
 } from "../reader-runtime.js";
 import { createHash, randomBytes } from "node:crypto";
@@ -96,7 +97,7 @@ import {
   selectSubset,
 } from "../reader-result.js";
 
-const MODEL = "claude-opus-4-8";
+const MODEL = "claude-fable-5-2";
 const ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
 const MAX_TOKENS = 8192;
 // Two answers plus the embedded open receipt travel in one body, so the paired
@@ -128,7 +129,7 @@ function resolveSpendCeiling(raw) {
   const n = Number(raw);
   return Number.isFinite(n) && n > 0 ? n : null;
 }
-const USD_PER_MTOK = { in: 5, out: 25, cacheWrite: 6.25, cacheRead: 0.5 };
+const USD_PER_MTOK = { in: 8, out: 40, cacheWrite: 10, cacheRead: 0.2 };
 // Bounded, config-driven ceiling on the second paid model call. Aborts a stalled
 // provider connection into the coherent failure-isolation path (Act 1 intact) instead
 // of hanging. Keep below the platform function ceiling (DEPLOY.md).
@@ -1426,6 +1427,7 @@ export function createReadPairedHandler(deps = {}) {
 
     // Second paid model call.
     let modelText = "";
+    let stopFields = modelStopFields(null);
     markPhase(ctx, "inference_start");
     logRuntimeEvent("inference_started", {
       request_id: ctx.request_id,
@@ -1482,6 +1484,7 @@ export function createReadPairedHandler(deps = {}) {
         });
       }
       const data = await r.json();
+      stopFields = modelStopFields(data);
       modelText = Array.isArray(data.content)
         ? data.content.filter((b) => b && b.type === "text").map((b) => b.text).join("")
         : "";
@@ -1496,6 +1499,7 @@ export function createReadPairedHandler(deps = {}) {
         inference_duration_ms: elapsedMs(ctx, "inference_start"),
         input_tokens: data.usage?.input_tokens || 0,
         output_tokens: data.usage?.output_tokens || 0,
+        ...stopFields,
       });
     } catch (e) {
       logRuntimeEvent("inference_failed", {
@@ -1523,6 +1527,7 @@ export function createReadPairedHandler(deps = {}) {
         parse_error_class: parsed ? (isChip ? "invalid_chip_shape" : "invalid_paired_shape") : "json_extract_failed",
         model_text_len: modelText.length,
         parse_duration_ms: elapsedMs(ctx, "parse_start"),
+        ...stopFields,
       });
       // Failure isolation: no record written, no fabricated delta. Act 1 intact.
       return rejectSecurity(res, ctx, "analysis_failed", 502, {

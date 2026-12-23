@@ -19,7 +19,7 @@
 // and is used ONLY for the honest fallback below — it is never fed to the model.
 //
 // ── STATUS ──────────────────────────────────────────────────────────────────
-// Live model call: Claude Opus 4.7, adaptive thinking, verbatim Reader system
+// Live model call: MODEL (below), adaptive thinking, verbatim Reader system
 // prompt, tolerant-JSON parse, graceful fallback to a minimal honest object on
 // any failure. Input caps + durable rate/spend controls when Upstash Redis REST
 // is configured (see reader-security.js); in-memory fallback otherwise.
@@ -77,6 +77,7 @@ import {
   elapsedMs,
   totalDurationMs,
   logRuntimeEvent,
+  modelStopFields,
   CAPTURE_TARGET,
 } from "../reader-runtime.js";
 import { createHash, randomBytes } from "node:crypto";
@@ -99,7 +100,7 @@ import {
   classifyRegisterOutcome,
 } from "../reader-result.js";
 
-const MODEL = "claude-opus-4-8";
+const MODEL = "claude-fable-5-2";
 // Version tag of the Reader prompt/protocol contract, recorded on every capture
 // so a run can be traced to the Reader that produced it. Bump when SYSTEM_PROMPT
 // or the output contract changes. Additive provenance only — this does NOT alter
@@ -127,7 +128,7 @@ const TERM_MAX = 120;
 // crafted textcheck can't bloat the fallback response or the Airtable capture cell.
 const TERM_COUNT_MAX = 50;
 // Empty-body gate: a real read needs an actual question and answer. These small
-// minimums reject empty/near-empty payloads BEFORE the throttle and the paid Opus
+// minimums reject empty/near-empty payloads BEFORE the throttle and the paid model
 // call, closing the cheapest cost-abuse path (an empty {} buying a model call).
 const ANSWER_MIN = 20;
 const QUESTION_MIN = 3;
@@ -173,7 +174,7 @@ function resolveSpendCeiling(raw) {
   const n = Number(raw);
   return Number.isFinite(n) && n > 0 ? n : null;
 }
-const USD_PER_MTOK = { in: 5, out: 25, cacheWrite: 6.25, cacheRead: 0.5 }; // Opus 4.8 list
+const USD_PER_MTOK = { in: 8, out: 40, cacheWrite: 10, cacheRead: 0.2 }; // Fable 5.2 list
 // Bounded, config-driven ceiling on a single Workbench model call. A stalled provider
 // connection must abort into the coherent capacity-degradation path (fallback), never
 // hang the invocation until the platform kills it. Default is generous for adaptive
@@ -987,6 +988,7 @@ export function createReadHandler(deps = {}) {
     let spendTotalAfter = spend.total || 0;
 
     let modelText = "";
+    let stopFields = modelStopFields(null);
     markPhase(ctx, "inference_start");
     logRuntimeEvent("inference_started", {
       request_id: ctx.request_id,
@@ -1036,6 +1038,7 @@ export function createReadHandler(deps = {}) {
       }
 
       const data = await r.json();
+      stopFields = modelStopFields(data);
       modelText = Array.isArray(data.content)
         ? data.content.filter((b) => b && b.type === "text").map((b) => b.text).join("")
         : "";
@@ -1059,6 +1062,7 @@ export function createReadHandler(deps = {}) {
         inference_duration_ms,
         durable_rate: ctx.durable_rate,
         ...usageFields,
+        ...stopFields,
       });
     } catch (e) {
       const reason = e && e.name === "AbortError" ? "timeout" : "network";
@@ -1097,6 +1101,7 @@ export function createReadHandler(deps = {}) {
         model_text_len: modelText.length,
         parse_duration_ms: elapsedMs(ctx, "parse_start"),
         inference_duration_ms: elapsedMs(ctx, "inference_start"),
+        ...stopFields,
       });
       ctx.fallback_reason = "bad_json";
       return sendRead(res, input, fallback(input, "bad_json"), ctx, deps);

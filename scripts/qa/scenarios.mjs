@@ -80,7 +80,7 @@ const sha256Hex = (s) => createHash("sha256").update(s).digest("hex");
 // export them. Nothing checks these against the endpoint: if api/read.js changes
 // one of these values, this file keeps the old one and the harness reports no
 // change. Edit both together.
-const MODEL = "claude-opus-4-8";
+const MODEL = "claude-fable-5-2";
 const READER_PROMPT_VERSION = "reader.v3";
 const CANDIDATE_METHOD_VERSION = "1.0";
 const ESTIMATE_SCALE_VERSION = "1.0";

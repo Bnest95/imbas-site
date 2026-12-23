@@ -110,7 +110,7 @@
     <span class="section-label section-label--named"><span>Governance</span></span>
     <h1>Data retention and deletion</h1>
     <p class="page__lede">This page describes what actually happens to what you paste.</p>
-    <p class="page__meta"><span>v1 policy</span> <span>July 2026, updated November 2026</span> <span>imbaslabs.com</span></p>
+    <p class="page__meta"><span>v1 policy</span> <span>July 2026, updated December 2026</span> <span>imbaslabs.com</span></p>
     <p class="page__intro"><em>It is written to match the implementation, and when either changes, both change together, versioned and dated.</em></p>
 
     <section class="page__section" style="border-top: none; padding-top: 0;">
@@ -125,19 +125,24 @@
     </section>
 
     <section class="page__section">
+      <h2>Comparisons</h2>
+      <p>When you compare a second answer, Imbas sends both answers and the follow-up prompt to the same AI model provider, and your question when the comparison includes one. Imbas stores the second answer verbatim, the follow-up prompt or the instruction you chose, the differences found with quoted excerpts from both answers, any estimate with its pattern counts and stated reasons, content hashes, record identifiers, version metadata and the time. What you declare about how the second answer was produced is stored as a separate record, including any model version you type. If you use the optional perception tap, that response is stored with the comparison. A comparison started without a first inspection has no inspection run behind it.</p>
+    </section>
+
+    <section class="page__section">
       <h2>Shares</h2>
       <p>Share pages are unlisted, excluded from search indexing, and permanent by design: a receipt that rots undercuts the reason receipts exist. Anyone holding the link can view it; the link preview never includes answer text. The page itself publishes only the question and short quoted excerpts from the Reader output with a labeled estimate, never the verbatim answer the run stores. If you created a share and want it gone, that is a deletion request and it is honored. If you are a third party asking that a published record be removed or altered because it concerns you, that is a different thing: it routes through the alteration-request rule on the independence page and is logged there.</p>
     </section>
 
     <section class="page__section">
       <h2>What deletion means</h2>
-      <p>A deletion request removes, from Imbas-controlled storage: the run row, any paired analysis derived from it, any share record you created from it, the stored raw text, derived inspection content, and any candidate-lead copy that retained your text. Deleting the obvious row while copies persist elsewhere would be deletion in name only, so the closure set is defined and the internal procedure walks it.</p>
+      <p>A deletion request removes, from Imbas-controlled storage: the run row, any comparison record, including one started without a run, the declaration records that belong to it, any share record you created from it, the stored raw text, derived inspection content, and any candidate-lead copy that retained your text. Deleting the obvious row while copies persist elsewhere would be deletion in name only, so the closure set is defined and the internal procedure walks it.</p>
       <p>One honest boundary: receipts you downloaded and copies on other people&rsquo;s machines are yours and theirs; Imbas can delete what Imbas holds, not what has already traveled.</p>
     </section>
 
     <section class="page__section">
       <h2>How to request deletion</h2>
-      <p>Email <a href="mailto:brendan@imbaslabs.com">brendan@imbaslabs.com</a> with enough to identify the record: the share ID, or the approximate time and question of the run. Requests are fulfilled manually, by a person, within 7 days. There is no self-serve deletion today; when that changes, this page changes.</p>
+      <p>Email <a href="mailto:brendan@imbaslabs.com">brendan@imbaslabs.com</a> with enough to identify the record: the share ID, or the approximate time and question of the run. For a comparison, the approximate time and the opening words of the second answer are enough. Requests are fulfilled manually, by a person, within 7 days. There is no self-serve deletion today; when that changes, this page changes.</p>
     </section>
   </div>
 </main>

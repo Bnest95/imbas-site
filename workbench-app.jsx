@@ -5173,6 +5173,18 @@ function pairedRunErrorCopy(err) {
   return "The second read didn't reach the Reader. Your first read is safe. Try the two-question test again shortly.";
 }
 
+// What Compare sends and keeps, said before the button in both doors: the inspection
+// door's paired test and the Steer door's chip lane. Written once so the two doors
+// cannot say different things, and styled like the first check's notice above the
+// inspect button.
+function CompareNotice() {
+  return (
+    <p className="wb-reader-v2__post-privacy wb-reader-v2__privacy-lead wb-act2__compare-notice">
+      Both answers are sent to an AI model (Anthropic) to run the comparison. Imbas stores the second answer and quoted excerpts of both. They aren't published. Don't paste anything sensitive.
+    </p>
+  );
+}
+
 // Reader v2 P2 (Phase B) — the paired test. Mounts under the Act 2 offer: a paste
 // box for the second answer (same caps + escaping as the first paste, via
 // PasteField), a compare button disabled while in flight (the client half of the
@@ -5404,6 +5416,8 @@ function PairedTest({ openReceipt, run, check, onTryCleaner, onPairedChange, inp
 
         <p className="wb-act2__capture-disclosure">{PAIR_CAPTURE_UI.disclosure}</p>
       </div>
+
+      <CompareNotice />
 
       <div className="wb-action-row wb-act2__test-cta">
         <Btn
@@ -6261,7 +6275,10 @@ function ChipLane({ headingRef, onReturn, openedFrom, heldReceipt, enteredVia })
       {entry ? (
         <div className="wb-chip__instruction">
           <p className="wb-act2__prompt-note">{CHIP_UI.card.framing}</p>
-          <pre className="wb-act2__prompt" aria-label="Instruction to paste into your AI">{entry.instruction_text}</pre>
+          {/* Focusable because it scrolls: at 320 and 390 px the longer instructions run
+              past the box's max-height, and a keyboard can only scroll a region it can
+              reach (axe scrollable-region-focusable). */}
+          <pre className="wb-act2__prompt" aria-label="Instruction to paste into your AI" tabIndex={0}>{entry.instruction_text}</pre>
           <div className="wb-reader-result__copy wb-act2__actions">
             <Btn kind="primary" className={copied ? "is-copied" : ""} onClick={copyInstruction}>
               {copied ? CHIP_UI.compose.copy_done : CHIP_UI.compose.copy_label}
@@ -6332,6 +6349,8 @@ function ChipLane({ headingRef, onReturn, openedFrom, heldReceipt, enteredVia })
 
             <p className="wb-act2__capture-disclosure">{PAIR_CAPTURE_UI.disclosure}</p>
           </div>
+
+          <CompareNotice />
 
           <div className="wb-action-row wb-act2__test-cta">
             <Btn

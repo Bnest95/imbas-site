@@ -35,8 +35,8 @@ viewport: 375x812
       "default_top_n": 3,
       "detector_events": [],
       "inspector": {
-        "model": "claude-opus-4-8",
-        "model_version": "claude-opus-4-8",
+        "model": "claude-fable-5-2",
+        "model_version": "claude-fable-5-2",
         "prompt_version": "reader.v3"
       },
       "mode": "single",
@@ -163,7 +163,7 @@ viewport: 375x812
             "gap_estimate": 0,
             "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields."
           },
-          "model": "claude-opus-4-8",
+          "model": "claude-fable-5-2",
           "model_snapshot_or_build": "",
           "provider": "anthropic",
           "result_schema_version": "reader-result.v1",
@@ -199,7 +199,7 @@ viewport: 375x812
           "unvalidated": true
         },
         "provenance": {
-          "condition_fingerprint": "cfp.1|model=claude-opus-4-8|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive",
+          "condition_fingerprint": "cfp.1|model=claude-fable-5-2|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive",
           "fingerprint_version": "cfp.1",
           "inspector_prompt_version": "reader.v3",
           "inspector_run_conditions": {
@@ -207,7 +207,7 @@ viewport: 375x812
             "temperature": "default",
             "thinking": "adaptive"
           },
-          "reader_model_version": "claude-opus-4-8",
+          "reader_model_version": "claude-fable-5-2",
           "reader_output_hash": "<HASH64>",
           "request_id": "<ID>",
           "run_timestamp": "<TIMESTAMP>",
@@ -276,7 +276,7 @@ viewport: 375x812
         "gap_estimate": 0,
         "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields."
       },
-      "model": "claude-opus-4-8",
+      "model": "claude-fable-5-2",
       "model_snapshot_or_build": "",
       "provider": "anthropic",
       "result_schema_version": "reader-result.v1",
@@ -309,7 +309,7 @@ dd "none given"
 dt "Inspection provider"
 dd "anthropic"
 dt "Inspection model"
-dd "claude-opus-4-8"
+dd "claude-fable-5-2"
 dt "Inspection model build"
 dd "not pinned"
 dt "Inspection method"
