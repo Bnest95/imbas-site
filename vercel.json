@@ -1,5 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/read.js": { "maxDuration": 180 },
+    "api/read-paired.js": { "maxDuration": 180 }
+  },
   "rewrites": [
     { "source": "/inspection/:shareId", "destination": "/api/inspection-view?shareId=:shareId" }
   ],
