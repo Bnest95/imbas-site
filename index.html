@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
   <title>Imbas — Custom software, AI consulting and training</title>
   <meta name="description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
   <link rel="canonical" href="https://www.imbaslabs.com/">
@@ -172,6 +173,11 @@
   .res-teaser__map a:hover { color: var(--ember-bright); }
   .res-teaser__links { display: flex; flex-wrap: wrap; gap: var(--space-3); }
   @media (max-width: 600px) { .res-teaser__map { columns: 1; } }
+
+  /* Contact: the closing block the Work with me page ends with, on the navy band. Its rules are the
+     shared .adv-close and .reply-block rules in styles.css; this is the stacking rule advisory.html
+     gives .adv-band .adv-wrap, so the block sits above the band's edge gradients. */
+  .home-contact .adv-wrap { position: relative; z-index: 2; }
 </style>
   <script>
     // Every id that exists on /research.html but not on this page (moved in the v4.4 refresh).
@@ -412,6 +418,22 @@
         <span class="divergence__label divergence__label--bot">Drift</span>
       </div>
 
+    </div>
+  </section>
+
+  <!-- CONTACT — cool, the Case Archive navy. The closing block the Work with me page ends with, without its terms line. -->
+  <section class="stakes section-scene band-cool band-cool--navy adv-close home-contact" id="work-with-me" aria-labelledby="adv-close-h2">
+    <div class="adv-wrap">
+      <h2 id="adv-close-h2">Tell me what&rsquo;s slowing you down.</h2>
+      <p class="adv-close__note">A recent example is enough. What took longer than it should have? Please leave out confidential details.</p>
+      <div class="reply-block">
+        <div class="adv-actions">
+          <a class="adv-btn" href="sms:+17179827168?&amp;body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20">Text me <span aria-hidden="true">&rarr;</span></a>
+          <a class="adv-textlink" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me">Email me</a>
+        </div>
+        <p class="adv-close__addr">Text <span class="reply-block__select">717-982-7168</span></p>
+        <p class="adv-close__addr"><span class="reply-block__select">brendan@imbaslabs.com</span></p>
+      </div>
     </div>
   </section>
 
