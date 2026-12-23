@@ -9,7 +9,7 @@
     "withdrawn_claim": "The historical claim that every surviving result-region free alpha also painted outside the region is WITHDRAWN as inaccurate, by the founder ruling of 2026-08-22. This census measures the opposite: most free-alpha spends in the region are region-only. The scope field on every row of free_alpha_inventory carries the measured answer per declaration.",
     "what_the_free_alpha_count_is_not": "The free-alpha count is NOT a pass/fail R14 compliance threshold. Per the founder ruling of 2026-08-22 it is a governed measurement and a technical-debt and reconciliation signal. A rising count is a thing to look at, never on its own a thing to fix. See r14_adjudication for the ruling in full."
   },
-  "measured_at_master": "9e5aeefcc1b158d4ea9c7aa96866884c7af53ed4",
+  "measured_at_master": "6d49d11bc55695cd7b1d4b241db5cae1e474cf6c",
   "renderer": "HeadlessChrome/148.0.7778.96",
   "coverage_fingerprint": {
     "region_selector": ".wb-reader-v2__result",
@@ -67,7 +67,7 @@
     "sources": [
       {
         "path": "styles.css",
-        "sha256": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d"
+        "sha256": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083"
       },
       {
         "path": "workbench-app.jsx",
@@ -78,7 +78,7 @@
         "sha256": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00"
       }
     ],
-    "sha256": "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac"
+    "sha256": "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54"
   },
   "provenance": {
     "reseal_rule": {
@@ -821,6 +821,80 @@
             "extraction": "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
             "sha256_unchanged": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
             "edit": "commit cca1aa6, fix F of the same handoff: the Reader's privacy notice became a paragraph that carries the retention link, followed by the toggle, so the link no longer sits inside the summary. JSX markup only. The five CSS template literals this census extracts are byte-identical."
+          }
+        ],
+        "counts_before": {
+          "declared_token_spends": 33,
+          "free_alpha_spends": 13,
+          "distinct_free_alphas": 9,
+          "free_alpha_spends_resting": 7,
+          "free_alpha_spends_pseudo_state_only": 6
+        },
+        "free_alpha_inventory_before": [
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+          "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+          "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+          "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+          "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+          "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+          "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)"
+        ],
+        "counts_after": {
+          "declared_token_spends": 33,
+          "free_alpha_spends": 13,
+          "distinct_free_alphas": 9,
+          "free_alpha_spends_resting": 7,
+          "free_alpha_spends_pseudo_state_only": 6
+        },
+        "counts_identical": true,
+        "free_alpha_inventory_after": [
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+          "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+          "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+          "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+          "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+          "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+          "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)"
+        ],
+        "free_alpha_inventory_identical": true,
+        "measured_state_moved": false,
+        "is_terminal_source_record": false,
+        "authorized_edits_hold_live": null,
+        "sources_recorded_unmoved_hold_live": null,
+        "carries_population_evidence": []
+      },
+      {
+        "date": "2026-12-23",
+        "reason": "authorized source edits in commits 6813e99 and 94a9232 on branch claude/imbas-site-pr2-final-dfce57 (PR 2 final pass), changes J and O of the PR 2 handoff the founder sent on 2026-12-23: the business pages' text links, the footer's last line and the phone menu's links reach a 44px tap height, and About, Tools and Contact take the business pages' scale through one modifier on the plain template. One governed source moved: styles.css. workbench.css was not touched, so the chain carries it through by silence. workbench-app.jsx was edited on the same branch, by change T in commit 6d49d11, and its governed extraction did not move.",
+        "fingerprint_before": "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac",
+        "fingerprint_after": "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54",
+        "authorized_edits": [
+          {
+            "source": "styles.css",
+            "extraction": "whole file",
+            "sha256_before": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+            "sha256_after": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
+            "edit": "6813e99 (J): .adv-textlink became a 44px inline-flex box with its underline drawn as a text decoration in var(--line-strong), and its :hover sets text-decoration-color instead of border-bottom-color, both var(--ember); added .adv-terms a and .site-footer__meta a as 44px boxes with :hover { text-decoration-color: var(--ember) }, and #primary-nav.is-open > a at min-height 44px inside @media (max-width: 900px). 94a9232 (O): added the .page--business block before LEGIBILITY FLOORS, whose link rules name var(--ember) only in :hover and :focus-visible states. Every selector added or changed lives on the site's page chrome, the business pages and Contact; none reaches the governed region, so no declared-token spend, free alpha or adjacent hue moved. The :root ember ramp is byte-identical."
+          }
+        ],
+        "edits_that_moved_no_governed_source": [
+          {
+            "source": "workbench-app.jsx",
+            "extraction": "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
+            "sha256_unchanged": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+            "edit": "commit 6d49d11, change T of the same handoff: the Reader's own limit sentence, rendered by ReaderLimitNote at the foot of a finished check and in the Steer door's comparison, with the existing post-privacy class. JSX markup only. The five CSS template literals this census extracts are byte-identical."
           }
         ],
         "counts_before": {
@@ -1974,8 +2048,8 @@
       ],
       "terminal": {
         "route": "source",
-        "date": "2026-12-22",
-        "fingerprint_after": "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac"
+        "date": "2026-12-23",
+        "fingerprint_after": "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54"
       },
       "links": [
         {
@@ -2105,12 +2179,21 @@
           "holds": true
         },
         {
-          "link": "2026-12-22/source → live",
+          "link": "2026-12-22/source → 2026-12-23/source",
+          "path": "styles.css",
+          "route": "source",
+          "kind": "moved",
+          "started_from": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+          "produced": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
+          "holds": true
+        },
+        {
+          "link": "2026-12-23/source → live",
           "path": "styles.css",
           "route": "source",
           "kind": "terminal",
-          "produced": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
-          "live": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+          "produced": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
+          "live": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
           "holds": true
         },
         {
@@ -2240,7 +2323,16 @@
           "holds": true
         },
         {
-          "link": "2026-12-22/source → live",
+          "link": "2026-12-22/source → 2026-12-23/source",
+          "path": "workbench-app.jsx",
+          "route": "source",
+          "kind": "held",
+          "started_from": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+          "produced": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+          "holds": true
+        },
+        {
+          "link": "2026-12-23/source → live",
           "path": "workbench-app.jsx",
           "route": "source",
           "kind": "terminal",
@@ -2375,7 +2467,16 @@
           "holds": true
         },
         {
-          "link": "2026-12-22/source → live",
+          "link": "2026-12-22/source → 2026-12-23/source",
+          "path": "workbench.css",
+          "route": "source",
+          "kind": "carried",
+          "started_from": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+          "produced": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+          "holds": true
+        },
+        {
+          "link": "2026-12-23/source → live",
           "path": "workbench.css",
           "route": "source",
           "kind": "terminal",
@@ -2392,7 +2493,7 @@
     {
       "path": "styles.css",
       "extraction": "whole file",
-      "sha256": "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d"
+      "sha256": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083"
     },
     {
       "path": "workbench.css",
