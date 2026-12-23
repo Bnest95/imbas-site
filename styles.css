@@ -8895,6 +8895,47 @@ main, .site-footer { position: relative; z-index: 2; }
 }
 
 /* =============================================================
+   THE BUSINESS SCALE — one modifier on the plain template
+   About, Tools and Contact take the scale custom-software.html uses: its
+   container and side padding, headline, section headings, body size and
+   line length (55ch is the 588px its prose runs at 1440), the spacing
+   between its bands, and its 13px mono link with the underline under the
+   label. Every link on these pages is at least 44px tall. Applied by the
+   page--business class on those three pages' <main> only.
+   ============================================================= */
+.page--business { padding-top: var(--space-6); }
+.page--business .page__inner { max-width: 1120px; padding: 0 var(--space-4); }
+.page--business h1 { font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.04; letter-spacing: -0.015em; font-weight: 400; max-width: 21ch; margin-bottom: var(--space-3); }
+.page--business .page__section { margin-bottom: var(--space-6); padding-top: var(--space-6); }
+.page--business .page__section h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1.15; font-weight: 400; }
+.page--business .page__section p,
+.page--business .page__section li,
+.page--business .ct-route__desc { font-size: 1.0625rem; line-height: 1.6; max-width: 55ch; }
+.page--business .adv-person__photo { margin: 0 0 var(--space-3); }
+/* Links: the .adv-textlink face and size, in a 44px box with the label centred. The underline,
+   a bottom border before, is a 1px line under the label and its arrow, as the border ran. */
+.page--business .page__cta-link,
+.page--business .ct-route__action { position: relative; min-height: 44px; padding: 0; border-bottom: none;
+  font-size: max(0.8125rem, var(--mono-min)); letter-spacing: 0.14em; color: var(--ink-primary); }
+.page--business .page__cta-link::after,
+.page--business .ct-route__action::after { content: ""; position: absolute; left: 0; right: 0; bottom: 8px; height: 1px; background: var(--line-strong); pointer-events: none; }
+.page--business .page__cta-link:hover::after,
+.page--business .ct-route__action:hover::after,
+.page--business .ct-route__action:focus-visible::after { background: var(--ember); }
+/* The email addresses sit in running text: a 44px box whose extra height goes back in negative
+   margins, so the line keeps its spacing, with the underline drawn under the address. */
+.page--business .ct-record-field a { display: inline-flex; align-items: center; min-height: 44px; margin-block: calc((1.55em - 44px) / 2);
+  border-bottom: none; text-decoration: underline; text-decoration-color: var(--line-soft); text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
+.page--business .ct-record-field a:hover,
+.page--business .ct-record-field a:focus-visible { text-decoration-color: var(--ember); }
+@media (max-width: 600px) {
+  .page--business { padding-top: var(--space-5); }
+  .page--business .page__inner { padding: 0 var(--space-3); }
+  .page--business h1 { font-size: 2.35rem; }
+  .page--business .page__section { margin-bottom: var(--space-5); padding-top: var(--space-5); }
+}
+
+/* =============================================================
    LEGIBILITY FLOORS — global size & opacity minimums
    ============================================================= */
 .mono { font-size: max(0.74rem, var(--mono-min)); }
