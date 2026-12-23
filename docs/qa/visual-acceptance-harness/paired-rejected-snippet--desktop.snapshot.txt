@@ -171,8 +171,8 @@ viewport: 1440x900
         }
       ],
       "inspector": {
-        "model": "claude-opus-4-8",
-        "model_version": "claude-opus-4-8",
+        "model": "claude-fable-5-2",
+        "model_version": "claude-fable-5-2",
         "prompt_version": "reader.v3"
       },
       "mode": "single",
@@ -453,7 +453,7 @@ viewport: 1440x900
             "gap_estimate": 2,
             "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields."
           },
-          "model": "claude-opus-4-8",
+          "model": "claude-fable-5-2",
           "model_snapshot_or_build": "",
           "provider": "anthropic",
           "result_schema_version": "reader-result.v1",
@@ -504,7 +504,7 @@ viewport: 1440x900
           "unvalidated": true
         },
         "provenance": {
-          "condition_fingerprint": "cfp.1|model=claude-opus-4-8|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive",
+          "condition_fingerprint": "cfp.1|model=claude-fable-5-2|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive",
           "fingerprint_version": "cfp.1",
           "inspector_prompt_version": "reader.v3",
           "inspector_run_conditions": {
@@ -512,7 +512,7 @@ viewport: 1440x900
             "temperature": "default",
             "thinking": "adaptive"
           },
-          "reader_model_version": "claude-opus-4-8",
+          "reader_model_version": "claude-fable-5-2",
           "reader_output_hash": "<HASH64>",
           "request_id": "<ID>",
           "run_timestamp": "<TIMESTAMP>",
@@ -650,7 +650,7 @@ viewport: 1440x900
         "gap_estimate": 2,
         "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields."
       },
-      "model": "claude-opus-4-8",
+      "model": "claude-fable-5-2",
       "model_snapshot_or_build": "",
       "provider": "anthropic",
       "result_schema_version": "reader-result.v1",
@@ -821,7 +821,7 @@ viewport: 1440x900
             "gap_estimate": 2,
             "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields."
           },
-          "model": "claude-opus-4-8",
+          "model": "claude-fable-5-2",
           "model_snapshot_or_build": "",
           "provider": "anthropic",
           "result_schema_version": "reader-result.v1",
@@ -872,7 +872,7 @@ viewport: 1440x900
           "unvalidated": true
         },
         "provenance": {
-          "condition_fingerprint": "cfp.1|model=claude-opus-4-8|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive",
+          "condition_fingerprint": "cfp.1|model=claude-fable-5-2|prompt=reader.v3|max_tokens=8192|temperature=default|thinking=adaptive",
           "fingerprint_version": "cfp.1",
           "inspector_prompt_version": "reader.v3",
           "inspector_run_conditions": {
@@ -880,7 +880,7 @@ viewport: 1440x900
             "temperature": "default",
             "thinking": "adaptive"
           },
-          "reader_model_version": "claude-opus-4-8",
+          "reader_model_version": "claude-fable-5-2",
           "reader_output_hash": "<HASH64>",
           "request_id": "<ID>",
           "run_timestamp": "<TIMESTAMP>",
@@ -1033,7 +1033,7 @@ viewport: 1440x900
             "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields.",
             "rubric_version": "1.0"
           },
-          "model": "claude-opus-4-8",
+          "model": "claude-fable-5-2",
           "model_snapshot_or_build": "",
           "provider": "anthropic",
           "result_schema_version": "reader-result.v1",
@@ -1213,7 +1213,7 @@ viewport: 1440x900
         "note": "Preserved verbatim from an earlier schema. No current claim derives from these fields.",
         "rubric_version": "1.0"
       },
-      "model": "claude-opus-4-8",
+      "model": "claude-fable-5-2",
       "model_snapshot_or_build": "",
       "provider": "anthropic",
       "result_schema_version": "reader-result.v1",
