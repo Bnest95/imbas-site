@@ -139,7 +139,7 @@ Things can be more than one thing. These are the things.
 
 > "What was published as a public good stays one."
 
-**Today.** The public-interest surface is live. Funding follows the same law *(tree: independence.html)*: "We take grants to do public-interest measurement. We do not take money from the developers whose products sit under the instrument, and no funder buys influence over the record."
+**Today.** The public-interest surface is live. Funding follows the same law *(tree: independence.html)*: "Imbas may accept paid implementation and training work, commissions, referral fees and research sponsorships, including from AI developers. We disclose relevant financial relationships. Before accepting funding from anyone with a material financial or advocacy interest in a measured result, we disclose who is paying, their interest and why we are accepting the funding. We identify the funder and scope of published commissioned work. When we score a funder’s product, we name the product and disclose the relationship alongside its score. A client can commission work on a particular question. Imbas alone selects cases for its independent public record, scores them, publishes findings and decides corrections and challenges. No sponsor can suppress those findings."
 
 ---
 
@@ -163,7 +163,7 @@ Advisory produces questions, not evidence. Field observation can motivate a hypo
 
 The tree holds the wall in writing *(tree: independence.html)*:
 
-> "Advisory observations do not become public Imbas findings. Nothing from client work enters the public record without separate consent and governance. The broader rule for what field observations may become is still being formalized."
+> "Advisory observations do not become public Imbas findings. Using a client’s name, records or results for outside research, model training or a customer story requires separate written permission for each use. Nothing from client work enters the public record without separate consent and governance."
 
 ---
 
