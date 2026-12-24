@@ -31,5 +31,5 @@ p "I start by understanding what you’re trying to accomplish, where the work g
 a "Work with me" href="#work-with-me"
 span "→"
 a "What I take on" href="#adv-help-h2"
-p "The first conversation is free."
 h2 "What I take on"
+p "I research the options, build what’s needed, put it in place and train the people who’ll use it."

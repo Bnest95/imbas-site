@@ -1,6 +1,6 @@
 (function () {
   var FALLBACK = 77;
-  var MORE_PAGES = ['/updates', '/volunteer-gap.html', '/how-it-works.html', '/reader.html', '/whitepaper.html', '/institutions.html', '/for-readers.html', '/methodology.html', '/public-interest.html', '/faq.html', '/glossary.html', '/independence.html', '/challenge.html', '/challenge-log.html', '/calibration.html', '/exploration-pack.html', '/input-integrity.html'];
+  var MORE_PAGES = ['/tools.html', '/research.html', '/updates', '/volunteer-gap.html', '/how-it-works.html', '/reader.html', '/whitepaper.html', '/institutions.html', '/for-readers.html', '/methodology.html', '/public-interest.html', '/faq.html', '/glossary.html', '/independence.html', '/challenge.html', '/challenge-log.html', '/calibration.html', '/exploration-pack.html', '/input-integrity.html'];
 
   function isFieldNotesPath(path) {
     return path === '/updates' || path.indexOf('/updates/') === 0;
@@ -106,6 +106,8 @@
     menu.hidden = true;
 
     [
+      { href: '/tools.html', label: 'Tools' },
+      { href: '/research.html', label: 'Research' },
       { href: '/updates/', label: 'Updates', fieldNotes: true, desktopOnly: true },
       { href: '/volunteer-gap.html', label: 'The Volunteer Gap' },
       { href: '/how-it-works.html', label: 'How It Works' },

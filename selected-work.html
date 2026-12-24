@@ -104,6 +104,13 @@
 
     /* Selected work: the two tool names are h3s inside the right-hand column. */
     .adv-engage h3 { margin: var(--space-4) 0 var(--space-2); }
+
+    /* The two worked examples, in the homepage's figure markup; the three rules are index.html's,
+       copied unchanged, and the figure sits between a tool's description and its link. */
+    .tool-card__shot { margin: 0; border: 1px solid var(--line-soft); border-radius: 4px; background: var(--bg-deep); overflow: hidden; box-shadow: 0 18px 44px rgba(0,0,0,0.35); }
+    .tool-card__shot img { display: block; width: 100%; height: auto; }
+    .tool-card__shot figcaption { font-family: var(--font-mono); font-size: max(0.6875rem, var(--mono-min)); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary); padding: 0.55rem 0.8rem; border-top: 1px solid var(--line-faint); }
+    .adv-engage .tool-card__shot { margin: var(--space-3) 0; }
   </style>
   <script type="application/ld+json">
   {
@@ -173,9 +180,10 @@
     </a>
     <button class="nav__menu-btn" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="/tools.html">Tools</a>
       <a href="/advisory.html">AI Advisory</a>
-      <a href="/research.html">Research</a>
+      <a href="/custom-software.html">Custom Software</a>
+      <a href="/software-review.html">Software Review</a>
+      <a href="/selected-work.html" aria-current="page">Selected Work</a>
       <a href="/about.html">About</a>
       <a href="/contact.html">Contact</a>
     </nav>
@@ -193,7 +201,27 @@
   </section>
 
   <!-- BLUE: the Thesis slate -->
-  <section class="adv-band band-cool band-cool--slate" aria-labelledby="sw-before-h2">
+  <section class="adv-band band-cool band-cool--slate" aria-labelledby="sw-software-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <h2 id="sw-software-h2">Software you can try</h2>
+      </div>
+      <div>
+        <p>I built this site and both tools with Claude and ChatGPT.</p>
+        <h3>The Reader</h3>
+        <p>See what an AI answer may have left out. Choose what you want changed, take the instruction back to your AI and compare the replies. You can keep a dated receipt.</p>
+        <figure class="tool-card__shot"><img src="/advisory-assets/tool-reader.png" width="652" height="565" alt="A real Reader run: an AI answer about Montana employment law, and what it left out." loading="lazy"><figcaption>Real run &middot; what the first answer left out</figcaption></figure>
+        <p><a class="adv-textlink" href="/reader.html?reader=1">Open the Reader</a></p>
+        <h3>Input Integrity</h3>
+        <p>Check a PDF for text that software can read but you might never see on the page. The tool shows the evidence for each finding. The file stays in your browser.</p>
+        <figure class="tool-card__shot"><picture><source media="(max-width: 600px)" srcset="/advisory-assets/tool-ii-mobile.png" width="900" height="828"><img src="/advisory-assets/tool-ii.png" width="1200" height="806" alt="Input Integrity result on a constructed supplier proposal: the file&rsquo;s structure carries an instruction to AI assistants, set in white text." loading="lazy"></picture><figcaption>Constructed sample &middot; an instruction to AI set in white text</figcaption></figure>
+        <p><a class="adv-textlink" href="/input-integrity.html">Inspect a PDF</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BROWN -->
+  <section class="adv-band" aria-labelledby="sw-before-h2">
     <div class="adv-wrap adv-engage">
       <div>
         <h2 id="sw-before-h2">Before Imbas</h2>
@@ -203,24 +231,6 @@
         <p>In Los Angeles, I built and ran Coastal Roots, a landscaping and plant design business that served over 200 clients. I used AI for design and estimating and handled the work from the first walk-through to the final invoice.</p>
         <p><a class="adv-textlink" href="/advisory.html#adv-rev-h2">Reviews from my earlier service work</a></p>
         <p>I was the fifth generation to work in my family’s manufacturing business in Dauphin County. I sold industrial cutting tools across the Northeast.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- BROWN -->
-  <section class="adv-band" aria-labelledby="sw-software-h2">
-    <div class="adv-wrap adv-engage">
-      <div>
-        <h2 id="sw-software-h2">Software you can try</h2>
-      </div>
-      <div>
-        <p>I built this site and both tools with Claude and ChatGPT.</p>
-        <h3>The Reader</h3>
-        <p>See what an AI answer may have left out. Choose what you want changed, take the instruction back to your AI and compare the replies. You can keep a dated receipt.</p>
-        <p><a class="adv-textlink" href="/reader.html?reader=1">Open the Reader</a></p>
-        <h3>Input Integrity</h3>
-        <p>Check a PDF for text that software can read but you might never see on the page. The tool shows the evidence for each finding. The file stays in your browser.</p>
-        <p><a class="adv-textlink" href="/input-integrity.html">Inspect a PDF</a></p>
       </div>
     </div>
   </section>
@@ -289,6 +299,9 @@
       <a href="/">Home</a>
       <a href="/tools.html">Tools</a>
       <a href="/advisory.html">AI Advisory</a>
+      <a href="/custom-software.html">Custom Software</a>
+      <a href="/software-review.html">Software Review</a>
+      <a href="/selected-work.html" aria-current="page">Selected Work</a>
       <a href="/about.html">About</a>
       <a href="/volunteer-gap.html">The Volunteer Gap</a>
       <a href="/how-it-works.html">How It Works</a>
@@ -311,8 +324,9 @@
       <a href="/updates/">Updates</a>
     </nav>
     <div class="site-footer__meta">
-      <span>brendan@imbaslabs.com</span>
-      <span>&copy; 2026 Imbas</span>
+      <span><a href="sms:+17179827168?&amp;body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20">Text 717-982-7168</a></span>
+      <span><a href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me">brendan@imbaslabs.com</a></span>
+      <span>&copy; Imbas</span>
       <span><a href="https://creativecommons.org/licenses/by/4.0/">Public record licensed CC BY 4.0</a></span>
     </div>
   </div>

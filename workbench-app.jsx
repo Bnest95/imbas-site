@@ -5185,6 +5185,20 @@ function CompareNotice() {
   );
 }
 
+// The Reader's own limit, said once with every finished result: at the foot of a
+// finished check, which also closes over the inspection door's comparison inside it, and
+// in the Steer door's comparison. On screen only: no receipt, export or stored record
+// carries it. Written once so the two places cannot say different things, and styled
+// like the post-privacy line it sits beside. It stands below the findings, so it adds no
+// block above any state's boundary.
+function ReaderLimitNote() {
+  return (
+    <p className="wb-reader-v2__post-privacy wb-reader-v2__limit-note">
+      The Reader uses an AI model, and AI can make mistakes. It can miss things and it can be wrong.
+    </p>
+  );
+}
+
 // Reader v2 P2 (Phase B) — the paired test. Mounts under the Act 2 offer: a paste
 // box for the second answer (same caps + escaping as the first paste, via
 // PasteField), a compare button disabled while in flight (the client half of the
@@ -5960,6 +5974,7 @@ function ChipDeltaView({ chip, entry, capture, onReset }) {
         <p className="wb-chip__boundary-lock">{RECEIPT_BOUNDARY}</p>
         <p className="wb-chip__boundary-attr">{CHIP_UI.boundary}</p>
       </div>
+      <ReaderLimitNote />
 
       {/* The professional cue does NOT render here. It stands under the proactive door and
           nowhere else — founder ruling of 2026-08-25. Rendering it again at the end meant a
@@ -7859,6 +7874,7 @@ function ReaderWorkbench() {
                 <SecondRunLoop mode={mode} sel={sel} onAnother={startAnother} />
               </div>
             ) : null}
+            {readerResult.measurement ? <ReaderLimitNote /> : null}
             <p className="wb-reader-v2__post-privacy">
               This inspection wasn't published to our reviewed archive. See <a href="/retention.html">what deletion means</a>.
             </p>

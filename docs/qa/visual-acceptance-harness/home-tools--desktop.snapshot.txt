@@ -13,7 +13,7 @@ mobile_emulation: false
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 1164
+scroll_offset: 1224
 timezone: UTC
 url: /index.html
 viewport: 1440x900
@@ -24,14 +24,16 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
-a "Research" href="/research.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
 span "▾"
-a "Work with me" href="/advisory.html"
+a "Text 717-982-7168" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
+a "brendan@imbaslabs.com" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me"
 span "Tools"
 h2 "Free to use."
 p "The Reader"

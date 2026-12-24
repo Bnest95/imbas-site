@@ -1525,6 +1525,77 @@ export const PROVENANCE_RESEALS = [
       "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)",
     ],
   },
+  // Changes J and O of the PR 2 final pass moved styles.css. Change T edited workbench-app.jsx
+  // on the same branch, and that file's governed extraction did not move. It is recorded
+  // below, so a later reader does not infer a second contribution from the branch's diff.
+  {
+    date: "2026-12-23",
+    reason:
+      "authorized source edits in commits 6813e99 and 94a9232 on branch " +
+      "claude/imbas-site-pr2-final-dfce57 (PR 2 final pass), changes J and O of the PR 2 handoff " +
+      "the founder sent on 2026-12-23: the business pages' text links, the footer's last line and " +
+      "the phone menu's links reach a 44px tap height, and About, Tools and Contact take the " +
+      "business pages' scale through one modifier on the plain template. One governed source " +
+      "moved: styles.css. workbench.css was not touched, so the chain carries it through by " +
+      "silence. workbench-app.jsx was edited on the same branch, by change T in commit 6d49d11, " +
+      "and its governed extraction did not move.",
+    fingerprint_before: "0b0f47fec5bae81eaa7bbb1410015d89e3f4128ac37dee574506ca517e40daac",
+    fingerprint_after: "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54",
+    authorized_edits: [
+      {
+        source: "styles.css",
+        extraction: "whole file",
+        sha256_before: "66f3581d7fd4d10d7c94caedb73b18a0ef5a7ebdfdb53bcd7c9a1def6a323e9d",
+        sha256_after: "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
+        edit:
+          "6813e99 (J): .adv-textlink became a 44px inline-flex box with its underline drawn as a " +
+          "text decoration in var(--line-strong), and its :hover sets text-decoration-color instead of " +
+          "border-bottom-color, both var(--ember); added .adv-terms a and .site-footer__meta a as 44px " +
+          "boxes with :hover { text-decoration-color: var(--ember) }, and #primary-nav.is-open > a at " +
+          "min-height 44px inside @media (max-width: 900px). 94a9232 (O): added the .page--business " +
+          "block before LEGIBILITY FLOORS, whose link rules name var(--ember) only in :hover and " +
+          ":focus-visible states. Every selector added or changed lives on the site's page chrome, the " +
+          "business pages and Contact; none reaches the governed region, so no declared-token spend, " +
+          "free alpha or adjacent hue moved. The :root ember ramp is byte-identical.",
+      },
+    ],
+    edits_that_moved_no_governed_source: [
+      {
+        source: "workbench-app.jsx",
+        extraction:
+          "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, " +
+          "WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
+        sha256_unchanged: "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+        edit:
+          "commit 6d49d11, change T of the same handoff: the Reader's own limit sentence, rendered by " +
+          "ReaderLimitNote at the foot of a finished check and in the Steer door's comparison, with " +
+          "the existing post-privacy class. JSX markup only. The five CSS template literals this " +
+          "census extracts are byte-identical.",
+      },
+    ],
+    counts_before: {
+      declared_token_spends: 33,
+      free_alpha_spends: 13,
+      distinct_free_alphas: 9,
+      free_alpha_spends_resting: 7,
+      free_alpha_spends_pseudo_state_only: 6,
+    },
+    free_alpha_inventory_before: [
+      "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+      "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+      "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+      "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+      "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+      "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+      "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+      "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+      "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+      "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)",
+    ],
+  },
 ];
 
 // ── The population-reseal rule ───────────────────────────────────────────────

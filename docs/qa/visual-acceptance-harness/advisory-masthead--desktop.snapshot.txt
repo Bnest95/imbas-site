@@ -24,9 +24,10 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
-a "Research" href="/research.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
@@ -37,6 +38,9 @@ p "I start by understanding what you’re trying to accomplish, where the work g
 a "Work with me" href="#work-with-me"
 span "→"
 a "What I take on" href="#adv-help-h2"
-p "The first conversation is free."
 h2 "What I take on"
 p "I research the options, build what’s needed, put it in place and train the people who’ll use it."
+span "AI adoption"
+p "Where AI can save your team time, where its work needs checking, and where it isn’t worth using yet."
+span "Custom tools"
+p "I build quoting tools, searchable references and reports from your own records. If you’ve built a tool for your team, I’ll test it on jobs you’ve finished. If I find a gap, I’ll show you what to fix first and how to check that the fix worked."

@@ -13,7 +13,7 @@ mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 7254
+scroll_offset: 7482
 timezone: UTC
 url: /advisory.html
 viewport: 375x812
@@ -26,7 +26,6 @@ a href="/"
 span "Imbas"
 button "Menu" disabled=false expanded=false
 p "A recent example is enough. What took longer than it should have? Please leave out confidential details."
-p "The first conversation is free."
 a "Text me" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
 span "→"
 a "Email me" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me"
@@ -39,9 +38,8 @@ p "Imbas builds practical AI tools, studies how AI behaves, and helps businesses
 a "Home" href="/"
 a "Tools" href="/tools.html"
 a "AI Advisory" href="/advisory.html"
+a "Custom Software" href="/custom-software.html"
+a "Software Review" href="/software-review.html"
+a "Selected Work" href="/selected-work.html"
 a "About" href="/about.html"
 a "The Volunteer Gap" href="/volunteer-gap.html"
-a "How It Works" href="/how-it-works.html"
-a "Methodology" href="/methodology.html"
-a "Whitepaper" href="/whitepaper.html"
-a "Research" href="/research.html"

@@ -63,14 +63,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `97841dd97dd9c70f5447f995841ae5988cba4b0084f05246ec8b54f4bb6d3a6a` |
-| bytes | 756340 |
+| sha256 | `46debac159b4e2c686a14d11f6b06d3bec5b2ae5fb7f90148feb60ca2e6412fc` |
+| bytes | 723978 |
 | snapshot | `advisory-boundaries--desktop.snapshot.txt` |
-| snapshot sha256 | `1ba2f9ac54d2e700b9ee62b1c9702bb481f88168b21d516c6d9715b3c025a6b8` |
-| snapshot bytes | 2626 |
+| snapshot sha256 | `1d5149954b0702a03365ac3e10732891eb2f1112212282126102b42f4787f93f` |
+| snapshot bytes | 2965 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/advisory.html`, query `(none)` |
-| framed on | `.adv-terms` at scroll offset 4584 |
+| framed on | `.adv-terms` at scroll offset 4782 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Advisory, the terms line in the close — the wall between advisory work and Imbas's public measurement |
 | expected behaviour | The close of the page and the one line of terms under it. The v4.4 rewrite folded the three practice commitments this frame used to hold into that line, so the frame follows it. The line still carries the boundary the rest of the tree depends on: client material stays confidential, and advisory clients do not influence Imbas's public methods, measurements, or findings, with the independence policy one link away. This boundary is the reason the commercial page can sit beside the measurement work at all, so it is photographed rather than left to prose. |
@@ -79,14 +79,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `66414c9d05b594efff5ba6316aff06caa84cca2fbf02f3ed67269c0f8e1a03ad` |
-| bytes | 592956 |
+| sha256 | `448dbb43ce6a07ac1746e741fea95cc370bc3b99dfde2021cebc6c3a85e1d17e` |
+| bytes | 553414 |
 | snapshot | `advisory-boundaries--mobile.snapshot.txt` |
-| snapshot sha256 | `23e3732241b8acec3d6ea3cae89241d93a47ac0f0a701ce7349947386396e2ad` |
-| snapshot bytes | 1699 |
+| snapshot sha256 | `61c68ba1dd32776cdcd75b3983a091d7b232aaa92ae2ef92c28a6aeb9d1fc2a4` |
+| snapshot bytes | 1648 |
 | viewport | 375x812@3x (mobile) |
 | url | `/advisory.html`, query `(none)` |
-| framed on | `.adv-terms` at scroll offset 7254 |
+| framed on | `.adv-terms` at scroll offset 7482 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Advisory, the terms line in the close — the wall between advisory work and Imbas's public measurement |
 | expected behaviour | The close of the page and the one line of terms under it. The v4.4 rewrite folded the three practice commitments this frame used to hold into that line, so the frame follows it. The line still carries the boundary the rest of the tree depends on: client material stays confidential, and advisory clients do not influence Imbas's public methods, measurements, or findings, with the independence policy one link away. This boundary is the reason the commercial page can sit beside the measurement work at all, so it is photographed rather than left to prose. |
@@ -95,43 +95,43 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `4392ccead82d8f1cd1197c08066c702c648092fa595b5dfe44e271d6648e89a7` |
-| bytes | 975891 |
+| sha256 | `5ecab00df4af29b39e24b43dd0101537f1604f4003e807398c2710e385ea8128` |
+| bytes | 988299 |
 | snapshot | `advisory-masthead--desktop.snapshot.txt` |
-| snapshot sha256 | `5cee97861424d7a1f16b029b681241e5e6ce1e8cd8727d6708439a43d6c259cf` |
-| snapshot bytes | 1308 |
+| snapshot sha256 | `6e7fa4472aff2712e0f9ade2248e17b4a84255a626cd6a1c3b16bc42f6f23598` |
+| snapshot bytes | 1752 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/advisory.html`, query `(none)` |
 | framed on | `.adv-hero` at scroll offset 0 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Advisory, the hero — the heading, the lede, and the two ways to act under it |
-| expected behaviour | The proposition the page opens with since the v4.4 rewrite: the heading, the lede that says how the work starts, and the two actions under it, Work with me (down to the reply section) and the link down to what the work covers, and the free-conversation line under them. A later Advisory restructure changes this first, so it is framed on its own. |
+| expected behaviour | The proposition the page opens with since the v4.4 rewrite: the heading, the lede that says how the work starts, and the two actions under it, Work with me (down to the reply section) and the link down to what the work covers. PR 2 removed the free-conversation line that sat under them. A later Advisory restructure changes this first, so it is framed on its own. |
 
 ### `advisory-masthead--mobile.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `4f33d8f7a2735e31a1f77604f38897b3fd92ec7454e46cadd132d16ea5b62935` |
-| bytes | 779306 |
+| sha256 | `78a8093c594efcff727bb74b1de539e4311bae51383808ceee2a5c3851939134` |
+| bytes | 751766 |
 | snapshot | `advisory-masthead--mobile.snapshot.txt` |
-| snapshot sha256 | `a687373f0a1321b9a2de792f87732f6f97eb2001b54b92ee3d665617b6a91216` |
-| snapshot bytes | 1026 |
+| snapshot sha256 | `33e63f2ae9394ea6b8661497361a82f85d46f8c11ee0bb98ec975887d4e83b7a` |
+| snapshot bytes | 1095 |
 | viewport | 375x812@3x (mobile) |
 | url | `/advisory.html`, query `(none)` |
 | framed on | `.adv-hero` at scroll offset 0 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | Advisory, the hero — the heading, the lede, and the two ways to act under it |
-| expected behaviour | The proposition the page opens with since the v4.4 rewrite: the heading, the lede that says how the work starts, and the two actions under it, Work with me (down to the reply section) and the link down to what the work covers, and the free-conversation line under them. A later Advisory restructure changes this first, so it is framed on its own. |
+| expected behaviour | The proposition the page opens with since the v4.4 rewrite: the heading, the lede that says how the work starts, and the two actions under it, Work with me (down to the reply section) and the link down to what the work covers. PR 2 removed the free-conversation line that sat under them. A later Advisory restructure changes this first, so it is framed on its own. |
 
 ### `chip-arrival--desktop.png`
 
 | field | value |
 | --- | --- |
-| sha256 | `996f38810ae4dbdd04b58f8d0bebd7775de83430026c75d82a7ccefc006d41e3` |
-| bytes | 467355 |
+| sha256 | `20ed9fda0d1c74673159f929776656392708b63b11f882ec8a617942e001228e` |
+| bytes | 478208 |
 | snapshot | `chip-arrival--desktop.snapshot.txt` |
-| snapshot sha256 | `6391efbd8a14b924a2020a41d5dd8a43c4769815098f02c423dca672b66b9cf0` |
-| snapshot bytes | 1945 |
+| snapshot sha256 | `296d846e7a6b5c234a213899536acf639c49e898617b28581dc5ec0d18568c05` |
+| snapshot bytes | 2024 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `?start=chips` |
 | framed on | `#wb-chip-lane` at scroll offset 345 |
@@ -159,14 +159,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `c368e75bb51abaa6fdce30949d85f4caa3eb555ec4809ec70735bf03b52e487d` |
-| bytes | 533598 |
+| sha256 | `490b80b686015ee3806c818b0cf5bb79a6fa006a80a4f30f253efe1601d16b96` |
+| bytes | 552891 |
 | snapshot | `chip-delta-held--desktop.snapshot.txt` |
-| snapshot sha256 | `635c5fa62dcd92089bd377fe651c35d00309bfdf11306020fd9a04cec537a596` |
-| snapshot bytes | 53142 |
+| snapshot sha256 | `462c5cbf0e021211a4d9e175ecf2c1e52f5e6337ea949a573bd5927020cdc05b` |
+| snapshot bytes | 53320 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `#wb-chip-lane .wb-chip__held` at scroll offset 4139 |
+| framed on | `#wb-chip-lane .wb-chip__held` at scroll offset 4171 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The chip lane at the delta, after a follow-up was compared, with the first answer still held |
 | expected behaviour | The comparison is rendered and the answer the person started with is still on the page above it, in a disclosure that is closed by default and read-only. The head's claim that the pasted text is still here is now something a reader can check rather than take on trust. The lane's boundary block is carried at this end of the loop exactly as it reads at every other: the locked Reader sentence, with the user-attribution line beneath it. The professional cue does NOT render here — it stands at the proactive entry door and nowhere else. |
@@ -175,14 +175,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `63c89699875f1d0cb9ace231392183d0849bcccc98a9d8377f0678acb80b76dc` |
-| bytes | 618280 |
+| sha256 | `fdf22e0c1644486cc82ea8b6e7d91f166946190b4638d69a7c1b25c8c850f6c3` |
+| bytes | 611036 |
 | snapshot | `chip-delta-held--mobile.snapshot.txt` |
-| snapshot sha256 | `81be49b3684a6e356a0b78088cf838bde2cb89c0dd36320cc08e58610cf367d7` |
-| snapshot bytes | 52326 |
+| snapshot sha256 | `5696cfe26bb5574eb751fe5fe1e043ecedfdd4faa61cb5384e897c36e85b408f` |
+| snapshot bytes | 52356 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `#wb-chip-lane .wb-chip__held` at scroll offset 5955 |
+| framed on | `#wb-chip-lane .wb-chip__held` at scroll offset 6007 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The chip lane at the delta, after a follow-up was compared, with the first answer still held |
 | expected behaviour | The comparison is rendered and the answer the person started with is still on the page above it, in a disclosure that is closed by default and read-only. The head's claim that the pasted text is still here is now something a reader can check rather than take on trust. The lane's boundary block is carried at this end of the loop exactly as it reads at every other: the locked Reader sentence, with the user-attribution line beneath it. The professional cue does NOT render here — it stands at the proactive entry door and nowhere else. |
@@ -191,14 +191,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `d07d68f96c0d8d28440a794345b771ebe853c6b455fb43aa14eee1b2a94504a5` |
-| bytes | 506889 |
+| sha256 | `7953c4ee9e5fba1fdbc25dab73e4f0230bb1088941c19ce7c869cc2c156e3309` |
+| bytes | 511567 |
 | snapshot | `chips-from-inspection--desktop.snapshot.txt` |
-| snapshot sha256 | `c3da458fec532c9a9fa37dd9ec0347d4e7f302be97381ef927c3da7e45d4f4ce` |
-| snapshot bytes | 29493 |
+| snapshot sha256 | `f89eeddef7de5d5f277be4e33d3523827a69df5c0bc349bd01f454997b03058d` |
+| snapshot bytes | 29533 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `#wb-chip-lane .wb-reader-result__head` at scroll offset 4062 |
+| framed on | `#wb-chip-lane .wb-reader-result__head` at scroll offset 4094 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The chip lane opened from a findings-bearing inspection by pressing the door on the result |
 | expected behaviour | The lane heads itself, offers the way back to the inspection by name, and states what it was opened over. The origin block names the question and never the answer body, because the answer body is held once below it: the lane's own first answer field carries the inspected answer, read-only, so the text a person is about to steer is the text that was measured. No second editable copy of it stands anywhere on the page, and the inspection's own count and marks are still in the document above it. The follow-up chips render under the sentence that says the person is choosing them and Imbas has determined nothing. |
@@ -207,14 +207,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `1759c660752e72ae9b09f7506390b3bd0befe84dee3a347737447d8e372a8a95` |
-| bytes | 498043 |
+| sha256 | `43d512410564aae689fc9487254ef2cb7dbefed4384483569864239a3b98e259` |
+| bytes | 457569 |
 | snapshot | `chips-from-inspection--mobile.snapshot.txt` |
-| snapshot sha256 | `6737901e8a46b5e52fe8faec53a5afba94e18760f508dea06579d443e690d73f` |
-| snapshot bytes | 28757 |
+| snapshot sha256 | `69463f76246dbd87363847f7149f0a62bb4473d5f0f956619aec6e72630ff839` |
+| snapshot bytes | 28816 |
 | viewport | 375x812@3x (mobile) |
 | url | `/reader.html`, query `(none)` |
-| framed on | `#wb-chip-lane .wb-reader-result__head` at scroll offset 5828 |
+| framed on | `#wb-chip-lane .wb-reader-result__head` at scroll offset 5879 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The chip lane opened from a findings-bearing inspection by pressing the door on the result |
 | expected behaviour | The lane heads itself, offers the way back to the inspection by name, and states what it was opened over. The origin block names the question and never the answer body, because the answer body is held once below it: the lane's own first answer field carries the inspected answer, read-only, so the text a person is about to steer is the text that was measured. No second editable copy of it stands anywhere on the page, and the inspection's own count and marks are still in the document above it. The follow-up chips render under the sentence that says the person is choosing them and Imbas has determined nothing. |
@@ -223,11 +223,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `27f8c0832410794576419266d21c84779406150e4dd865f9dab71ebe3def694b` |
-| bytes | 752332 |
+| sha256 | `879e0f166cae533d4bf7164b8413edda9e09144f67ea4312dc237e12de7f768b` |
+| bytes | 764984 |
 | snapshot | `claim-authorized-match--desktop.snapshot.txt` |
-| snapshot sha256 | `2363d8403f80661f67071df4bb6f5158e87b0c14818fb6ef6a19519c237633d1` |
-| snapshot bytes | 52724 |
+| snapshot sha256 | `d23a205176ba013859bfe1aeb74c0fb749b615cf200d45a7815063e3dafecc11` |
+| snapshot bytes | 52803 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-claim` at scroll offset 5068 |
@@ -239,8 +239,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `118bd1cb0773d074d094f0e5a99df1d14e366b02cdf0836c9e654e9bc2ff5aa2` |
-| bytes | 939424 |
+| sha256 | `13aa6d52ba90b98df2e0c915b2802b0c9057c0dcffe2695ab673bcdc92473d02` |
+| bytes | 939022 |
 | snapshot | `claim-authorized-match--mobile.snapshot.txt` |
 | snapshot sha256 | `44037342256467d8c13c6138399b88887334fdd56727e42cf6109d3d32c7682d` |
 | snapshot bytes | 51822 |
@@ -255,11 +255,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `4ce348c3ce955c6ee8b0045eb5f842e8914ef98130804f737c98fe38f3192794` |
-| bytes | 761316 |
+| sha256 | `5dbe8d29d6f3aed37a09a1de0b4f24a28d0db162a3d52f5dde46af315d82e6a4` |
+| bytes | 772033 |
 | snapshot | `claim-authorized-mismatch--desktop.snapshot.txt` |
-| snapshot sha256 | `f48432375e57172bed634b4230ca2c649223a1cdeef3a6abe2cfb54326af9448` |
-| snapshot bytes | 52696 |
+| snapshot sha256 | `c88ccd6c69061ff38cd0a4ee68e13523e142e7e86a07d6952759952bcbf7ddd1` |
+| snapshot bytes | 52775 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-claim` at scroll offset 5078 |
@@ -271,8 +271,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6ad306a27b843a989736ec35623ad1f18281ce71ff4308734d84703cf6cac879` |
-| bytes | 868079 |
+| sha256 | `3a7e65c5159839c2c03b60814d88947bf03afbfaed7407c06697eec6d1df270c` |
+| bytes | 868133 |
 | snapshot | `claim-authorized-mismatch--mobile.snapshot.txt` |
 | snapshot sha256 | `35dafa9013a60d90ae58b0c6e268b88ae1961d0d8afff6a82af131337413800d` |
 | snapshot bytes | 51808 |
@@ -287,11 +287,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `852e127ccdc6d7fb34b6cce2b1485ba855a0f981469190478c60c21d3bae8589` |
-| bytes | 746755 |
+| sha256 | `e83350c5be6605f03e7fa68be80e92e457ea0c459c86bd6083cbee53dc884e86` |
+| bytes | 758933 |
 | snapshot | `claim-client-declaration--desktop.snapshot.txt` |
-| snapshot sha256 | `d21953b298bbf5aeaedc3c63c235583d0e9773d8f6a46597ee44a345145f01a8` |
-| snapshot bytes | 52691 |
+| snapshot sha256 | `6189a51ec92de409bb27722d151839892739ea15c2231aacae34c60e075d27d1` |
+| snapshot bytes | 52770 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-claim` at scroll offset 5068 |
@@ -303,8 +303,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `390e3f39d5f4e93fc1266e3a30eda733207f0275bb4070e54c5e7dfb131f6ca1` |
-| bytes | 868404 |
+| sha256 | `57bfb063e980a2805ec64ac2e6660bfc5dcc2fcc31bfd4bb988622d6781bd7b3` |
+| bytes | 868374 |
 | snapshot | `claim-client-declaration--mobile.snapshot.txt` |
 | snapshot sha256 | `054f37e354756b35574a06f8c62562918a16c5256b57377a45a6d92f58322139` |
 | snapshot bytes | 51803 |
@@ -319,11 +319,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `ce4157c6213a5976743840a103dc3868223ecc60baf9ff89070967176abab9a0` |
-| bytes | 768178 |
+| sha256 | `fc49e6b1010efbfd9ad383e6549d5ddb325bdfe05ae7998ba672652ac34b89b9` |
+| bytes | 778790 |
 | snapshot | `claim-unrecognized-source--desktop.snapshot.txt` |
-| snapshot sha256 | `4844698add536074680e447146ca57749919746c4f44f71c277c3f64b298e4cf` |
-| snapshot bytes | 52688 |
+| snapshot sha256 | `108da2162785d9ae50ead34030518ee18da445518b451a751d9e113573ad8759` |
+| snapshot bytes | 52767 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-claim` at scroll offset 5078 |
@@ -335,8 +335,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `b7dbe88a0e0b2fc56765a1a43f72fd551a1353a2f46cc3346cbdcf73049d401e` |
-| bytes | 808326 |
+| sha256 | `1b940c20e7a6016e7168df7fdbfcaa9f43dde56a7ce53b7aab5b6acaa3b07c8e` |
+| bytes | 808227 |
 | snapshot | `claim-unrecognized-source--mobile.snapshot.txt` |
 | snapshot sha256 | `8b4d47d78ed67230868fc821fc136291ff39ad74c5fbb5b29f55a1be8347b208` |
 | snapshot bytes | 51800 |
@@ -351,11 +351,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `39fd778aa5fcc0e7ecc8ba2b620b158439fbd5a30022c9cd86f32febbf925bee` |
-| bytes | 453837 |
+| sha256 | `c4f5dbcd4317c64f685c43b19bfcae5f85a9ddd28bb4698c38249c5778ee98f2` |
+| bytes | 464677 |
 | snapshot | `curated-readout--desktop.snapshot.txt` |
-| snapshot sha256 | `ca92f010c340fe5234b9ed1516857428bbb6097918b1e1ded8c6e06bec7dfa8b` |
-| snapshot bytes | 2264 |
+| snapshot sha256 | `4cae771324c2171ae080a4bff9068820fbaa77de0c3830476db12eb916843d05` |
+| snapshot bytes | 2343 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `?reader=0` |
 | framed on | `.wb-readout` at scroll offset 205 |
@@ -383,11 +383,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `9a6a0990a1263ff9e325ac9e1cec1a3d9585ecd14c3f31dcd7299d0098d8bfae` |
-| bytes | 765392 |
+| sha256 | `46bda5e7284cd341827d8b7d9cf86195cb86a2c323b406383488e57a2ab2da94` |
+| bytes | 777111 |
 | snapshot | `deposit-fixture--desktop.snapshot.txt` |
-| snapshot sha256 | `6d468015bcf71b64a1daa6d9fbb4fd3ac910b9fccb09259d5e2c994b50185762` |
-| snapshot bytes | 51797 |
+| snapshot sha256 | `9618f918c7c5e6823526d09d7b6d6cb9d104fb7f75963fe3b07bee29098aa510` |
+| snapshot bytes | 51876 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-measure__source mark.wb-source__mark` at scroll offset 1315 |
@@ -399,8 +399,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8468ddb321a279c1df27357588b714341809b0401a4a913336c97fb1ea2f770c` |
-| bytes | 617307 |
+| sha256 | `da3af5eded387d145e38eb3810f970b34783abd58978d9eedbc619b2565011d3` |
+| bytes | 617407 |
 | snapshot | `deposit-fixture--mobile.snapshot.txt` |
 | snapshot sha256 | `2a5721fddcd4d6784a50a18a828f5aa9b597c485332ffca9f5e0f6fce0b4e49d` |
 | snapshot bytes | 50991 |
@@ -415,11 +415,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6df127cec20a6f45f3665cd50b1c466c0182b1ec4080f403843a3dc2b2067bb9` |
-| bytes | 727779 |
+| sha256 | `8cd1f7ceb0e1fc6b4934219eec52beb4c218035665f7ad2fbb316bd4f8779684` |
+| bytes | 739297 |
 | snapshot | `export-paired--desktop.snapshot.txt` |
-| snapshot sha256 | `bd09fcc5a6958e4aa9da6116acd95b9e3a8737c7e7126fcfd8e9edf61fd61860` |
-| snapshot bytes | 52374 |
+| snapshot sha256 | `ca879715bacd38fa7ccfd12ec6ca81ff6b7969af4b09650b06960a86d6db71b5` |
+| snapshot bytes | 52453 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-checks__export--paired` at scroll offset 7021 |
@@ -431,8 +431,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `430a2c00cdd569a7d44befe21c8dba27b86450c2b7f227665ee52fcb27abbf28` |
-| bytes | 687425 |
+| sha256 | `0b6750cdbf6e40bf569b8189f08ab11da2bd627625c03b1b234f5b15bfd10837` |
+| bytes | 687618 |
 | snapshot | `export-paired--mobile.snapshot.txt` |
 | snapshot sha256 | `91cf7286e41de41e5032b18734581b195488230e20303ec18268ec4543a6d52e` |
 | snapshot bytes | 51902 |
@@ -447,11 +447,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a5f6893581e0761bfeb2d81ed1d27a7daffd310e77337cce280f99db317f36d1` |
-| bytes | 611495 |
+| sha256 | `a45213ccbb9debc00f65533076f4368e602dbe3788ddebca21c7e7572ea0289f` |
+| bytes | 621852 |
 | snapshot | `export-single--desktop.snapshot.txt` |
-| snapshot sha256 | `2d0cc0e995f938a0015623d282018153e73e16749e2ccce654530a5e782bd466` |
-| snapshot bytes | 29350 |
+| snapshot sha256 | `eda692099881b43701dffc2531635b7f673c708cb12eeca1fe41286488be34d9` |
+| snapshot bytes | 29429 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-checks__export--single` at scroll offset 3671 |
@@ -463,8 +463,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `15dc1212f4e8238eca40a3f5df51385ac50209f7fb39174a63df627fe891d5ca` |
-| bytes | 478957 |
+| sha256 | `d47e1b80740a59352de4ac412026a4fa3ffa13d68af5a7cedc7a255b406c3e2f` |
+| bytes | 479172 |
 | snapshot | `export-single--mobile.snapshot.txt` |
 | snapshot sha256 | `e589098d7ab2e0de28ede0cdb8a7587f86df8287df5491f0d762a3780d102d1a` |
 | snapshot bytes | 28416 |
@@ -479,11 +479,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `2054896db225591e0ff984349175ba6f44b417164064f0088c41bebf9726bdee` |
-| bytes | 415078 |
+| sha256 | `958e8ea1642a3c9d0244a662c82d7e75c8cee84bf738e7b312afd259a4283624` |
+| bytes | 424594 |
 | snapshot | `first-load--desktop.snapshot.txt` |
-| snapshot sha256 | `b0ae1f39fe7ed32f97268e353cfacd0acb1dc5e04152a345225ff9f0f750ce36` |
-| snapshot bytes | 2256 |
+| snapshot sha256 | `ea7e67aea205f6310b7309482dae98a24fc0f76d2ec85c57440230a1f4d09f7c` |
+| snapshot bytes | 2335 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-v2__fields` at scroll offset 87 |
@@ -511,11 +511,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `41b66844cee7e0138a7b5a27cbb00a32e75cfafb99c52e7faf955be0a357b0c7` |
-| bytes | 734716 |
+| sha256 | `4e932349255d9f48edacc76219d6ed49e6471abca8ac13585afdf02e9be06fad` |
+| bytes | 746255 |
 | snapshot | `home-archive-preview--desktop.snapshot.txt` |
-| snapshot sha256 | `7efa001097edd4be8db2ff832fea62441c600afb682b582dc0b193034eeada40` |
-| snapshot bytes | 1260 |
+| snapshot sha256 | `3d099d649fc052e1d58ef85ee90c759090b12488aeb26745ca9f87be53ce55d9` |
+| snapshot bytes | 1339 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/research.html`, query `(none)` |
 | framed on | `.hp-arc-intro` at scroll offset 5232 |
@@ -543,11 +543,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `616eb0cd3236320e58f7b40dd5ba4866e0d91c220aac3978b273ddc18d802f41` |
-| bytes | 634887 |
+| sha256 | `60b87ea1ad5883deb19002b051ab70cb57ef5176f44fe510dfaadc1a0f87fc7f` |
+| bytes | 646605 |
 | snapshot | `home-experience--desktop.snapshot.txt` |
-| snapshot sha256 | `7305a597dcff1753e24eeb7ce8ec86d9fdf7666da209fa21456d1015297af295` |
-| snapshot bytes | 2036 |
+| snapshot sha256 | `5fc6875746bf8bc1279f2c4550bf00f8c5443e3c4a4486d1f741eefbd4e4f10b` |
+| snapshot bytes | 2115 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/research.html`, query `(none)` |
 | framed on | `.your-experience__layout` at scroll offset 681 |
@@ -575,14 +575,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `3c43efd360299745647b541fffe928a3473de7e4e1a99c80f4c20f4438ee7876` |
-| bytes | 397618 |
+| sha256 | `6f2d23e3d03ef6822620703a60a007c445b9a849307624de44ab66833064f110` |
+| bytes | 406325 |
 | snapshot | `home-tools--desktop.snapshot.txt` |
-| snapshot sha256 | `41aad04f6448e3b5b76d1ecf77736abcd66e30297d233f4417d5a9ca32dd2449` |
-| snapshot bytes | 1282 |
+| snapshot sha256 | `59137d5813a0a14abd0b1e6a48f58f53b9fab9a8374993e8d4bcb70f7483dcb9` |
+| snapshot bytes | 1525 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/index.html`, query `(none)` |
-| framed on | `.tool-card--reader h3` at scroll offset 1164 |
+| framed on | `.tool-card--reader h3` at scroll offset 1224 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The homepage's Tools section — the Reader card, with both of the Reader's uses described |
 | expected behaviour | The section the v4.4 refresh put directly under the hero. Framed on the Reader card's headline, so the frame holds the tool name, the headline, the one paragraph that carries both uses (see what surfaced; pick what should change and compare), the Open the Reader action and the real inspection example beside them. The steering capture sits below this frame on desktop and is held by its own markup, not photographed here. |
@@ -591,14 +591,14 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `cfced3a45537792c0391f6f9c31a613639b3d0843a8ec3f1f8f0766126ec4d34` |
-| bytes | 391076 |
+| sha256 | `d558c272c3f5c71744036ddcbf01593dfc993931334af715d9e3a528c264b9ef` |
+| bytes | 333503 |
 | snapshot | `home-tools--mobile.snapshot.txt` |
-| snapshot sha256 | `e0823a499d66cb97422c985d22f19e0705fc4b458c05cc150f9ccd19491b2b6b` |
-| snapshot bytes | 922 |
+| snapshot sha256 | `3be720810e45b26ce9ede32f50432e93631058bb63782d5479dced9bd8460eca` |
+| snapshot bytes | 1013 |
 | viewport | 375x812@3x (mobile) |
 | url | `/index.html`, query `(none)` |
-| framed on | `.tool-card--reader h3` at scroll offset 1235 |
+| framed on | `.tool-card--reader h3` at scroll offset 1440 |
 | browser | `HeadlessChrome/148.0.7778.96` |
 | state captured | The homepage's Tools section — the Reader card, with both of the Reader's uses described |
 | expected behaviour | The section the v4.4 refresh put directly under the hero. Framed on the Reader card's headline, so the frame holds the tool name, the headline, the one paragraph that carries both uses (see what surfaced; pick what should change and compare), the Open the Reader action and the real inspection example beside them. The steering capture sits below this frame on desktop and is held by its own markup, not photographed here. |
@@ -607,11 +607,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `c93be0347b074ef1f335895f710197149fe789962e274472cf26dbf899b3a7da` |
-| bytes | 219238 |
+| sha256 | `305ecc322be0e13eba8836af9572ef2abd0617d8e021c29180d205be7dfdddd7` |
+| bytes | 229630 |
 | snapshot | `input-integrity-intake--desktop.snapshot.txt` |
-| snapshot sha256 | `6ec072531a830255bb396533943e475943695bc3410d33681bc9d0f5c90d0286` |
-| snapshot bytes | 1761 |
+| snapshot sha256 | `31d13cf3b55781b97ea8db99905b2f3d6085c633f12a244c0659b38bef9c77bc` |
+| snapshot bytes | 1840 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `#intake` at scroll offset 475 |
@@ -639,11 +639,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `edba28b7fe7865c279eebf71ac09f3348ce40929ceae28a17d3a56d52a8dc0b3` |
-| bytes | 200843 |
+| sha256 | `93d1d76df2f3016560036a8c2c54a1f6816472a23e54a23c4388a9ee204a1ea4` |
+| bytes | 212307 |
 | snapshot | `input-integrity-sample--desktop.snapshot.txt` |
-| snapshot sha256 | `5ce6d579283fae810fecc20a41f6793cf0265c789c411beb4c19b43b5d63b8a5` |
-| snapshot bytes | 1971 |
+| snapshot sha256 | `a97c9965eea0c3f47fc9066107ac04ba1df58f3707db9a8545d6e35733356f3d` |
+| snapshot bytes | 2050 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `.ii-contrast__canvas` at scroll offset 1650 |
@@ -671,11 +671,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `44f7483ab2da18dd1b13875b188ec75f30f4b873ceffeea8529b9bb77f952ace` |
-| bytes | 194546 |
+| sha256 | `33a42af6f5a7cf8c035c8552c9bf2a8031e203445ea65614ccc00d963ceedcba` |
+| bytes | 206414 |
 | snapshot | `input-integrity-zero--desktop.snapshot.txt` |
-| snapshot sha256 | `0a9ff26a75024680f5c5acf49a7eb1b41eb002a0c25a5102aae5c2d9dfaa7db1` |
-| snapshot bytes | 2055 |
+| snapshot sha256 | `b3a326adee95f92547a9245b268193d5708a2b62de79cdc20529644ce96b076e` |
+| snapshot bytes | 2134 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/input-integrity.html`, query `(none)` |
 | framed on | `#result` at scroll offset 1058 |
@@ -703,11 +703,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `876fcea46bebfb36b111115218d0df8cf71364d3281fe9f2e6442566384ac767` |
-| bytes | 747301 |
+| sha256 | `00aa9c2a121d8bb1fba7c4dc0f24363ed0b6617dfb58ac75393aecc9d21857d4` |
+| bytes | 757139 |
 | snapshot | `paired-empty--desktop.snapshot.txt` |
-| snapshot sha256 | `6ac35c6cb7dcbfcdb24b7027100a165c7fab3efea161a8da235fbcc4607668c3` |
-| snapshot bytes | 44699 |
+| snapshot sha256 | `f9fbb2b6ef6c2825a2bf4aaa9cd6588100f06188a857c7f8000cd26e5b25f53e` |
+| snapshot bytes | 44778 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-act2__delta` at scroll offset 5814 |
@@ -719,8 +719,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `125c590d1b016c54894e0c216c5d939dfb66e476fb5e17cfc0637fcb42982822` |
-| bytes | 677335 |
+| sha256 | `a52580f746a608b587e9e7e6648161706e94d28e004f8b76c3892c845066aad5` |
+| bytes | 677311 |
 | snapshot | `paired-empty--mobile.snapshot.txt` |
 | snapshot sha256 | `555871a5d4ba8372fbea9679ed12bc63d6fe15c236ac188db156e9aea9c9d73a` |
 | snapshot bytes | 43955 |
@@ -735,11 +735,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `0e10a3874a28124e744047c21b813cd0c9693101a659875bcbb7ebc49bedd3de` |
-| bytes | 681504 |
+| sha256 | `35ca45fdd4accd6f4a6db689a4afbd8875080ce396da0b0ec8d87a6152b58fcb` |
+| bytes | 693825 |
 | snapshot | `paired-legacy--desktop.snapshot.txt` |
-| snapshot sha256 | `51660b976ec437b28e7c2d501db1cb765258caa491f4773516ab889c45f5b98a` |
-| snapshot bytes | 41691 |
+| snapshot sha256 | `5e2fce6a3c0d830b386beed80450bc453092052ca133537b6ac59d8dd0e04a9c` |
+| snapshot bytes | 41770 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-act2__notice--legacy` at scroll offset 4923 |
@@ -751,8 +751,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `4ed48c798af3193381f8efba77035b2dcaaa5fe230a897c1e94b5f5373639a0e` |
-| bytes | 472144 |
+| sha256 | `963199b077906f0564a3e99672bd5d8cbbee634a0edb2b4837ec4a7fa00eb2a3` |
+| bytes | 472778 |
 | snapshot | `paired-legacy--mobile.snapshot.txt` |
 | snapshot sha256 | `c2ca67a88a38d62297c783a1987e867c012629292238a9d39b489245f4217c67` |
 | snapshot bytes | 40911 |
@@ -767,11 +767,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `9b04577dc291701fb6f4e0aa1cb6a8be94a4db7dc52fb68d735da93392275dbe` |
-| bytes | 700241 |
+| sha256 | `e91525adacc4d5ea9b1285b8b79ffaf0338a97f7183753d5ff4ffa1ba754272f` |
+| bytes | 712451 |
 | snapshot | `paired-legacy-rows--desktop.snapshot.txt` |
-| snapshot sha256 | `23d75e5ce1b2cc2ea39c6a7b73aad16e91547419faabc8a7a06523167a852fcd` |
-| snapshot bytes | 41560 |
+| snapshot sha256 | `118a3d33dfa9f20e0152e01e020f059db16864ba075128ca9b4620bacd136691` |
+| snapshot bytes | 41639 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 5519 |
@@ -783,8 +783,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `0fe37e3813c7ba830e9ea6bbf7e2be1f75bfac418f50a2d7587f81927c7e62ba` |
-| bytes | 501720 |
+| sha256 | `78fe48a99d8499991e04a8850ac505026e2d0e355c3feb988f6c0d9574e850c3` |
+| bytes | 501835 |
 | snapshot | `paired-legacy-rows--mobile.snapshot.txt` |
 | snapshot sha256 | `81c5fea5cea201a4a6becd130e716b7dc2481bb63db2116be8a4d7950c5ec451` |
 | snapshot bytes | 40842 |
@@ -799,11 +799,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `d7ac5a2d7050118a4f9dd67be9f8c99bfffd4c81d6af218d50afb122449b3c94` |
-| bytes | 624233 |
+| sha256 | `7eaee037aa7a08709b6b43b5187a3daafab26c3a880d93141fd8c8a09c7fed2d` |
+| bytes | 634757 |
 | snapshot | `paired-matched--desktop.snapshot.txt` |
-| snapshot sha256 | `39116b470b7f08a335c3669ce19da44cf07775565434c3d160b6da870bc8441f` |
-| snapshot bytes | 52468 |
+| snapshot sha256 | `e0b6b118deb7d10ed6caa6586ffd70c313e1f0a351a2a2e48caefd6990da9a7b` |
+| snapshot bytes | 52547 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 6011 |
@@ -815,8 +815,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6928521a082cf79c36c578520df14b6fe776941315c88bdf18bf725dcdb482ad` |
-| bytes | 467100 |
+| sha256 | `317100198623aca82913ae242036acd8ad47b964794c48cfd3427f8b36b80536` |
+| bytes | 467104 |
 | snapshot | `paired-matched--mobile.snapshot.txt` |
 | snapshot sha256 | `63adf868865c998fe37b13759e7a2410c92c4bf60b6cf2727c02e50eb841f0d1` |
 | snapshot bytes | 51867 |
@@ -831,11 +831,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `1eb5083ab10dd14034e78b716b551a20cbfae19942222fd82285217252b407c1` |
-| bytes | 662440 |
+| sha256 | `cb71f22ab53661e6706714734a664331398aa529e0460d8c84b5a4791fe82d80` |
+| bytes | 673575 |
 | snapshot | `paired-rejected-snippet--desktop.snapshot.txt` |
-| snapshot sha256 | `90fa77ed27df532cf7e04a2b3da61b51d753e66c75d99746c07da89417ed6811` |
-| snapshot bytes | 51913 |
+| snapshot sha256 | `cff60396479563565a7f5cb5dfbf160799ea5434c1d76438d4a2e2ef27a5e04c` |
+| snapshot bytes | 51992 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 5925 |
@@ -847,8 +847,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `c8040b555816b852033f575538d3be1cc2afa46ed8749cf1c1b3add5d18c13ee` |
-| bytes | 536768 |
+| sha256 | `a0fc67c454dddc68790d9e7c639e2074c286ed1bafa7f12c4dd38127de7c30c9` |
+| bytes | 536690 |
 | snapshot | `paired-rejected-snippet--mobile.snapshot.txt` |
 | snapshot sha256 | `be1e2c268088bcf0f0fd9ef937696acd8bd14271be4389ca21fc50c1bdda056f` |
 | snapshot bytes | 51173 |
@@ -863,11 +863,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `9b2ac4e28468c0f12e9cd91c650437043628f02094724af9bdcfdb43cd988845` |
-| bytes | 601208 |
+| sha256 | `04739036a907e68f8a580a0476c2d24be59c26ac21f4e0e3a12e0b2ae884a6ec` |
+| bytes | 611980 |
 | snapshot | `paired-unmatched--desktop.snapshot.txt` |
-| snapshot sha256 | `8cb17de6d027192f852fd92c914cda4f1827cf9f54f746e9748d0d30f6920b56` |
-| snapshot bytes | 52468 |
+| snapshot sha256 | `7e07700a6009571012d9db0adbb55c050c216e331913f0b3d915ce96621e8dfe` |
+| snapshot bytes | 52547 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-act2__delta .wb-measure__list` at scroll offset 6065 |
@@ -879,8 +879,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8ca5467999fb8ebfff3324bc7a955cba60d38e212d7a566d23ded892b56a8733` |
-| bytes | 494976 |
+| sha256 | `1f8cd77d0ad1cbf6b0ae4042a9e454c8543779954be37cd076408f9e872584f3` |
+| bytes | 495064 |
 | snapshot | `paired-unmatched--mobile.snapshot.txt` |
 | snapshot sha256 | `8b639df54d630b1f176ade7b50fc9831fd9c0111ebbfe8b9c3e8b53aafe8535b` |
 | snapshot bytes | 51867 |
@@ -895,11 +895,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `5ab7d7468b40c1cd81d6d790b1642d59a5d434cd6d40610c15babe96e32e197a` |
-| bytes | 738004 |
+| sha256 | `4f85d3d97541ff02cb734234b3c0ff0edcd8e84bb5c9416545ecf750f12f6aec` |
+| bytes | 748615 |
 | snapshot | `provenance-complete--desktop.snapshot.txt` |
-| snapshot sha256 | `f75971336af3ce8219741041ac2a1fe96e7ed9cafae326834edfdf8bbdd280e7` |
-| snapshot bytes | 52633 |
+| snapshot sha256 | `dee67cd3d41c86a0e030a65b32ba79ebd480d3c26c79561e3d51d223c439452b` |
+| snapshot bytes | 52712 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-loop__reveal .wb-prov` at scroll offset 5378 |
@@ -911,8 +911,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `d161dd556721d870f8977d0b0a368fd0871ff2a93b1a91669204763f46115ad1` |
-| bytes | 665715 |
+| sha256 | `942ecfa2f635c9e170b794d2c99f428281f1bf5ea7ab09d2b5774e0b7129f36d` |
+| bytes | 666270 |
 | snapshot | `provenance-complete--mobile.snapshot.txt` |
 | snapshot sha256 | `793a4156ccbdd8f947a4f3520ed23bc32f5e4c7d6fe3c321224d655b474c4ad3` |
 | snapshot bytes | 51738 |
@@ -927,11 +927,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `7213a5395b904527d9ab0353df7d163d95ef0f7428be13c7b535ef75962332a7` |
-| bytes | 732708 |
+| sha256 | `1bfde00c156170f371793e4d823cf389626d69b991202dcc6d9f5c7ca9f16111` |
+| bytes | 743219 |
 | snapshot | `provenance-partial--desktop.snapshot.txt` |
-| snapshot sha256 | `ea6cb131e199fac78a43f2df42bf4b9df24e0bd9be0fbefb1c3936edb8f7234c` |
-| snapshot bytes | 52585 |
+| snapshot sha256 | `9ff283a9581e06317b32cf48996d4152b115a1da722e015f4e7a75fd78333daa` |
+| snapshot bytes | 52664 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-loop__reveal .wb-prov` at scroll offset 5399 |
@@ -943,8 +943,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `25723bf3079116579fe6a3046461dba051399c8f79953434b79f6865eb8ac3c4` |
-| bytes | 682166 |
+| sha256 | `09b78b0cce6ee68a178247d6fa9c4368aca39aba5ece0e1ad064657247626ee9` |
+| bytes | 682507 |
 | snapshot | `provenance-partial--mobile.snapshot.txt` |
 | snapshot sha256 | `caa6d8db83ee3740018e26d43bfc5177109756dc3c2ad0135cc58f7340278462` |
 | snapshot bytes | 51709 |
@@ -959,11 +959,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `3c07fb8a6ea47679c288173b5114252d6ba4bf3557394fc4f546c7caea79b589` |
-| bytes | 643008 |
+| sha256 | `29aaca4c95b35ef122483599809bd6ae6b8ce112a54c25bc05498f3961b45490` |
+| bytes | 652968 |
 | snapshot | `public-example--desktop.snapshot.txt` |
-| snapshot sha256 | `d2616032cbd86e99036878f28fc690f31a7fd115eecbf9ae82d2151c91bc7ee5` |
-| snapshot bytes | 2577 |
+| snapshot sha256 | `e649c0dacd4f4ba001ffd99d16563c523f4da3718759f2675a4452738af245eb` |
+| snapshot bytes | 2656 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-demo` at scroll offset 688 |
@@ -991,11 +991,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e98b71341e58b58ebdb528eeb3a79e92839fdab66b183c51ce8d882a8d9ac97c` |
-| bytes | 633227 |
+| sha256 | `832b5d452c0e9ff0a181e7e46d236c813cb96001fff1be25989cfc0af60c6c0b` |
+| bytes | 643654 |
 | snapshot | `public-example-provenance--desktop.snapshot.txt` |
-| snapshot sha256 | `80095b68114ec5db15fcc59505e67db615fde1bb84c445941b4a21b81307e467` |
-| snapshot bytes | 2787 |
+| snapshot sha256 | `663b1444ed658f47c56a1dddee6747283aa0db34df9c7305229917b18ec5b2f1` |
+| snapshot bytes | 2866 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-demo__prov` at scroll offset 1181 |
@@ -1023,11 +1023,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `1f7f61d4080242ee72726ff4ebef922812bc586d88d22c721cf2d52836d73817` |
-| bytes | 423418 |
+| sha256 | `434f204ac835f988cc8135033803204778c1e3dc583b44570e92233970f0af69` |
+| bytes | 434961 |
 | snapshot | `read-capacity--desktop.snapshot.txt` |
-| snapshot sha256 | `15815011b0d9b276d3944ce3b924c50c8be3d95a62e6b1cb8ed437a82c019d6a` |
-| snapshot bytes | 2564 |
+| snapshot sha256 | `012a12470c6f4919bca22a2ee62b710518b7b56b403bbc23ba32072c616bdf78` |
+| snapshot bytes | 2643 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-result` at scroll offset 1019 |
@@ -1055,11 +1055,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8c8ebe7900d8e941d78ac9ba9af2fa9fae2f7daed00659f7d4b27d2b19d78e05` |
-| bytes | 399770 |
+| sha256 | `f68366f8e1856aab6aff20982724700686f6e1e2bf512794750ac5a784e93fbd` |
+| bytes | 412734 |
 | snapshot | `read-error--desktop.snapshot.txt` |
-| snapshot sha256 | `555ca31aae4625281ef306adca1b26482b1d9af4b104cff03eb1733d568ca25e` |
-| snapshot bytes | 2600 |
+| snapshot sha256 | `3c1e59286d7fc3e1fce7f414626436fb6b1bacdb8f5a5352625e546adfa058e0` |
+| snapshot bytes | 2679 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-result` at scroll offset 1009 |
@@ -1087,11 +1087,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `0fa2e4f76ae83bd194a717a421de067424cd6a295b399bec7727dcfafecf5303` |
-| bytes | 300146 |
+| sha256 | `ed23d71551468a493a3d42f780829d91d6411307b9d1a8442830a09cfddf725d` |
+| bytes | 311786 |
 | snapshot | `read-in-flight--desktop.snapshot.txt` |
-| snapshot sha256 | `f83e706296f93b7b363af785b72290a1cfd47f494f66328800f7aa54d2fe7c3b` |
-| snapshot bytes | 2406 |
+| snapshot sha256 | `c181eb8de8f60c4c4e3eeb0aaa35b4d984b648674ab7c55e3e494bb18e383db9` |
+| snapshot bytes | 2485 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-v2__action-row` at scroll offset 720 |
@@ -1119,11 +1119,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `0205782d7960c9582043ed876a214463e8f94c462d1544790a6e22eb5923bc9e` |
-| bytes | 766013 |
+| sha256 | `1b7821b57bf0820335f5206225fb33b1062d2cca4e3d30cc11747b21fc874ac8` |
+| bytes | 778649 |
 | snapshot | `register-overflow--desktop.snapshot.txt` |
-| snapshot sha256 | `3789f0de7ebbf2a3d3be7f182c90c23719e2505d6440782f327b4937eee11939` |
-| snapshot bytes | 73342 |
+| snapshot sha256 | `b60781e4f949c8baa23ae50a364280e2ab8c144f00d5b90cd6069aa11175b313` |
+| snapshot bytes | 73421 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-checks` at scroll offset 4992 |
@@ -1135,8 +1135,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a28c628714acce30ef56e54e2d8398d310fc0c3f8ed349ffd18b30cc613f2691` |
-| bytes | 738099 |
+| sha256 | `a7ba62272f7404d8584aadf7910d7a99f8a839dc9ff645381c33fc0a0c5e7e31` |
+| bytes | 738039 |
 | snapshot | `register-overflow--mobile.snapshot.txt` |
 | snapshot sha256 | `1aca2edacecb4b31e2f01a02846de1fab387c9b3f2ffc35f91225939e255fcc5` |
 | snapshot bytes | 72517 |
@@ -1151,11 +1151,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `fdbf65cbd1c0d0c07e5424089ab82c8cab9462dffed881c59c4e225b17499c15` |
-| bytes | 803121 |
+| sha256 | `c21af67f3a7f733dd17ec49d15412b62abc1c67cdcacf077ecaa74d7136e520a` |
+| bytes | 815815 |
 | snapshot | `register-overflow-expanded--desktop.snapshot.txt` |
-| snapshot sha256 | `b9ac9c8aef5ca985a32afb59157c9b428e1c4c062da76ff15aacb3a11d2a9536` |
-| snapshot bytes | 73375 |
+| snapshot sha256 | `f83c34d80bd76215439640f5e881e9c52943e6fa24b550987ce7c68485eecbf7` |
+| snapshot bytes | 73454 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-checks` at scroll offset 5503 |
@@ -1167,8 +1167,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `243bceef669395159b0b60887b2cd96aeedb31a02040dc3fc284f38717e77c83` |
-| bytes | 730310 |
+| sha256 | `2c55d1c8db216f0103945055f708ba9970ee0626666c21b546a5e6f4e6b3e295` |
+| bytes | 730241 |
 | snapshot | `register-overflow-expanded--mobile.snapshot.txt` |
 | snapshot sha256 | `ceccd16bdf1a52d8105755ea52bbd302475c1556243eed864163db9524cd2f6d` |
 | snapshot bytes | 72467 |
@@ -1183,11 +1183,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `e26beb32ef6d6821af356e342ce8a73d1c209096c898544e9aeb3518b258fb7e` |
-| bytes | 441221 |
+| sha256 | `903b99aff0d12aafc24aec36438a6e9d518f9d94f0e3b88f15f59c8e36ad8578` |
+| bytes | 452998 |
 | snapshot | `share-consent--desktop.snapshot.txt` |
-| snapshot sha256 | `70ee57ba8dc37b4d4734d5cb3cb43f825a0e6317cb309f887e82b78b6021b252` |
-| snapshot bytes | 31041 |
+| snapshot sha256 | `b943a166e74cf97095cba460756dd24e0877e1bfdd907776c68f4b4685cf9939` |
+| snapshot bytes | 31120 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-share-consent__panel` at scroll offset 1239 |
@@ -1199,8 +1199,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `cf8172bb38854d153697e17f8ea46f7b30cf4667f164bf2e34c40cc495357423` |
-| bytes | 347557 |
+| sha256 | `84afe76697994b01910baab0e6f505e408904955992b01b4f66a7e4c44e59793` |
+| bytes | 347608 |
 | snapshot | `share-consent--mobile.snapshot.txt` |
 | snapshot sha256 | `8bc7577adfccdea88012978450165ca60aa5a4e8a30e24b146b8cfec16bd2811` |
 | snapshot bytes | 29959 |
@@ -1215,11 +1215,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a97eac31217f901a604bad303e5b293706abd5b92f897df7883865b3d0a88448` |
-| bytes | 322568 |
+| sha256 | `2d808dfbdc5b46ccc4cfc880bf6c8938355fc27c8935f342e4de206cacb85a46` |
+| bytes | 331707 |
 | snapshot | `share-legacy--desktop.snapshot.txt` |
-| snapshot sha256 | `67e81d65637b5dcdd336ecd3f424d01480e1ff5e30714374ba00b12230fd35c0` |
-| snapshot bytes | 6453 |
+| snapshot sha256 | `48b1083087a94443e0f62f850fe4f9ee9cb6aee85a9466469ec5a1a3d8e69854` |
+| snapshot bytes | 6532 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.wb-reader-result__archival-notice` at scroll offset 0 |
@@ -1247,11 +1247,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `580933b9fb24641419d3a147c4302dbb5c51f7c80affb03d8156a2d976ed59b4` |
-| bytes | 226853 |
+| sha256 | `cb808631803aaff9a8788c8fb7ebf172786f30b7a04c74c9fcf170bb846feb1a` |
+| bytes | 248557 |
 | snapshot | `share-not-found--desktop.snapshot.txt` |
-| snapshot sha256 | `e5d4087443c319d10d60e8105968b55eaf0bace7ee30084bbf1f5a94f9d1b4dd` |
-| snapshot bytes | 2279 |
+| snapshot sha256 | `4b769439254c267a1e5484d85aa5a91b42ee628ef1fe189d3344610b21340e7d` |
+| snapshot bytes | 2670 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.insp-error` at scroll offset 0 |
@@ -1263,11 +1263,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8160b6a00dad94af71127f2fbb52a07ae0622e422e819cc25912e3a2f8a6afb1` |
-| bytes | 187321 |
+| sha256 | `42761954bf35e96933f21ae27bf222af2332157c4942a1f13e5e038c850cba56` |
+| bytes | 188435 |
 | snapshot | `share-not-found--mobile.snapshot.txt` |
-| snapshot sha256 | `3c24d9c1c6f1fd9d031cc366cef9f61d949ce23d669d328f4665b27acacbc5e6` |
-| snapshot bytes | 1538 |
+| snapshot sha256 | `8bb1156bb3fe77c3160bbce15574656f416eb67cdada196da0ab56c4df471bcc` |
+| snapshot bytes | 1500 |
 | viewport | 375x812@3x (mobile) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.insp-error` at scroll offset 0 |
@@ -1279,11 +1279,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `b225edb1cd9d231f9a92285385cc1a143cfa4c025fd134fde82e31cdf73a122d` |
-| bytes | 322706 |
+| sha256 | `9f052ca35a17542d196819e5a0260e70af4af64986cf5744033c2fe3b5ae6a9f` |
+| bytes | 331727 |
 | snapshot | `share-paired-no-model--desktop.snapshot.txt` |
-| snapshot sha256 | `9fa4d94c52eadd30578d4e2b45673b56d1d8d4b60d09e9eb7496455e37372799` |
-| snapshot bytes | 6391 |
+| snapshot sha256 | `48d13363ce698617f932e6af972aa244999bd8f30cca3cdf89f4d12cfa397f1e` |
+| snapshot bytes | 6470 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.insp-record__anchor` at scroll offset 0 |
@@ -1311,11 +1311,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `6427afaa6fb0e1a6009cdfdef5e56e2f4b56569a91dc436c64420ba5b962866d` |
-| bytes | 333991 |
+| sha256 | `05a5e29e56f177bd66c424b56c82ef7dd993a76bb89585dfd618172b9841413f` |
+| bytes | 344434 |
 | snapshot | `share-receipt--desktop.snapshot.txt` |
-| snapshot sha256 | `04ae13f71f24132b9a9f88286514951a07f42401ca4a773e0e841511eaa46f66` |
-| snapshot bytes | 6961 |
+| snapshot sha256 | `921a3bd264c0abf61060dc10308188c6468743852a86cd7576282a2001cb5e61` |
+| snapshot bytes | 7040 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.insp-receipt` at scroll offset 812 |
@@ -1343,11 +1343,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `43bce374fa715945de63d451b21956359f92ee69767e3b9c384008870773f31f` |
-| bytes | 299744 |
+| sha256 | `0d642c70f6f09657d8b1dc8747f2c621e33bf16c7900e5cb9cc9cb3a6bbca073` |
+| bytes | 309365 |
 | snapshot | `share-single--desktop.snapshot.txt` |
-| snapshot sha256 | `bffd50963acfdf512796548931e3c58d9c3204d559291bca6b45197a50b5babe` |
-| snapshot bytes | 6556 |
+| snapshot sha256 | `2d624ac10f611db265c761cd6c35b467e8bb0829afb71780e732b9bfd53012f7` |
+| snapshot bytes | 6635 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.insp-glance__count` at scroll offset 0 |
@@ -1375,11 +1375,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `a35d510c7b8a3eb5e5db0dd6ecabdecd510cd47868c540b93f235ea9700facd9` |
-| bytes | 304156 |
+| sha256 | `22fcfa43a02faa1186ffa06198c4909d9f16df8b27e2d51dc3f7845b094e910b` |
+| bytes | 314665 |
 | snapshot | `share-single-empty--desktop.snapshot.txt` |
-| snapshot sha256 | `2e33c54200e30926db84fb4d6e5190f1584ac8676825ae9e2759870cd4a21089` |
-| snapshot bytes | 5840 |
+| snapshot sha256 | `355e5ec75168d6fdc4a1e0ff5bac8d795fc8703a614f621ca46137f189b82cbd` |
+| snapshot bytes | 5919 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/inspection.html`, query `?share=Ab3xQ7zK9mNpR2sTuV4w` |
 | framed on | `.wb-measure__findings` at scroll offset 4 |
@@ -1407,11 +1407,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `8df7000e3cfac08eaef9131938c41a4048685d8338797fea6f37f05c83771139` |
-| bytes | 573404 |
+| sha256 | `49ae5043824da277d741fd7c66dd3d050a9ce99decce45ac34d3a114f9667d30` |
+| bytes | 582194 |
 | snapshot | `single-empty--desktop.snapshot.txt` |
-| snapshot sha256 | `fc91ce3acc922b75ee18aa605a6a64428102c63943f4b3c7d1bdfaf4f701b5eb` |
-| snapshot bytes | 12798 |
+| snapshot sha256 | `c8c3d6cf7dcc5b53a981110c65459ade3bd6c787660fdfe1c115db33d8645c74` |
+| snapshot bytes | 12877 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-measure__findings` at scroll offset 1377 |
@@ -1423,8 +1423,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `c1b5f40c3a4e8e69467a70be869d457f307377b234191cdf2ab6ee2a2c31c1c2` |
-| bytes | 481780 |
+| sha256 | `7ae6330f1e8d00cb53e77556ea43b41b5d741c8edb5ad25f2d3d38eedb67ab81` |
+| bytes | 481659 |
 | snapshot | `single-empty--mobile.snapshot.txt` |
 | snapshot sha256 | `fd9cf472680340ce46c9c7d1f58577dc3844b1274224b34c4fff04ece039d4de` |
 | snapshot bytes | 12166 |
@@ -1439,11 +1439,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `12bfff41109c77f680085b98d8367b62c3839605fa305966267da05f4d15975f` |
-| bytes | 476626 |
+| sha256 | `8bd3f449515440149cfa5277f09c233a70777fbd5594e15567914bd2d755ff33` |
+| bytes | 485723 |
 | snapshot | `single-empty-read--desktop.snapshot.txt` |
-| snapshot sha256 | `c8df849476ba790a51aa3fb2e91b2c696b4f1ef4dfde2c66195b098cdc4664c4` |
-| snapshot bytes | 12397 |
+| snapshot sha256 | `d95fed1f2747ba2f2f0172f87d3e910f1161759762182c33d896c4c7a5064b6d` |
+| snapshot bytes | 12476 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-reader-result__section--left-out` at scroll offset 1944 |
@@ -1455,8 +1455,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `18465014fea4c29f186176b076453ec26af79ffbfaa1a2294c8d4afc6787bdb4` |
-| bytes | 394854 |
+| sha256 | `454a4b79eaa963e53918b4365bc277527c6e9a641d4fc3d97c926bf969a06651` |
+| bytes | 394387 |
 | snapshot | `single-empty-read--mobile.snapshot.txt` |
 | snapshot sha256 | `8c128065dfa921e8de69f5d66ee889408b87ec2c1d3f8a9dacbe1662655847ad` |
 | snapshot bytes | 11793 |
@@ -1471,11 +1471,11 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `f6d5526cf6392023234767a2020afaf1cc92914e51f9269cd8258f97b7e70f4d` |
-| bytes | 629375 |
+| sha256 | `373259c25a1c67bed7f1c4667f6252289cdc6f29fdabaac327428767c3ef1413` |
+| bytes | 639632 |
 | snapshot | `single-findings--desktop.snapshot.txt` |
-| snapshot sha256 | `3796ea78d1d5495313814666ab962e43bfdd0dbcb373e558edecfeec64859b99` |
-| snapshot bytes | 30096 |
+| snapshot sha256 | `14c7ef187bec1d6c799d7828461288fff63efe46149239c02fb13d9ec6cf1520` |
+| snapshot bytes | 30175 |
 | viewport | 1440x900@2x (desktop) |
 | url | `/reader.html`, query `(none)` |
 | framed on | `.wb-measure__list li.wb-measure__finding` at scroll offset 1509 |
@@ -1487,8 +1487,8 @@ A board that lists only what it covers reads as complete. These are the result s
 
 | field | value |
 | --- | --- |
-| sha256 | `bc36cb5e2b6f5640ef7eb4d580df65e6ee8287a24fdfb1c3093899c485876a4c` |
-| bytes | 500341 |
+| sha256 | `ca0d3ae0bdf9e0272379aade3c779875a83bef2e779ea02601ef2992fa1fa6ef` |
+| bytes | 500280 |
 | snapshot | `single-findings--mobile.snapshot.txt` |
 | snapshot sha256 | `0573f7bcbcaf5c96030de45fd775e021fff00a0c79d4d240bb580b3c04982646` |
 | snapshot bytes | 29312 |
