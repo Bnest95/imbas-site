@@ -46,7 +46,7 @@ const PAGE = `<!doctype html>
 <body>
   <img class="mark" src="/brand-mark.png" alt="">
   <div class="wordmark">IMBAS</div>
-  <p class="line">Making AI work for you.</p>
+  <p class="line">Find out. Then fix it.</p>
 </body></html>`;
 
 const MIME = { ".png": "image/png", ".svg": "image/svg+xml", ".css": "text/css", ".js": "text/javascript" };
