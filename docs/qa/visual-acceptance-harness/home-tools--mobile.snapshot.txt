@@ -13,7 +13,7 @@ mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 1440
+scroll_offset: 2576
 timezone: UTC
 url: /index.html
 viewport: 375x812
@@ -25,9 +25,9 @@ viewport: 375x812
 a href="/"
 span "Imbas"
 button "Menu" disabled=false expanded=false
-a "Selected work" href="/selected-work.html"
-a "Text 717-982-7168" href="sms:+17179827168?&body=Hi%20Brendan%2C%20I%20found%20you%20through%20imbaslabs.com.%20"
-a "brendan@imbaslabs.com" href="mailto:brendan@imbaslabs.com?subject=Work%20with%20me"
+a "Original notice, printed page 3" href="https://lcswma.org/wp-content/uploads/2026/11/Lab-RFP-Public-Notice-11.30.2026.pdf"
+a "Addendum 1, both pages" href="https://lcswma.org/wp-content/uploads/2026/12/LCSWMA-Environmental-Laboratory-Analytical-Work_-Addendum-No.-1.pdf"
+a "What I’d change in the proposal" href="/selected-work.html#lancaster"
 span "Tools"
 h2 "Free to use."
 p "The Reader"

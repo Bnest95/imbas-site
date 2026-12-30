@@ -1596,6 +1596,53 @@ export const PROVENANCE_RESEALS = [
       "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)",
     ],
   },
+  // The Reader's capacity state took a recorded example in the 2026-12-30 site pass. Every value
+  // below was computed from the committed artifact and the files it names.
+  {
+    date: "2026-12-30",
+    reason: "authorized source edit in commit 463b452 on branch claude/imbas-site-pass-786882, item 10 of the site-pass brief the founder sent on 2026-12-30: when the server reports capacity, the Reader's result panel offers the existing recorded example, and the paragraph above it says it comes from an earlier run. One governed source moved: workbench.css. styles.css was not touched, and workbench-app.jsx was edited in the same commit without moving its governed extraction.",
+    fingerprint_before: "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54",
+    fingerprint_after: "e40fceb8e2ed191abb53eb8a1f53425d8ca93e1af19031b73eb1e1ebd73dc793",
+    authorized_edits: [
+      {
+        source: "workbench.css",
+        extraction: "whole file",
+        sha256_before: "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+        sha256_after: "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5",
+        edit: "added .wb-reader-result__recorded, one image rule: display, width, max-width, height, a 1px var(--line-soft) border and a radius. No rule names an ember token or an ember hue, so no declared-token spend, free alpha or adjacent hue moved.",
+      }
+    ],
+    edits_that_moved_no_governed_source: [
+      {
+        source: "workbench-app.jsx",
+        extraction: "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
+        sha256_unchanged: "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+        edit: "ReaderResultBlock renders the recorded example's image inside the read sections, and one more sentence in the fallback paragraph, when readerFallbackIsConfirmedCapacity is true. JSX markup, one reason list and one sentence only. The five CSS template literals this census extracts are byte-identical.",
+      }
+    ],
+    counts_before: {
+      declared_token_spends: 33,
+      free_alpha_spends: 13,
+      distinct_free_alphas: 9,
+      free_alpha_spends_resting: 7,
+      free_alpha_spends_pseudo_state_only: 6,
+    },
+    free_alpha_inventory_before: [
+      "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+      "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+      "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+      "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+      "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+      "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+      "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+      "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+      "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+      "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+      "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)",
+    ]
+  },
 ];
 
 // ── The population-reseal rule ───────────────────────────────────────────────

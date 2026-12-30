@@ -2,7 +2,7 @@
   "instrument": "scripts/qa/blocks-ratchet.mjs",
   "rule": "R2",
   "doctrine": "docs/surface/IMBAS-SURFACE-FINISH-COGNITIVE-DOCTRINE-FINAL-RECONCILIATION-CANDIDATE.md",
-  "measured_at_master": "27f80fcbb0884558fc041cb04425c91d8e86077d",
+  "measured_at_master": "619affe260ff8221bab4337b90caf6486eaa06dc",
   "browser": "HeadlessChrome/148.0.7778.96",
   "coverage_fingerprint": {
     "target_selectors": [
@@ -67,16 +67,16 @@
       },
       {
         "path": "scripts/qa/scenarios.mjs",
-        "sha256": "3f30798a9bd612b2"
+        "sha256": "2db6df9e40be8f73"
       }
     ],
-    "sha256": "323ce5deb7a7d199e27edc2c0987f14bb7f5167f4b5a70bcce3dee27ab024252"
+    "sha256": "b2457ac771773618c20ba72499e10e72fd7613b1a49ceae1e74435e66509b284"
   },
   "sources": [
     {
       "path": "scripts/qa/scenarios.mjs",
       "extraction": "whole file",
-      "sha256": "3f30798a9bd612b2"
+      "sha256": "2db6df9e40be8f73"
     },
     {
       "path": "scripts/qa/comprehension.mjs",

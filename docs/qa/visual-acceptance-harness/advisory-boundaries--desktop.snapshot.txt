@@ -13,7 +13,7 @@ mobile_emulation: false
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 4782
+scroll_offset: 5269
 timezone: UTC
 url: /advisory.html
 viewport: 1440x900
@@ -24,7 +24,7 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "AI Advisory" href="/advisory.html"
+a "Advisory" href="/advisory.html"
 a "Custom Software" href="/custom-software.html"
 a "Software Review" href="/software-review.html"
 a "Selected Work" href="/selected-work.html"
@@ -45,7 +45,7 @@ a "Independence policy" href="/independence.html"
 p "Imbas builds practical AI tools, studies how AI behaves, and helps businesses put it to work."
 a "Home" href="/"
 a "Tools" href="/tools.html"
-a "AI Advisory" href="/advisory.html"
+a "Advisory" href="/advisory.html"
 a "Custom Software" href="/custom-software.html"
 a "Software Review" href="/software-review.html"
 a "Selected Work" href="/selected-work.html"

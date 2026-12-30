@@ -9,7 +9,7 @@
     "withdrawn_claim": "The historical claim that every surviving result-region free alpha also painted outside the region is WITHDRAWN as inaccurate, by the founder ruling of 2026-08-22. This census measures the opposite: most free-alpha spends in the region are region-only. The scope field on every row of free_alpha_inventory carries the measured answer per declaration.",
     "what_the_free_alpha_count_is_not": "The free-alpha count is NOT a pass/fail R14 compliance threshold. Per the founder ruling of 2026-08-22 it is a governed measurement and a technical-debt and reconciliation signal. A rising count is a thing to look at, never on its own a thing to fix. See r14_adjudication for the ruling in full."
   },
-  "measured_at_master": "6d49d11bc55695cd7b1d4b241db5cae1e474cf6c",
+  "measured_at_master": "619affe260ff8221bab4337b90caf6486eaa06dc",
   "renderer": "HeadlessChrome/148.0.7778.96",
   "coverage_fingerprint": {
     "region_selector": ".wb-reader-v2__result",
@@ -75,10 +75,10 @@
       },
       {
         "path": "workbench.css",
-        "sha256": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00"
+        "sha256": "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5"
       }
     ],
-    "sha256": "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54"
+    "sha256": "e40fceb8e2ed191abb53eb8a1f53425d8ca93e1af19031b73eb1e1ebd73dc793"
   },
   "provenance": {
     "reseal_rule": {
@@ -895,6 +895,80 @@
             "extraction": "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
             "sha256_unchanged": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
             "edit": "commit 6d49d11, change T of the same handoff: the Reader's own limit sentence, rendered by ReaderLimitNote at the foot of a finished check and in the Steer door's comparison, with the existing post-privacy class. JSX markup only. The five CSS template literals this census extracts are byte-identical."
+          }
+        ],
+        "counts_before": {
+          "declared_token_spends": 33,
+          "free_alpha_spends": 13,
+          "distinct_free_alphas": 9,
+          "free_alpha_spends_resting": 7,
+          "free_alpha_spends_pseudo_state_only": 6
+        },
+        "free_alpha_inventory_before": [
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+          "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+          "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+          "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+          "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+          "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+          "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)"
+        ],
+        "counts_after": {
+          "declared_token_spends": 33,
+          "free_alpha_spends": 13,
+          "distinct_free_alphas": 9,
+          "free_alpha_spends_resting": 7,
+          "free_alpha_spends_pseudo_state_only": 6
+        },
+        "counts_identical": true,
+        "free_alpha_inventory_after": [
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|background|rgba(var(--ember-rgb), 0.06) !important",
+          "workbench.css|.wb-btn--ghost:not(:disabled):hover|border-color|rgba(var(--ember-rgb), 0.42) !important",
+          "workbench.css|.wb-btn--primary:disabled|background|rgba(var(--ember-rgb), 0.12) !important",
+          "workbench.css|.wb-btn--primary:disabled|border-color|rgba(248, 168, 102, 0.22) !important",
+          "workbench.css|.wb-demo-trigger:hover|border-color|rgba(var(--ember-rgb), 0.7)",
+          "workbench.css|.wb-demo-trigger|border|1px solid rgba(var(--ember-rgb), 0.34)",
+          "workbench.css|.wb-loop__panel--second|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__tag|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-loop__unmatched|border-left|2px solid rgba(var(--ember-rgb), 0.55)",
+          "workbench.css|.wb-perception__option:hover|border-color|rgba(222, 111, 56, 0.5)",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|background|rgba(var(--ember-rgb), 0.16) !important",
+          "workbench.css|.wb-share-consent__confirm.wb-btn--ghost:not(:disabled)|border-color|rgba(248, 168, 102, 0.55) !important",
+          "workbench.css|.wb-share-consent__panel|border|1px solid rgba(248, 168, 102, 0.22)"
+        ],
+        "free_alpha_inventory_identical": true,
+        "measured_state_moved": false,
+        "is_terminal_source_record": false,
+        "authorized_edits_hold_live": null,
+        "sources_recorded_unmoved_hold_live": null,
+        "carries_population_evidence": []
+      },
+      {
+        "date": "2026-12-30",
+        "reason": "authorized source edit in commit 463b452 on branch claude/imbas-site-pass-786882, item 10 of the site-pass brief the founder sent on 2026-12-30: when the server reports capacity, the Reader's result panel offers the existing recorded example, and the paragraph above it says it comes from an earlier run. One governed source moved: workbench.css. styles.css was not touched, and workbench-app.jsx was edited in the same commit without moving its governed extraction.",
+        "fingerprint_before": "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54",
+        "fingerprint_after": "e40fceb8e2ed191abb53eb8a1f53425d8ca93e1af19031b73eb1e1ebd73dc793",
+        "authorized_edits": [
+          {
+            "source": "workbench.css",
+            "extraction": "whole file",
+            "sha256_before": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+            "sha256_after": "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5",
+            "edit": "added .wb-reader-result__recorded, one image rule: display, width, max-width, height, a 1px var(--line-soft) border and a radius. No rule names an ember token or an ember hue, so no declared-token spend, free alpha or adjacent hue moved."
+          }
+        ],
+        "edits_that_moved_no_governed_source": [
+          {
+            "source": "workbench-app.jsx",
+            "extraction": "CSS template literals: WORKBENCH_A11Y_CSS, WORKBENCH_RESULT_GAP_CSS, WORKBENCH_RESULT_LAYOUT_CSS, WORKBENCH_FLOW_CSS, WORKBENCH_TERMS_CSS",
+            "sha256_unchanged": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+            "edit": "ReaderResultBlock renders the recorded example's image inside the read sections, and one more sentence in the fallback paragraph, when readerFallbackIsConfirmedCapacity is true. JSX markup, one reason list and one sentence only. The five CSS template literals this census extracts are byte-identical."
           }
         ],
         "counts_before": {
@@ -2048,8 +2122,8 @@
       ],
       "terminal": {
         "route": "source",
-        "date": "2026-12-23",
-        "fingerprint_after": "b72149db3d2cf19a21f7680226c946b3784d86e0e1248c40e305fdb1bf2cac54"
+        "date": "2026-12-30",
+        "fingerprint_after": "e40fceb8e2ed191abb53eb8a1f53425d8ca93e1af19031b73eb1e1ebd73dc793"
       },
       "links": [
         {
@@ -2188,7 +2262,16 @@
           "holds": true
         },
         {
-          "link": "2026-12-23/source → live",
+          "link": "2026-12-23/source → 2026-12-30/source",
+          "path": "styles.css",
+          "route": "source",
+          "kind": "carried",
+          "started_from": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
+          "produced": "3d55a9fa86d41d8e31d1ed5e0b5340ea12e06067c7b0aa2126151f52dce7d083",
+          "holds": true
+        },
+        {
+          "link": "2026-12-30/source → live",
           "path": "styles.css",
           "route": "source",
           "kind": "terminal",
@@ -2332,7 +2415,16 @@
           "holds": true
         },
         {
-          "link": "2026-12-23/source → live",
+          "link": "2026-12-23/source → 2026-12-30/source",
+          "path": "workbench-app.jsx",
+          "route": "source",
+          "kind": "held",
+          "started_from": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+          "produced": "2a50618370aa4b9e93ffa976970d9e373ce3ae04ebde1748e3b1dff7cb2b0146",
+          "holds": true
+        },
+        {
+          "link": "2026-12-30/source → live",
           "path": "workbench-app.jsx",
           "route": "source",
           "kind": "terminal",
@@ -2476,12 +2568,21 @@
           "holds": true
         },
         {
-          "link": "2026-12-23/source → live",
+          "link": "2026-12-23/source → 2026-12-30/source",
+          "path": "workbench.css",
+          "route": "source",
+          "kind": "moved",
+          "started_from": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+          "produced": "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5",
+          "holds": true
+        },
+        {
+          "link": "2026-12-30/source → live",
           "path": "workbench.css",
           "route": "source",
           "kind": "terminal",
-          "produced": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
-          "live": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00",
+          "produced": "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5",
+          "live": "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5",
           "holds": true
         }
       ],
@@ -2498,7 +2599,7 @@
     {
       "path": "workbench.css",
       "extraction": "whole file",
-      "sha256": "572179e40b64b5ec4c1f16f7d5df87123dfb5fdebc4ac184dfaf64f962cbab00"
+      "sha256": "a3d7755af50b0af83d52b4ca94d1d954a18eb4a59754a06f4242776540ce3ae5"
     },
     {
       "path": "workbench-app.jsx",
