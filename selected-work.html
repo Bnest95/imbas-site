@@ -18,12 +18,12 @@
   <meta property="og:image" content="https://www.imbaslabs.com/og-home.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Imbas: Making AI work for you.">
+  <meta property="og:image:alt" content="Imbas: Find out. Then fix it.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Selected work — Brendan Nestor, Imbas">
   <meta name="twitter:description" content="Software and research by Brendan Nestor, founder of Imbas, and his experience in venture-backed technology, landscaping and manufacturing.">
   <meta name="twitter:image" content="https://www.imbaslabs.com/og-home.png">
-  <meta name="twitter:image:alt" content="Imbas: Making AI work for you.">
+  <meta name="twitter:image:alt" content="Imbas: Find out. Then fix it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Inter:wght@400..500&family=JetBrains+Mono:wght@400..500&display=swap">
@@ -111,6 +111,24 @@
     .tool-card__shot img { display: block; width: 100%; height: auto; }
     .tool-card__shot figcaption { font-family: var(--font-mono); font-size: max(0.6875rem, var(--mono-min)); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary); padding: 0.55rem 0.8rem; border-top: 1px solid var(--line-faint); }
     .adv-engage .tool-card__shot { margin: var(--space-3) 0; }
+
+    /* Cases. The figures use the shared .adv-stats list from styles.css, with a label above each one;
+       .record-split is the same rule on the homepage. Each question is a disclosure, with what kind of
+       comparison it is above the question. */
+    .record-split { max-width: 40rem; margin: var(--space-3) 0; }
+    .record-split li { border-top: 1px solid var(--line-soft); padding-top: var(--space-2); }
+    .record-split b { margin: 0.35rem 0; font-size: clamp(2.2rem, 5vw, 3.4rem); }
+    .case { border-top: 1px solid var(--line-soft); }
+    .case:last-child { border-bottom: 1px solid var(--line-soft); }
+    .case summary { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 0.35rem; min-height: 44px; padding: var(--space-2) var(--space-4) var(--space-2) 0; cursor: pointer; list-style: none; }
+    .case summary::-webkit-details-marker { display: none; }
+    .case summary::after { content: "+"; content: "+" / ""; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-family: var(--font-mono); font-size: 1.25rem; line-height: 1; color: var(--ember-bright); }
+    .case[open] summary::after { content: "\2212"; content: "\2212" / ""; }
+    .case summary h3 { margin: 0; font-size: clamp(1.2rem, 1.9vw, 1.45rem); line-height: 1.3; }
+    .case summary:hover h3 { color: var(--ember-bright); }
+    .case__kind { font-family: var(--font-mono); font-size: max(0.75rem, var(--mono-min)); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary); }
+    .case__body { padding: 0 0 var(--space-3); }
+    .case__basis { margin: var(--space-3) 0 0; padding-left: var(--space-2); border-left: 2px solid var(--ember); font-variant-numeric: tabular-nums; }
   </style>
   <script type="application/ld+json">
   {
@@ -180,7 +198,7 @@
     </a>
     <button class="nav__menu-btn" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="/advisory.html">AI Advisory</a>
+      <a href="/advisory.html">Advisory</a>
       <a href="/custom-software.html">Custom Software</a>
       <a href="/software-review.html">Software Review</a>
       <a href="/selected-work.html" aria-current="page">Selected Work</a>
@@ -197,6 +215,68 @@
       <span class="section-label section-label--named adv-label"><span>Selected work</span></span>
       <h1 id="page-h1">What I’ve built, run and published.</h1>
       <p class="adv-hero__lede">I’m Brendan Nestor, founder of Imbas. I build software, study how AI behaves and help businesses put it to work.</p>
+    </div>
+  </section>
+
+  <!-- BLUE: the Case Archive navy. The one full version of the Lancaster case; the homepage carries the short result. -->
+  <section class="adv-band band-cool band-cool--navy" id="lancaster" aria-labelledby="lancaster-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <span class="section-label section-label--named adv-label"><span>Public records · Lancaster County, PA · December 2026</span></span>
+        <h2 id="lancaster-h2">Same deadline. Thirty more days to stand by the offer.</h2>
+      </div>
+      <div>
+        <p>Lancaster County’s solid waste authority wanted a lab to test samples. I compared its public notice with the December 28 addendum.</p>
+        <ul class="adv-stats record-split" role="list">
+          <li><span>Original notice</span><b>60 days</b><span>Offer valid to March 16</span></li>
+          <li><span>After the addendum</span><b>90 days</b><span>Offer valid to April 15</span></li>
+        </ul>
+        <p>Both documents give January 15, 2027 at 11 a.m. Eastern as the deadline. The buyer expected to award the contract on March 19, three days after the original offer would have expired.</p>
+        <details class="case">
+          <summary><h3>What I’d change in the proposal · See both documents</h3></summary>
+          <div class="case__body">
+            <p>Update the validity period in the proposal. Check whether supplier prices can hold for the extra month. Include the addendum acknowledgment and check the notary section. The buyer also clarified who supplies the containers and who collects the samples.</p>
+            <p>Dates above count calendar days starting the day after the deadline. The award date was an estimate. This comparison covers the notice and first addendum only.</p>
+            <p class="adv-actions"><a class="adv-textlink" href="https://lcswma.org/wp-content/uploads/2026/11/Lab-RFP-Public-Notice-11.30.2026.pdf">Original notice, printed page 3</a><a class="adv-textlink" href="https://lcswma.org/wp-content/uploads/2026/12/LCSWMA-Environmental-Laboratory-Analytical-Work_-Addendum-No.-1.pdf">Addendum 1, both pages</a></p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BROWN -->
+  <section class="adv-band" aria-labelledby="sw-questions-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <h2 id="sw-questions-h2">Three more questions I’ve investigated.</h2>
+      </div>
+      <div>
+        <details class="case" id="dycom">
+          <summary><span class="case__kind">Public filing</span><h3>Would your filing alert have caught this?</h3></summary>
+          <div class="case__body">
+            <p>Dycom reported that it tagged a filing with item 3.01 when it meant 3.02. An analyst watching 3.02 could have missed the news before reading a word. The company’s own correction gives us a way to check the alert.</p>
+            <p class="adv-actions"><a class="adv-textlink" href="https://www.sec.gov/Archives/edgar/data/67215/000119312525291378/d82388d8ka.htm">Dycom’s amendment</a></p>
+          </div>
+        </details>
+        <details class="case" id="madison">
+          <summary><span class="case__kind">Public records</span><h3>Where did the $139.91 go?</h3></summary>
+          <div class="case__body">
+            <p>On a Madison public works contract, completed work increased by $19,332. The payment application showed $19,192.09 due. I compared it with the previous one. The amount the city was holding back rose by exactly $139.91. That explains the entire difference. Whether the money arrived is a separate question.</p>
+            <p class="adv-actions"><a class="adv-textlink" href="https://www.cityofmadison.com/business/pW/contracts/documents/9359-08.pdf">Application 08</a><a class="adv-textlink" href="https://www.cityofmadison.com/business/pW/contracts/documents/9359-09.pdf">Application 09</a></p>
+          </div>
+        </details>
+        <details class="case" id="mine-water">
+          <summary><span class="case__kind">Modeled comparison</span><h3>Would mine water beat propane for a greenhouse?</h3></summary>
+          <div class="case__body">
+            <p>For the one-acre greenhouse I modeled, I’d keep the existing propane heater. I put the greenhouse right beside the mine water to see whether the project would work even without the cost of new pipe.</p>
+            <div class="case__basis">
+              <p><strong>What tipped the decision</strong></p>
+              <p>Each million Btu of heat cost an estimated $14.80 to produce with mine water. Spread the equipment cost over 20 years at an 8% real cost of capital and it adds $16.05. That brings mine water to $30.85, against $26.69 for propane in the existing heater.</p>
+              <p>That’s $4.16 more per million Btu. If propane rose from the assumed $1.95 a gallon to about $2.25, I’d run the numbers again. A greenhouse that already owned the equipment would need a different comparison.</p>
+            </div>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -298,7 +378,7 @@
     <nav class="site-footer__links" aria-label="Site">
       <a href="/">Home</a>
       <a href="/tools.html">Tools</a>
-      <a href="/advisory.html">AI Advisory</a>
+      <a href="/advisory.html">Advisory</a>
       <a href="/custom-software.html">Custom Software</a>
       <a href="/software-review.html">Software Review</a>
       <a href="/selected-work.html" aria-current="page">Selected Work</a>

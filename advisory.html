@@ -18,12 +18,12 @@
   <meta property="og:image" content="https://www.imbaslabs.com/og-home.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Imbas: Making AI work for you.">
+  <meta property="og:image:alt" content="Imbas: Find out. Then fix it.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AI Advisory in Central Pennsylvania — Brendan Nestor, Imbas">
   <meta name="twitter:description" content="Brendan Nestor works with businesses to research the options, build what’s needed, put it in place and train the people who’ll use it. Based in Central Pennsylvania.">
   <meta name="twitter:image" content="https://www.imbaslabs.com/og-home.png">
-  <meta name="twitter:image:alt" content="Imbas: Making AI work for you.">
+  <meta name="twitter:image:alt" content="Imbas: Find out. Then fix it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Inter:wght@400..500&family=JetBrains+Mono:wght@400..500&display=swap">
@@ -85,6 +85,9 @@
     .adv-engage { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-5); align-items: start; }
     .adv-engage h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.75rem); line-height: 1.2; color: var(--ink-luminous); margin: 0; }
     .adv-engage p { margin: 0 0 var(--space-2); font-size: 1.0625rem; line-height: 1.6; color: var(--ink-soft); max-width: 60ch; }
+
+    /* Commissioned research: the h3 sits inside the right-hand column. */
+    #commissioned-research h3 { margin: var(--space-4) 0 var(--space-2); }
 
     /* Close: the reviews and closing rules are in styles.css, shared with the homepage. */
     .adv-terms { max-width: 64ch; margin: var(--space-5) auto 0; font-size: 0.875rem; line-height: 1.6; color: var(--ink-soft); }
@@ -171,7 +174,7 @@
     </a>
     <button class="nav__menu-btn" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="/advisory.html" aria-current="page">AI Advisory</a>
+      <a href="/advisory.html" aria-current="page">Advisory</a>
       <a href="/custom-software.html">Custom Software</a>
       <a href="/software-review.html">Software Review</a>
       <a href="/selected-work.html">Selected Work</a>
@@ -210,6 +213,20 @@
         <li id="customer-research"><span>Customer research</span><p>I talk with your customers about how they use your product, whether the investment has paid off and what they’d like to see improved. With their permission, I can write a case study that helps other customers weighing the same decision.</p></li>
         <li><span>Positioning</span><p>A clearer offer, based on what customers value and what stops them from buying.</p></li>
       </ul>
+    </div>
+  </section>
+
+  <!-- BLUE: the Case Archive navy -->
+  <section class="adv-band band-cool band-cool--navy" id="commissioned-research" aria-labelledby="adv-research-h2">
+    <div class="adv-wrap adv-engage">
+      <div>
+        <h2 id="adv-research-h2">Commissioned research</h2>
+      </div>
+      <div>
+        <p>You can hire me for the research alone. If you’re looking at a new market, I can check who actually buys, who wins the orders and what it takes to qualify. I can interview customers and write a case study with their permission. You get my recommendation, the evidence behind it and what would change my mind.</p>
+        <h3>For founders</h3>
+        <p>Before you spend a quarter building a feature, I can compare what prospects asked for with what customers bought, where users got stuck and why deals fell through. I’ll tell you which explanation holds up and what I’d change first.</p>
+      </div>
     </div>
   </section>
 
@@ -319,7 +336,7 @@
     <nav class="site-footer__links" aria-label="Site">
       <a href="/">Home</a>
       <a href="/tools.html">Tools</a>
-      <a href="/advisory.html" aria-current="page">AI Advisory</a>
+      <a href="/advisory.html" aria-current="page">Advisory</a>
       <a href="/custom-software.html">Custom Software</a>
       <a href="/software-review.html">Software Review</a>
       <a href="/selected-work.html">Selected Work</a>

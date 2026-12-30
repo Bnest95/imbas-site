@@ -6,14 +6,14 @@ capture_region: viewport (state scrolled into it)
 color_scheme: light
 device_scale_factor: 2
 font_strategy: webfonts fetched once into .qa-cache/, served from disk, document.fonts.ready awaited
-framed_on: .wb-reader-result
+framed_on: .wb-reader-result__fallback
 image_diff: enabled
 locale: en-US
 mobile_emulation: false
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 1019
+scroll_offset: 953
 timezone: UTC
 url: /reader.html
 viewport: 1440x900
@@ -32,7 +32,7 @@ viewport: 1440x900
 ## render
 a href="/"
 span "Imbas"
-a "AI Advisory" href="/advisory.html"
+a "Advisory" href="/advisory.html"
 a "Custom Software" href="/custom-software.html"
 a "Software Review" href="/software-review.html"
 a "Selected Work" href="/selected-work.html"
@@ -40,6 +40,8 @@ a "About" href="/about.html"
 a "Contact" href="/contact.html"
 button "More" disabled=false expanded=false
 span "▾"
+input disabled=false readonly=false type=text value_len=0
+div "Which AI did you ask? (optional)"
 select disabled=false
 p "The Reader didn't run."
 p "Your text is sent to an AI model (Anthropic) to run the check and . It isn't published."
@@ -60,13 +62,4 @@ span "3"
 span "Paste its reply back and watch what surfaces."
 h2 "THE READER"
 p[status] "The Reader is at capacity today. You can still generate and run a follow-up in your own AI. Automated comparison may remain unavailable until capacity resets."
-p "The full Reader is unavailable. Your question and answer are preserved above — this is not a full inspection."
-button "Run again" disabled=false
-h2 "TEST ANOTHER QUESTION"
-p "Run the same check on another answer."
-button "Test another question" disabled=false
-p "This inspection wasn't published to our reviewed archive. See ."
-a "what deletion means" href="/retention.html"
-p "Steer the next answer"
-button "Something's off." disabled=false expanded=false
-button "Make it better." disabled=false expanded=false
+p "The full Reader is unavailable. Your question and answer are preserved above — this is not a full inspection. The example below comes from an earlier, recorded run."

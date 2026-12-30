@@ -5,8 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="format-detection" content="telephone=no">
-  <title>Imbas — Custom software, AI consulting and training</title>
-  <meta name="description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
+  <title>Imbas — Research, special projects, software &amp; AI</title>
+  <meta name="description" content="I research hard business questions and take on special projects. I build software and help businesses put AI to work.">
   <link rel="canonical" href="https://www.imbaslabs.com/">
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -16,17 +16,17 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.imbaslabs.com/">
   <meta property="og:site_name" content="Imbas">
-  <meta property="og:title" content="Imbas — Custom software, AI consulting and training">
-  <meta property="og:description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
+  <meta property="og:title" content="Imbas — Research, special projects, software &amp; AI">
+  <meta property="og:description" content="I research hard business questions and take on special projects. I build software and help businesses put AI to work.">
   <meta property="og:image" content="https://www.imbaslabs.com/og-home.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Imbas: Making AI work for you.">
+  <meta property="og:image:alt" content="Imbas: Find out. Then fix it.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Imbas — Custom software, AI consulting and training">
-  <meta name="twitter:description" content="Brendan Nestor builds software and helps businesses put AI to work, from estimating jobs to checking invoices. Based in Central Pennsylvania.">
+  <meta name="twitter:title" content="Imbas — Research, special projects, software &amp; AI">
+  <meta name="twitter:description" content="I research hard business questions and take on special projects. I build software and help businesses put AI to work.">
   <meta name="twitter:image" content="https://www.imbaslabs.com/og-home.png">
-  <meta name="twitter:image:alt" content="Imbas: Making AI work for you.">
+  <meta name="twitter:image:alt" content="Imbas: Find out. Then fix it.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,20 +90,10 @@
   /* Without the head script's mark, every reveal block shows in place: styles.css starts .reveal at
      opacity 0 and only a running script ever reveals it. With the mark, its rules apply unchanged. */
   html:not(.js-reveal) .reveal, html:not(.js-reveal) .reveal-l, html:not(.js-reveal) .reveal-r { opacity: 1; transform: none; }
-  /* The Thesis diagram draws in by script too; without the mark it shows drawn, with its labels. */
-  html:not(.js-reveal) .divergence__path { stroke-dashoffset: 0; }
-  html:not(.js-reveal) .divergence__endpoint, html:not(.js-reveal) .divergence__label { opacity: 1; }
   .hero2-actions { display: flex !important; max-width: 640px !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem 1.25rem; }
   .hero2-adv { display: inline-flex; align-items: center; gap: .6rem; border: 1px solid var(--ember); color: var(--bg-deep); background: var(--ember); box-shadow: 0 4px 22px rgba(var(--ember-rgb), .34); font-family: var(--font-mono); font-size: max(.875rem, var(--mono-min)); letter-spacing: .16em; text-transform: uppercase; padding: 1.1rem 2rem; text-decoration: none; border-radius: 2px; }
   .hero2-adv:hover { background: var(--ember-soft); border-color: var(--ember-soft); color: var(--bg-deep); box-shadow: 0 6px 26px rgba(var(--ember-rgb), .42); }
-  /* "Work with me" is the hero's primary action. "Meet Brendan" is a link with the outlined look the
-     form button before it had: the .hero__capture button rules in styles.css, restated for a link at
-     each width where they applied, with the outlined colours this page gave that button. */
-  .hero2-meet { display: inline-block; box-sizing: border-box; background: rgba(var(--ember-rgb), .08); color: var(--ember-bright); border: 1px solid var(--ember); border-radius: 2px; font-family: var(--font-mono); font-size: max(var(--mono-min), clamp(0.875rem, 1.9vw, 1rem)); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: normal; text-align: center; white-space: nowrap; padding: 1.15rem 2.85rem; transition: background .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
-  .hero2-meet:hover { background: rgba(var(--ember-rgb), .18); border-color: var(--ember); color: var(--ink-luminous); box-shadow: none; transform: translateY(-1px); }
-  .hero2-meet:active { transform: translateY(0); }
-  @media (max-width: 699px) { main > .hero .hero2-meet { padding: 0.72rem 1.55rem; font-size: max(0.78rem, var(--mono-min)); letter-spacing: 0.13em; margin-bottom: 0.28rem; } }
-  @media (max-width: 600px) { .hero2-actions > * { width: 100%; } .hero2-meet, .hero2-adv { width: 100%; justify-content: center; } }
+  @media (max-width: 600px) { .hero2-actions > * { width: 100%; } .hero2-adv { width: 100%; justify-content: center; } }
   /* The eyebrow needs 356px on one line at the 13px mono floor, so phones get two balanced, centred lines without the side rules. */
   @media (max-width: 519px) {
     main > .hero .hero__meta--instrument { text-align: center; text-wrap: balance; }
@@ -158,8 +148,9 @@
   }
 
   /* Advisory: copy beside a plain list. Its ground is the Thesis slate (band-cool--slate) since it moved above Tools.
-     Three grid areas: on two columns the examples sit beside the paragraph and the links and contact line
-     sit under it; on one column the examples come between the paragraph and the links. */
+     Three grid areas: on two columns the examples sit beside the opening paragraphs, and the experience
+     paragraph, links and contact line sit under them; on one column the examples come directly after
+     the opening paragraphs. */
   .adv-band .home-band__inner { display: grid; grid-template-columns: 7fr 5fr; grid-template-areas: "intro examples" "actions examples"; column-gap: var(--space-5); row-gap: 0; align-items: center; }
   .adv-band__intro { grid-area: intro; align-self: end; }
   .adv-band__intro > p:last-child { margin-bottom: 0; }
@@ -182,13 +173,22 @@
   .adv-band__examples li a:hover { color: var(--ember-bright); }
   @media (max-width: 860px) { .adv-band .home-band__inner { grid-template-columns: 1fr; grid-template-areas: "intro" "examples" "actions"; gap: var(--space-4); } .adv-band__actions { margin-top: 0; } }
 
-  /* Research: where each section that moved now lives. */
+  /* Public records: the homepage's short result. The figures use the shared .adv-stats list from styles.css,
+     with a label above each one; .record-split is the same rule on /selected-work.html. */
+  .record-band h2 { text-wrap: balance; }
+  .record-band p { font-family: var(--font-display); font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); max-width: 60ch; margin: 0 0 var(--space-4); }
+  .record-split { max-width: 40rem; margin: 0 0 var(--space-4); }
+  .record-split li { border-top: 1px solid var(--line-soft); padding-top: var(--space-2); }
+  .record-split b { margin: 0.35rem 0; font-size: clamp(2.2rem, 5vw, 3.4rem); }
+
+  /* Research: the published study, then where each section that moved in v4.4 now lives. */
   .res-teaser p { font-family: var(--font-display); font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); margin: 0 0 var(--space-4); max-width: 52ch; }
   .res-teaser__map { list-style: none; margin: 0 0 var(--space-5); padding: 0; max-width: 52rem; columns: 2; column-gap: var(--space-5); }
   .res-teaser__map li { break-inside: avoid; padding: 0.4rem 0; }
   .res-teaser__map a { font-family: var(--font-display); font-size: 1.0625rem; line-height: 1.4; color: var(--ink-primary); text-decoration: underline; text-decoration-color: rgba(var(--ember-rgb), 0.5); text-underline-offset: 0.2em; }
   .res-teaser__map a:hover { color: var(--ember-bright); }
   .res-teaser__links { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+  .res-teaser__links + p { margin-top: var(--space-4); }
   @media (max-width: 600px) { .res-teaser__map { columns: 1; } }
 
   /* Contact: the closing block the Work with me page ends with, on the navy band. Its rules are the
@@ -197,10 +197,11 @@
   .home-contact .adv-wrap { position: relative; z-index: 2; }
 </style>
   <script>
-    // Every id that exists on /research.html but not on this page (moved in the v4.4 refresh).
+    // Every id that exists on /research.html but not on this page (moved in the v4.4 refresh, and
+    // compound-h2 and exists-heading on 2026-12-30).
     // Keeps old /#fragment links working. Regenerate if either page's ids change.
     (function () {
-      var moved = ["archive", "archive-featured-title", "archive-h2", "cat-h2", "ephemeral-h2", "experience-answer", "experience-capture-confirm", "experience-capture-error", "experience-capture-form", "experience-email", "experience-label", "experience-topic", "gap-h2", "public-interest-h2", "record-compounds-h2", "value-h2"];
+      var moved = ["archive", "archive-featured-title", "archive-h2", "cat-h2", "compound-h2", "ephemeral-h2", "exists-heading", "experience-answer", "experience-capture-confirm", "experience-capture-error", "experience-capture-form", "experience-email", "experience-label", "experience-topic", "gap-h2", "public-interest-h2", "record-compounds-h2", "value-h2"];
       var id = location.hash.slice(1);
       if (id && moved.indexOf(id) !== -1 && !document.getElementById(id)) location.replace("/research.html#" + id);
     })();
@@ -223,7 +224,7 @@
     <button class="nav__menu-btn" aria-expanded="false" aria-controls="primary-nav">Menu</button>
 
     <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="/advisory.html">AI Advisory</a>
+      <a href="/advisory.html">Advisory</a>
       <a href="/custom-software.html">Custom Software</a>
       <a href="/software-review.html">Software Review</a>
       <a href="/selected-work.html">Selected Work</a>
@@ -235,7 +236,7 @@
 
 <main id="main-content">
 
-  <!-- HERO — Work with me is the primary CTA, the Reader the secondary; archive via nav, proof strip, Case Archive -->
+  <!-- HERO — one action, Talk to Brendan, down to the contact band -->
   <section class="hero section-scene" aria-labelledby="hero-h1">
 
     <div class="hero__fog" aria-hidden="true"></div>
@@ -254,7 +255,7 @@
     <div class="hero__stage">
 
       <div class="hero__meta hero__meta--instrument reveal">
-        <span class="hero__meta-copy">Custom software, AI consulting and training</span>
+        <span class="hero__meta-copy">Research, special projects, software &amp; AI</span>
       </div>
 
       <div class="hero__center">
@@ -264,12 +265,11 @@
         </div>
 
         <h1 class="hero__subhead" id="hero-h1">
-          <span class="hero__subhead-line">Making AI work for you.</span>
+          <span class="hero__subhead-line">Find out. Then fix it.</span>
         </h1>
 
         <div class="hero__capture-block hero2-actions">
-          <a class="hero2-adv" href="/advisory.html">Work with me <span aria-hidden="true">&rarr;</span></a>
-          <a class="hero2-meet" href="/advisory.html#adv-proof">Meet Brendan</a>
+          <a class="hero2-adv" href="#work-with-me">Talk to Brendan <span aria-hidden="true">&rarr;</span></a>
         </div>
 
       </div>
@@ -277,26 +277,28 @@
     </div>
   </section>
 
-  <!-- AI ADVISORY — cool, the Thesis slate (first after the hero, so it takes the cool ground) -->
+  <!-- ADVISORY — cool, the Thesis slate (first after the hero, so it takes the cool ground) -->
   <section class="stakes section-scene band-cool band-cool--slate adv-band" aria-labelledby="advisory-h2">
     <div class="home-band__inner">
       <div class="adv-band__intro">
-        <span class="section-label section-label--named"><span>AI advisory</span></span>
+        <span class="section-label section-label--named"><span>Advisory</span></span>
         <h2 id="advisory-h2">Work out what&rsquo;s worth changing.</h2>
         <p><strong>Brendan Nestor · Central Pennsylvania</strong></p>
-        <p>I build software and help businesses put AI to work. Before I recommend anything, I ask the people doing the work to walk me through a recent job. I want to see what slows them down, what they catch from experience and what already works well enough to leave alone.</p>
+        <p>I research hard business questions and take on special projects. I build software and help businesses put AI to work.</p>
+        <p>Before I recommend anything, I ask the people doing the work to walk me through a recent job. I want to see what slows them down, what they catch from experience and what already works well enough to leave alone.</p>
       </div>
       <div class="adv-band__examples">
         <p class="adv-band__examples-label">For example</p>
         <ul role="list">
+          <li><a href="/advisory.html#commissioned-research">Commissioned research on markets, competitors and what customers buy</a></li>
           <li><a href="/custom-software.html">Custom software built around how your business operates</a></li>
           <li><a href="/custom-software.html">Quoting, estimating and reporting from your existing records</a></li>
           <li><a href="/software-review.html">Reviews of software your team already relies on</a></li>
           <li><a href="/advisory.html#training">Hands-on AI training using your team&rsquo;s own work</a></li>
-          <li><a href="/advisory.html#customer-research">Customer interviews, market research and commissioned case studies</a></li>
         </ul>
       </div>
       <div class="adv-band__actions">
+        <p>I was the fifth generation to work in my family’s business, selling industrial cutting tools across the Northeast. I joined a venture-backed startup before we had a product and went on to lead a team of ten. I also built and ran a business serving more than 200 clients.</p>
         <div class="adv-actions">
           <a class="adv-textlink" href="/custom-software.html">Custom software</a>
           <a class="adv-textlink" href="/software-review.html">Software review</a>
@@ -310,7 +312,26 @@
     </div>
   </section>
 
-  <!-- TOOLS — warm, the ground the advisory band had before it moved above this one -->
+  <!-- PUBLIC RECORDS — cool, the Case Archive navy. The short result; the expanded case lives once, on /selected-work.html#lancaster. -->
+  <section class="stakes section-scene band-cool band-cool--navy record-band" aria-labelledby="lancaster-h2">
+    <div class="home-band__inner">
+      <span class="section-label section-label--named"><span>Public records · Lancaster County, PA · December 2026</span></span>
+      <h2 id="lancaster-h2">Same deadline. Thirty more days to stand by the offer.</h2>
+      <p>Lancaster County’s solid waste authority wanted a lab to test samples. I compared its public notice with the December 28 addendum.</p>
+      <ul class="adv-stats record-split" role="list">
+        <li><span>Original notice</span><b>60 days</b><span>Offer valid to March 16</span></li>
+        <li><span>After the addendum</span><b>90 days</b><span>Offer valid to April 15</span></li>
+      </ul>
+      <p>Both documents give January 15, 2027 at 11 a.m. Eastern as the deadline. The buyer expected to award the contract on March 19, three days after the original offer would have expired.</p>
+      <div class="adv-actions">
+        <a class="adv-textlink" href="https://lcswma.org/wp-content/uploads/2026/11/Lab-RFP-Public-Notice-11.30.2026.pdf">Original notice, printed page 3</a>
+        <a class="adv-textlink" href="https://lcswma.org/wp-content/uploads/2026/12/LCSWMA-Environmental-Laboratory-Analytical-Work_-Addendum-No.-1.pdf">Addendum 1, both pages</a>
+        <a class="adv-textlink" href="/selected-work.html#lancaster">What I’d change in the proposal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS — warm -->
   <section class="stakes section-scene tools-band" aria-labelledby="tools-h2">
     <div class="home-band__inner">
       <span class="section-label section-label--named"><span>Tools</span></span>
@@ -341,12 +362,18 @@
     </div>
   </section>
 
-  <!-- RESEARCH — cool, the Case Archive navy. Every section that moved to /research.html is linked here. -->
-  <section class="stakes section-scene band-cool band-cool--navy res-teaser" aria-labelledby="research-h2">
+  <!-- RESEARCH — cool, the Thesis slate, so it stands apart from the navy contact band under it. -->
+  <section class="stakes section-scene band-cool band-cool--slate res-teaser" aria-labelledby="research-h2">
     <div class="home-band__inner">
-      <span class="section-label section-label--named"><span>The research</span></span>
-      <h2 id="research-h2">Inspect what your AI surfaces&#8239;&mdash;&#8239;and what it leaves out.</h2>
-      <p>Imbas turns invisible AI behavior into a measurable record. The full argument, the method and the case archive are on the research page:</p>
+      <span class="section-label section-label--named"><span>AI research</span></span>
+      <h2 id="research-h2">What does an AI leave out?</h2>
+      <p>In my research on AI, I compare what different systems volunteer with what they can produce when asked directly. The original study covered 13 cases across four models.</p>
+      <div class="res-teaser__links">
+        <a href="/whitepaper.html" class="gap__link"><span>Read the study</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a href="/research.html" class="gap__link"><span>Explore the research</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a href="/reader.html?reader=1" class="gap__link"><span>Try the Reader</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+      <p>The full argument, the method and the case archive are on the research page:</p>
       <ul class="res-teaser__map" role="list">
         <li><a href="/research.html#experience-label">Why answers disappear</a></li>
         <li><a href="/research.html#gap-h2">The Volunteer Gap</a></li>
@@ -356,85 +383,6 @@
         <li><a href="/research.html#record-compounds-h2">Why it compounds</a></li>
         <li><a href="/research.html#archive">The case archive</a></li>
       </ul>
-      <div class="res-teaser__links">
-        <a href="/research.html" class="gap__link"><span>Explore the research</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
-        <a href="/reader.html?reader=1" class="gap__link"><span>Try the Reader</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- STAKES — post-hero conviction after stats -->
-  <section class="stakes stakes--context-lead section-scene" data-reveal-section aria-labelledby="exists-heading">
-    <div class="stakes__inner stakes__inner--exists">
-      <div class="exists-bridge">
-        <h2 id="exists-heading" class="exists-bridge__heading reveal" data-stagger="label"><span class="exists-bridge__heading-prefix" aria-hidden="true">//</span><span class="exists-bridge__heading-accent">Why Imbas exists</span></h2>
-        <div class="exists-bridge__label-rule" aria-hidden="true"></div>
-        <p class="exists-bridge__thesis reveal" data-stagger="heading">Every answer shapes what you think, notice, and believe.</p>
-        <p class="exists-bridge__problem reveal" data-stagger="heading">One answer is marginal. Across <span class="exists-bridge__scale">trillions of answers</span>, repeated patterns can reshape what people notice, believe, and act on. As AI enters work governed by external standards, what a model leaves out can matter as much as what it says.</p>
-        <p class="exists-bridge__definition reveal" data-stagger="support">We study how AI &ldquo;thinks.&rdquo; Imbas is the inspection layer for AI, built to capture model answers, examine what they surface, omit, and reframe, and track the patterns that persist or change over time.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- THESIS — direction & degree diagram -->
-  <section class="compounding section-scene" aria-labelledby="compound-h2" data-reveal-section>
-    <div class="aurora-field aurora-field--cool" aria-hidden="true">
-      <span class="aurora-field__layer aurora-field__layer--a"></span>
-      <span class="aurora-field__layer aurora-field__layer--b"></span>
-    </div>
-    <div class="compounding__inner">
-
-      <div class="compounding__copy">
-        <span class="section-label section-label--named reveal" data-stagger="label"><span>Thesis</span></span>
-        <h2 id="compound-h2" class="reveal" data-stagger="heading">A few degrees of <span class="ember">drift</span> can change the destination.</h2>
-        <p class="reveal" data-stagger="body">Small differences in what a model surfaces, omits, emphasizes, or reframes can compound across <span class="compounding__scale">trillions of answers</span>.</p>
-        <p class="compounding__punchline reveal" data-stagger="body">Imbas measures the direction and degree of that drift.</p>
-      </div>
-
-      <div class="divergence reveal" data-stagger="support" aria-hidden="true">
-        <svg class="divergence__svg" viewBox="0 0 600 380" preserveAspectRatio="none">
-          <defs>
-            <linearGradient id="div-grad-top" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="rgba(180,208,232,0.5)"/>
-              <stop offset="100%" stop-color="rgba(180,208,232,0.85)"/>
-            </linearGradient>
-            <linearGradient id="div-grad-bot" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="rgba(216,150,104,0.5)"/>
-              <stop offset="100%" stop-color="rgba(232,165,116,0.9)"/>
-            </linearGradient>
-          </defs>
-
-          <g stroke="rgba(140,176,210,0.06)" stroke-width="0.5">
-            <line x1="0" y1="76"  x2="600" y2="76"/>
-            <line x1="0" y1="152" x2="600" y2="152"/>
-            <line x1="0" y1="190" x2="600" y2="190" stroke="rgba(140,176,210,0.14)"/>
-            <line x1="0" y1="228" x2="600" y2="228"/>
-            <line x1="0" y1="304" x2="600" y2="304"/>
-            <line x1="120" y1="0" x2="120" y2="380"/>
-            <line x1="240" y1="0" x2="240" y2="380"/>
-            <line x1="360" y1="0" x2="360" y2="380"/>
-            <line x1="480" y1="0" x2="480" y2="380"/>
-          </g>
-
-          <circle class="divergence__origin divergence__origin-core" cx="40" cy="190" r="4" fill="rgba(252,248,236,0.85)"/>
-          <circle class="divergence__origin divergence__origin-ring" cx="40" cy="190" r="10" fill="none" stroke="rgba(252,248,236,0.4)" stroke-width="1"/>
-
-          <path class="divergence__path divergence__path--intended" d="M40 190 L580 86"
-                stroke="url(#div-grad-top)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-          <circle class="divergence__endpoint divergence__endpoint--top" cx="580" cy="86" r="3" fill="rgba(208,224,240,0.9)"/>
-
-          <path class="divergence__path divergence__path--drift" d="M40 190 L580 312"
-                stroke="url(#div-grad-bot)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-          <circle class="divergence__endpoint divergence__endpoint--bot" cx="580" cy="312" r="4" fill="rgba(232,165,116,0.95)"/>
-
-          <path d="M88 174 A 60 60 0 0 1 88 206" stroke="rgba(160,184,210,0.4)" stroke-width="0.7" fill="none"/>
-        </svg>
-
-        <span class="divergence__label divergence__label--start">Origin</span>
-        <span class="divergence__label divergence__label--top">Intended</span>
-        <span class="divergence__label divergence__label--bot">Drift</span>
-      </div>
-
     </div>
   </section>
 
@@ -514,7 +462,7 @@
     <nav class="site-footer__links" aria-label="Site">
       <a href="/">Home</a>
       <a href="/tools.html">Tools</a>
-      <a href="/advisory.html">AI Advisory</a>
+      <a href="/advisory.html">Advisory</a>
       <a href="/custom-software.html">Custom Software</a>
       <a href="/software-review.html">Software Review</a>
       <a href="/selected-work.html">Selected Work</a>

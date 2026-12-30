@@ -6,14 +6,14 @@ capture_region: viewport (state scrolled into it)
 color_scheme: light
 device_scale_factor: 3
 font_strategy: webfonts fetched once into .qa-cache/, served from disk, document.fonts.ready awaited
-framed_on: .wb-reader-result
+framed_on: .wb-reader-result__fallback
 image_diff: enabled
 locale: en-US
 mobile_emulation: true
 query_parameters: (none)
 reduced_motion: reduce
 screenshot_format: png
-scroll_offset: 1153
+scroll_offset: 1073
 timezone: UTC
 url: /reader.html
 viewport: 375x812
@@ -33,6 +33,8 @@ viewport: 375x812
 a href="/"
 span "Imbas"
 button "Menu" disabled=false expanded=false
+select disabled=false
+p "The Reader didn't run."
 p "Your text is sent to an AI model (Anthropic) to run the check and . It isn't published."
 a "stored by Imbas" href="/retention.html"
 details expanded=false
@@ -51,10 +53,4 @@ span "3"
 span "Paste its reply back and watch what surfaces."
 h2 "THE READER"
 p[status] "The Reader is at capacity today. You can still generate and run a follow-up in your own AI. Automated comparison may remain unavailable until capacity resets."
-p "The full Reader is unavailable. Your question and answer are preserved above — this is not a full inspection."
-button "Run again" disabled=false
-h2 "TEST ANOTHER QUESTION"
-p "Run the same check on another answer."
-button "Test another question" disabled=false
-p "This inspection wasn't published to our reviewed archive. See ."
-a "what deletion means" href="/retention.html"
+p "The full Reader is unavailable. Your question and answer are preserved above — this is not a full inspection. The example below comes from an earlier, recorded run."
