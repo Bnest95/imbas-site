@@ -1918,12 +1918,20 @@ export const SCENARIOS = {
     failure: "capacity",
     state: "The read route is at capacity — the fallback surface, capacity family",
     expected:
-      "The banner is the single capacity sentence, verbatim and identical to the server's: the Reader is at capacity today, a follow-up can still be generated and run in the person's own AI, and automated comparison may stay unavailable until capacity resets. It withholds the automated lane without withholding the instruction. The distinction from `read-error` is the whole reason both are on the board — one says the service failed, this one says the service is rationed and tells you what you can still do.",
+      "The banner is the single capacity sentence, verbatim and identical to the server's: the Reader is at capacity today, a follow-up can still be generated and run in the person's own AI, and automated comparison may stay unavailable until capacity resets. It withholds the automated lane without withholding the instruction. The distinction from `read-error` is the whole reason both are on the board — one says the service failed, this one says the service is rationed and tells you what you can still do. Since the 2026-12-30 site pass it also offers one recorded example, and the paragraph above the picture says it comes from an earlier run; `read-error` offers none.",
     routes: { "/api/read": () => httpFailure({ status: 429, body: { error: "capacity" } }) },
     steps: DRIVE_FAILED_READ,
-    assertText: [ACT2_CAPACITY_COPY, "this is not a full inspection", "The Reader didn't run."],
-    assertSelector: ".wb-reader-result__fallback",
-    focus: ".wb-reader-result",
+    assertText: [
+      ACT2_CAPACITY_COPY,
+      "this is not a full inspection",
+      "The Reader didn't run.",
+      "The example below comes from an earlier, recorded run.",
+    ],
+    assertSelector: ".wb-reader-result__recorded",
+    // Framed on the capacity sentence rather than the whole panel. The recorded example made
+    // the panel tall enough that centring it dropped "The Reader didn't run." out of both
+    // frames; this holds that line, the sentence and the top of the example together.
+    focus: ".wb-reader-result__fallback",
   },
 
   // ── The published record ───────────────────────────────────────────────────
@@ -2628,19 +2636,18 @@ export const PENDING_SCENARIOS = {
     page: "/index.html",
     drivable: true,
     canned: true,
-    state: "The homepage as it first arrives — header, the eyebrow line, the monolith, and the two actions",
+    state: "The homepage as it first arrives — header, the eyebrow line, the monolith, and the one action",
     expected:
-      "The first viewport carries four things and the frame exists to hold all four together: the site header with its full navigation, including the More control the shared script appends after first paint; the eyebrow line that says what Imbas does; the IMBAS monolith and the sentence under it; and two actions, Work with me and Meet Brendan. The v4.4 refresh rebuilt this viewport, and its correction pass removed the line that sat under the actions; these assertions describe the corrected one, with the eyebrow line and the second action PR 2 changed. If a rebuild moves the actions, drops the eyebrow line, or changes the navigation, this frame moves.",
+      "The first viewport carries four things and the frame exists to hold all four together: the site header with its full navigation, including the More control the shared script appends after first paint; the eyebrow line that says what Imbas does; the IMBAS monolith and the line under it; and one action, Talk to Brendan, which goes to the contact band at the foot of the page. The v4.4 refresh rebuilt this viewport, and the 2026-12-30 site pass changed its two lines and left it one action. If a rebuild moves the action, drops the eyebrow line, or changes the navigation, this frame moves.",
     routes: {},
     // The hero markup ships complete, so the only step is the wait that proves the
     // composition is on screen when the frame is taken. The header's injected control
     // is waited on by the page readiness rule before any step runs.
     steps: [{ waitFor: ".hero__center" }],
     assertText: [
-      "Custom software, AI consulting and training",
-      "Meet Brendan",
-      "Work with me",
-      "Making AI work for you.",
+      "Research, special projects, software & AI",
+      "Find out. Then fix it.",
+      "Talk to Brendan",
     ],
     assertSelector: ".hero__capture-block",
     // Framed on the centre column rather than the whole hero: the hero is a full

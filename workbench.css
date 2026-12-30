@@ -3982,6 +3982,16 @@
   color: rgba(155, 142, 128, 0.82);
 }
 
+/* The recorded example a confirmed capacity state offers. */
+.wb-reader-result__recorded {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border: 1px solid var(--line-soft);
+  border-radius: 4px;
+}
+
 /* `is-muted` is the fallback's own presentation key, rendered where a measured result
    renders is-full / is-partial / is-thin. It names the treatment; is-fallback names
    the state. Both land on the same element and both resolve here. */

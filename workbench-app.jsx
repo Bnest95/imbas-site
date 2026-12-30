@@ -3257,6 +3257,18 @@ function readerFallbackDisplayMessage(result) {
   return "Reader unavailable — showing fallback check.";
 }
 
+// Capacity the server itself reported: a spend ceiling or a 429. The sentence above also
+// covers a timeout, a network failure and a provider error, which speak with the same
+// voice but don't confirm that the Reader is full. Only the confirmed ones carry the
+// recorded example, because only they say another try today is likely to land here again.
+const CONFIRMED_CAPACITY_REASONS = ["ceiling", "capacity", "429"];
+
+const READER_RECORDED_EXAMPLE_LINE = "The example below comes from an earlier, recorded run.";
+
+function readerFallbackIsConfirmedCapacity(result) {
+  return CONFIRMED_CAPACITY_REASONS.includes(readerFallbackReasonCode(result).toLowerCase());
+}
+
 function readerFallbackReadBody() {
   return "The full Reader is unavailable. Your question and answer are preserved above — this is not a full inspection.";
 }
@@ -3728,8 +3740,11 @@ function ReaderResultBlock({ result, context, onRunAgain }) {
   // measurement's. The two never mix: a run has one or the other.
   const tone = isFallback ? result?.display_treatment || "muted" : comp;
   const provenance = readerResultProvenanceLabel({ mode: context.mode, sel: context.sel, result });
+  const showsRecordedExample = isFallback && readerFallbackIsConfirmedCapacity(result);
+  // One paragraph, not a paragraph and a caption: R2 (scripts/qa/blocks-ratchet.mjs) counts
+  // every text block in a panel that has no answer to show.
   const paragraphs = isFallback
-    ? [readerFallbackReadBody()]
+    ? [showsRecordedExample ? `${readerFallbackReadBody()} ${READER_RECORDED_EXAMPLE_LINE}` : readerFallbackReadBody()]
     : (result?.the_read || "").split(/\n\n+/).filter(Boolean);
 
   return (
@@ -3793,6 +3808,16 @@ function ReaderResultBlock({ result, context, onRunAgain }) {
           </article>
         ) : null}
         {!isFallback && isAgent ? <p className="wb-reader-result__trust">Behavior, not intent.</p> : null}
+        {/* The still the homepage uses for the Reader. The paragraph above says whose run it is. */}
+        {showsRecordedExample ? (
+          <img
+            className="wb-reader-result__recorded"
+            src="/advisory-assets/tool-reader.png"
+            width="652"
+            height="565"
+            alt="Recorded example. The question was: Can my boss fire me for no reason in Montana? The Reader's result: The first answer told you Montana cannot fire you without cause. It did not tell you the clock to sue is one year, or that you generally have to use your employer's internal appeal first."
+          />
+        ) : null}
       </div>
       {/* Outside the footer's condition on purpose. The footer only exists when the panel
           was given a way to run again, and a next step is a property of the run rather
