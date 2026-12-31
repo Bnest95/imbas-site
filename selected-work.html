@@ -129,6 +129,7 @@
     .case__kind { font-family: var(--font-mono); font-size: max(0.75rem, var(--mono-min)); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary); }
     .case__body { padding: 0 0 var(--space-3); }
     .case__basis { margin: var(--space-3) 0 0; padding-left: var(--space-2); border-left: 2px solid var(--ember); font-variant-numeric: tabular-nums; }
+    .case__sources { margin: var(--space-3) 0; font-variant-numeric: tabular-nums; }
   </style>
   <script type="application/ld+json">
   {
@@ -274,6 +275,14 @@
               <p>Each million Btu of heat cost an estimated $14.80 to produce with mine water. Spread the equipment cost over 20 years at an 8% real cost of capital and it adds $16.05. That brings mine water to $30.85, against $26.69 for propane in the existing heater.</p>
               <p>That’s $4.16 more per million Btu. If propane rose from the assumed $1.95 a gallon to about $2.25, I’d run the numbers again. A greenhouse that already owned the equipment would need a different comparison.</p>
             </div>
+            <div class="case__sources">
+              <p><strong>Where the numbers come from</strong></p>
+              <p>The $1.95 is public. USDA reported that fuel distributors in Pennsylvania were asking an average of $1.95 a gallon for delivered propane in the week ending October 2, 2026. The range was $1.54 to $2.39.</p>
+              <p>I calculated the $26.69 from that price, using 91,340 Btu in a gallon of propane and a heater that turns 80% of it into heat. The same math gives the $2.25. It’s the price at which propane would cost as much as the mine water.</p>
+              <p>The mine-water costs are my own estimates. I modeled one acre kept at 55°F at night, with water at 56°F. That’s the median USGS measured at a mine discharge in Dauphin County. The $14.80 is the cost to run the system. The $16.05 is what the heat pump, the exchanger and the other equipment add.</p>
+              <p>I found no price for an exchanger made for mine water, so I used the cost of an ordinary ground loop. It’s the weakest number in the model. The 20 years and the 8% are my assumptions too. A public body that can borrow at 3% would see better numbers.</p>
+            </div>
+            <p class="adv-actions"><a class="adv-textlink" href="https://www.ams.usda.gov/mnreports/ams_3726.pdf">USDA report, October 2, 2026</a><a class="adv-textlink" href="https://pubs.usgs.gov/sir/2005/5042/sir2005-5042.pdf">USGS water data, Table 5</a></p>
           </div>
         </details>
       </div>
